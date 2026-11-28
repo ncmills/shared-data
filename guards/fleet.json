@@ -1,5 +1,8 @@
 {
   "_doc": "Whole-fleet site list for guards/coverage.ts (F5). Repos verified against `gh repo list ncmills` 2026-11-27. A site with no `guards` key is counted for every shared guard; personal sites carry guards [\"mobile\"] only (no shared-data guards, no SEO). Excluded repos are never read.",
+  "warnOnly": {
+    "no-paid-element": "WARN-ONLY until the three paywall removals (bestmanhq, maidofhonorhq, doppelwriter; NO-PAID-TIERS-2 (3)) are live: its FAILs print as WARN and do not fail the run. Delete this key to make it blocking."
+  },
   "sites": [
     { "site": "bmhq", "repo": "ncmills/plan-my-party", "cluster": "planning" },
     { "site": "hhq", "repo": "ncmills/handicap-hq", "cluster": "planning" },

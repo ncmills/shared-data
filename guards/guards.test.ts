@@ -74,7 +74,7 @@ test("runner: missing guard FAILs; opt-out needs a CONTROL ruling id", async () 
     assert.equal((await pick(d, "stale-datasets")).status, "FAIL", ruling);
   }
   const all = await runGuards(mkdtempSync(join(tmpdir(), "guards-empty-")), { now });
-  assert.ok(all.length === 5 && all.every((x) => x.r.status === "FAIL"), "no config file = every guard FAILs");
+  assert.ok(all.length === 6 && all.every((x) => x.r.status === "FAIL"), "no config file = every guard FAILs");
 });
 
 // F5 (deliberate rewrite): coverage no longer reads local checkouts or the SITES array in
@@ -91,7 +91,7 @@ test("coverage: counts live caller + prebuild + configured guard, names every re
   };
   const rows = coverage({ sites: [{ repo: "o/on" }, { repo: "o/off" }, { repo: "o/ghost" }, { repo: "o/never" }], excluded: [{ repo: "o/never", reason: "excluded" }] },
     (repo, path) => files[repo]?.[path] ?? null);
-  assert.equal(rows.length, 5);
+  assert.equal(rows.length, 6);
   for (const r of rows) {
     assert.equal(`${r.covered}/${r.total}`, "1/3", r.guard);
     assert.match(r.missing.join(), /o\/off \(no live uses: line/);

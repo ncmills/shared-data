@@ -1,0 +1,4 @@
+{
+  "_doc": "Sites allowed to render a paid element (guard no-paid-element). Each entry MUST name the CONTROL ruling that allows it: { site, ruling, reason }. Rulings NO-PAID-TIERS (3) / NO-PAID-TIERS-2 (3): the fleet sells no paid plan.",
+  "allowed": []
+}

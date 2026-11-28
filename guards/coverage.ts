@@ -16,7 +16,7 @@ import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { GUARD_IDS } from "./registry.ts";
+import { GUARD_IDS, CONFIG_OPTIONAL } from "./registry.ts";
 import type { SiteConfig } from "./lib.ts";
 
 export interface FleetSite { repo: string; site?: string; personal?: boolean; guards?: string[] }
@@ -92,6 +92,7 @@ export function configured(cfg: SiteConfig | undefined, id: string, pinned: { si
   if (!cfg) return false;
   if (cfg.guards?.[id] !== undefined) return true;
   if (id === "shared-data-pin-age" && cfg.sharedData === false) return true;
+  if (CONFIG_OPTIONAL.has(id) && !cfg.optOut?.[id]) return true; // runs on built-in defaults
   // F1 parity with run.ts: an opt-out counts only when pinned in guards/opt-outs.json for this
   // site and guard, with non-empty reasons on both sides. A ruling-shaped string alone is not enough.
   const opt = cfg.optOut?.[id];
