@@ -13,6 +13,9 @@ import { factKey } from "./unsourced-facts.ts";
 import { claimKey } from "./promise-registry.ts";
 
 const now = new Date(FIXTURE_NOW);
+// The CLI tests spawn node with tsx: resolve it from this repo's node_modules, never a machine path.
+const TSX = (() => { try { return import.meta.resolve("tsx"); } catch { return undefined; } })();
+const NO_TSX = TSX ? false : "tsx is not resolvable from shared-data node_modules (run npm ci): CLI test skipped";
 const ONLY = ["duplicate-assets", "stale-datasets"];
 const red = () => makeFixture("red", mkdtempSync(join(tmpdir(), "bl-red-")));
 const edit = (d: string, f: (c: any) => void) => {
@@ -89,9 +92,9 @@ test("shrink check: a grown baseline FAILs, a shrunk or equal one PASSes", () =>
   assert.equal(checkShrinks({ baseline: [a] }, { baseline: [{ ...a, key: "a2" }] }).length, 1); // a swapped key is growth
 });
 
-test("CLI: --print-baseline prints rows and writes nothing; --check-baseline-shrinks exits 1 on growth", () => {
+test("CLI: --print-baseline prints rows and writes nothing; --check-baseline-shrinks exits 1 on growth", { skip: NO_TSX }, () => {
   const d = red();
-  const loader = "/Users/bignick/e2e/node_modules/tsx/dist/loader.mjs";
+  const loader = TSX!;
   const runTs = fileURLToPath(new URL("./run.ts", import.meta.url));
   const before = readFileSync(join(d, "guards.config.json"), "utf8");
   const out = execFileSync("node", ["--import", loader, runTs, d, "--print-baseline", "--only", ONLY.join(",")], { encoding: "utf8", env: { ...process.env, GUARDS_NOW: FIXTURE_NOW } });

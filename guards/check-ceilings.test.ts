@@ -11,6 +11,7 @@ import { fileURLToPath } from "node:url";
 import { compareCeilings } from "./check-ceilings.ts";
 
 const CLI = fileURLToPath(new URL("./check-ceilings.ts", import.meta.url));
+const TSX = import.meta.resolve("tsx"); // from this repo's node_modules, whatever the cwd
 const ROW = { guard: "no-paid-element", key: "src/a.tsx|paid-link|x", fixUnit: "FIX-1" };
 const ROW2 = { guard: "stale-datasets", key: "data/b.json", fixUnit: "FIX-2" };
 const FLOOR = { "no-paid-element": { roots: ["src", "app"] } };
@@ -28,7 +29,7 @@ function repo(base: Record<string, string>) {
 }
 const put = (d: string, n: string, c: string) => writeFileSync(join(d, "guards/baselines", n), c);
 const cli = (d: string, base = "HEAD") => {
-  try { const out = execFileSync("node", ["--import", "tsx", CLI, "--repo", d, "--base", base], { stdio: "pipe", encoding: "utf8" }); return { code: 0, out }; }
+  try { const out = execFileSync("node", ["--import", TSX, CLI, "--repo", d, "--base", base], { stdio: "pipe", encoding: "utf8" }); return { code: 0, out }; }
   catch (e: any) { return { code: e.status as number, out: String(e.stderr) + String(e.stdout) }; }
 };
 
