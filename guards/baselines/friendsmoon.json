@@ -10,6 +10,66 @@
       "guard": "unsourced-facts",
       "key": "UNLISTED src/data/atlas-trips.ts",
       "fixUnit": "fm-atlas-figures"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1608768557474-d4c5651d3230",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1708458988303-0828184d091e",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1636753260398-c0ce9f1268fa",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1612981453053-184fd648b66b",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1690084516271-fb167a474e01",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|images.unsplash.com/flagged/photo-1575555201693-7cd442b8023f",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1626105962135-b29dd5474d1f",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1582488719899-a2a54cb479fe",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1569328922596-4c04460c91a2",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1708009241983-8ea0dc90c5d9",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1657488503296-3ee980eb9e3d",
+      "fixUnit": "fm-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/.image-cache.json|unsplash:photo-1626710916599-2cecf608f45e",
+      "fixUnit": "fm-image-dedupe"
     }
   ],
   "scopeFloor": {
