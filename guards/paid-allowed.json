@@ -1,4 +1,6 @@
 {
-  "_doc": "Sites allowed to render a paid element (guard no-paid-element). Each entry MUST name the CONTROL ruling that allows it: { site, ruling, reason }. Rulings NO-PAID-TIERS (3) / NO-PAID-TIERS-2 (3): the fleet sells no paid plan.",
-  "allowed": []
+  "_doc": "Sites allowed to render a paid element (guard no-paid-element). Each entry MUST name the CONTROL ruling that allows it: { site, ruling, reason }; site = guards.config.json `site` (the fleet.json site id). Rulings NO-PAID-TIERS (3) / NO-PAID-TIERS-2 (3): the fleet sells no paid PLAN. kingsclothiers is listed because the guard flags its product checkout (src/app/(checkout)/checkout/actions.ts:64, checkout.sessions.create): it sells goods, not a plan.",
+  "allowed": [
+    { "site": "kingsclothiers", "ruling": "KINGS test mode only", "reason": "kingsclothiers sells clothing; KINGS test mode only" }
+  ]
 }

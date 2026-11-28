@@ -17,7 +17,7 @@ const run = async (d: string, allowed?: object) => {
   try { return (await runGuards(d, { only: ["no-paid-element"] }))[0]; } finally { delete process.env.PAID_ALLOWED_FILE; }
 };
 
-const SUBSCRIBE = `export default function Hero() {\n  return (\n    <div>\n      <a href="/subscribe">Subscribe</a>\n      <p>$9 /mo</p>\n    </div>\n  );\n}\n`;
+const SUBSCRIBE = `export default function Hero() {\n  return (\n    <div>\n      <a href="/subscribe">Subscribe</a>\n      <p>Pro: $9 /mo</p>\n    </div>\n  );\n}\n`;
 const CHECKOUT = `export async function POST() {\n  const s = await stripe.checkout.sessions.create({ mode: "subscription" });\n}\n`;
 const PORTAL = `export default function Account() {\n  return <a href="/api/billing-portal">Manage billing</a>;\n}\n`;
 const PORTAL_ROUTE = `export async function POST() {\n  return stripe.billingPortal.sessions.create({ customer });\n}\n`;
@@ -55,4 +55,28 @@ test("no source files -> FAIL (nothing would be checked); warn-only flag read fr
   const d = site("fx-empty", {});
   assert.match((await run(d))!.r.reasons.join(), /0 source files/);
   assert.ok(loadWarnOnly()["no-paid-element"], "fleet.json warnOnly names no-paid-element");
+});
+
+// Fleet scan 2026-11-28: ssdi/idhaw/hhq use /api/subscribe and /api/leads/subscribe for EMAIL
+// capture (Resend, no Stripe), and ssdi shows "$1,500/mo" as an SSDI fee estimate. Not paid.
+test("newsletter /api/subscribe (no checkout) and a non-plan $/mo figure -> green", async () => {
+  const d = site("fx-newsletter", {
+    "src/app/api/subscribe/route.ts": `import { Resend } from "resend";\nexport async function POST() { await resend.contacts.create({}); }\n`,
+    "src/app/api/leads/subscribe/route.ts": `export async function POST() { return Response.json({ ok: true }); }\n`,
+    "src/components/EmailCapture.tsx": `const res = await fetch('/api/subscribe', { method: 'POST' });\n`,
+    "src/components/FeeCalculator.tsx": `<p>National average ≈ $1,500/mo. Verify via SSA earnings record.</p>\n`,
+  });
+  const { r } = (await run(d))!;
+  assert.equal(r.status, "PASS", r.reasons.join("\n"));
+});
+
+test("fetch('/api/subscribe') whose route opens a Stripe checkout -> RED at the caller", async () => {
+  const d = site("fx-paid-subscribe", {
+    "src/app/api/subscribe/route.ts": `export async function POST() {\n  const session = await stripe.checkout.sessions.create({ mode: "subscription" });\n}\n`,
+    "src/components/Paywall.tsx": `<p>Unlimited, $19.99/month, cancel anytime</p>\nconst res = await fetch("/api/subscribe", { method: "POST" });\n`,
+  });
+  const all = (await run(d))!.r.reasons.join("\n");
+  assert.match(all, /src\/components\/Paywall\.tsx:2 checkout-call/);
+  assert.match(all, /src\/components\/Paywall\.tsx:1 price-per-month/);
+  assert.match(all, /src\/app\/api\/subscribe\/route\.ts:2 checkout-call/);
 });

@@ -27,10 +27,16 @@ const ALLOWED_LINE = /billingPortal|billing[-_]portal|\/portal\b|webhook/i;
 
 const RULES: { kind: string; re: RegExp }[] = [
   { kind: "paid-link", re: /(?:href|to|action|push|replace|redirect|location(?:\.href)?)\s*[=(:]\s*\{?\s*["'`]\/(pricing|upgrade|subscribe)(?:[/?#"'`]|$)/i },
-  { kind: "checkout-call", re: /redirectToCheckout|checkout\.sessions\.create|["'`]\/api\/(subscribe|checkout)(?:[/?"'`]|$)/ },
+  { kind: "checkout-call", re: /redirectToCheckout|checkout\.sessions\.create/ },
   { kind: "plan-copy", re: /upgrade to pro|go unlimited/i },
-  { kind: "price-per-month", re: /[$€£]\s?\d[\d,]*(?:\.\d+)?\s*(?:\}\s*)?(?:\/\s*mo(?:nth)?\b|per\s+month|a\s+month)/i },
+  // A price per month counts only beside plan words: "$1,500/mo" as a benefit estimate is not a plan.
+  { kind: "price-per-month", re: /^(?=.*\b(?:pro|unlimited|plan|plans|subscri\w*|billed|premium|upgrade|tier|cancel|free)\b).*[$€£]\s?\d[\d,]*(?:\.\d+)?\s*(?:\}\s*)?(?:\/\s*mo(?:nth)?\b|per\s+month|a\s+month)/i },
 ];
+// A call to /api/subscribe or /api/checkout is paid when that route opens a checkout, or when
+// the route is not in the scanned tree (cannot prove it is an email capture).
+const API_CALL = /["'`]\/api\/(subscribe|checkout)(?:[?"'`]|$)/;
+const CHECKOUT_IN_FILE = /redirectToCheckout|checkout\.sessions\.create/;
+/** Page routes only: an api/ route under /subscribe is flagged by its checkout call, if it has one. */
 const PAID_ROUTE = /(^|\/)(pricing|upgrade|subscribe)(\/|$)/i;
 
 function walk(dir: string, out: string[]) {
@@ -51,16 +57,23 @@ export function scanPaid(repoRoot: string, cfg: NoPaidConfig = {}): { files: num
   const files: string[] = [];
   for (const r of roots) walk(resolve(repoRoot, r), files);
   const findings: Finding[] = [];
+  const apiRoutes = new Map<string, boolean>(); // "subscribe" -> its route opens a checkout
+  for (const f of files) {
+    const m = relative(repoRoot, f).match(/(?:^|\/)(?:app|pages)\/api\/(subscribe|checkout)(?:\/route|\/index)?\.[jt]sx?$/);
+    if (m) { let body = ""; try { body = readFileSync(f, "utf8"); } catch {} apiRoutes.set(m[1], (apiRoutes.get(m[1]) ?? false) || CHECKOUT_IN_FILE.test(body)); }
+  }
   for (const f of [...new Set(files)].sort()) {
     const rel = relative(repoRoot, f);
     if (ALLOWED_PATH.test(rel) || exempt.some((e) => rel === e || rel.startsWith(e + "/"))) continue;
-    if (PAID_ROUTE.test(dirname(rel)) && /(^|\/)(page|route|index)\.[jt]sx?$|(^|\/)(pricing|upgrade|subscribe)\.[jt]sx?$/.test(rel)) findings.push({ file: rel, line: 1, kind: "paid-route", text: rel });
+    if (!/(^|\/)api\//.test(rel) && PAID_ROUTE.test(dirname(rel)) && /(^|\/)(page|route|index)\.[jt]sx?$|(^|\/)(pricing|upgrade|subscribe)\.[jt]sx?$/.test(rel)) findings.push({ file: rel, line: 1, kind: "paid-route", text: rel });
     else if (/(^|\/)pages\/(pricing|upgrade|subscribe)\.[jt]sx?$/.test(rel)) findings.push({ file: rel, line: 1, kind: "paid-route", text: rel });
     let text: string; try { text = readFileSync(f, "utf8"); } catch { continue; }
     text.split("\n").forEach((line, i) => {
       const t = line.trim();
       if (!t || t.startsWith("//") || t.startsWith("*") || t.startsWith("/*") || ALLOWED_LINE.test(t)) return;
-      for (const { kind, re } of RULES) if (re.test(t)) { findings.push({ file: rel, line: i + 1, kind, text: t.slice(0, 100) }); break; }
+      for (const { kind, re } of RULES) if (re.test(t)) { findings.push({ file: rel, line: i + 1, kind, text: t.slice(0, 100) }); return; }
+      const call = t.match(API_CALL);
+      if (call && apiRoutes.get(call[1]) !== false) findings.push({ file: rel, line: i + 1, kind: "checkout-call", text: t.slice(0, 100) });
     });
   }
   return { files: files.length, findings };
