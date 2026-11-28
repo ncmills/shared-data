@@ -23,7 +23,9 @@
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
 //   MISSING_FIELD <id>       sentence, url, citation or quote empty
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
-//   NUMBER_MISMATCH <id>     a number in the sentence (citation text stripped first) is not in the quote
+//   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
+//                            N-N, N:N-N, N.N) and years 1800-2100 are stripped from BOTH first (stripCites). The
+//                            citation field is not stripped from the sentence (it could hide a wrong number).
 //   NEGATION_MISMATCH <id>   exactly one of sentence / quote contains a negation word (the whole quote is
 //                            treated as the operative clause)
 //   STATUS_MISMATCH <id>     status file says "missing" for this id and the same quote hash
@@ -95,6 +97,16 @@ export function numbersIn(text: string): number[] {
     out.push(m[3] !== undefined ? WORD[m[3]] : TENS[m[1]] + WORD[m[2]]);
   }
   return out;
+}
+/** Remove section-like tokens (§ N, "section N", "sec. N", N-N, N:N-N, N.N statute numbers) and 4-digit years
+ *  1800-2100, so citations inside a sentence or quote are not read as rule numbers. Applied to BOTH sides. */
+export function stripCites(text: string): string {
+  return String(text ?? "").normalize("NFKC")
+    .replace(/§+\s*[\w.:-]*\d[\w.:-]*(?:\([\w]+\))*/g, " ")
+    .replace(/\b(?:sections?|secs?\.?|ss\.)\s*\d[\w.:-]*(?:\([\w]+\))*/gi, " ")
+    // N-N, N:N-N, N.N, 20-A:5-102 (a later segment must carry a digit, so "18-year-old" is kept)
+    .replace(/(?<![\w.])\d+[A-Za-z]?(?:[-:.][A-Za-z0-9]+)+(?:\([\w]+\))*(?![\w])/g, (m) => (/[-:.][A-Za-z]*\d/.test(m) ? " " : m))
+    .replace(/\b(?:18\d\d|19\d\d|20\d\d|2100)\b/g, " ");
 }
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
@@ -218,9 +230,9 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
       }
     }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));
-    const sentence = normalizeQuote(r.sentence!).split(normalizeQuote(r.citation!)).join(" ");
-    const inQuote = new Set(numbersIn(r.quote!));
-    const missing = [...new Set(numbersIn(sentence))].filter((n) => !inQuote.has(n));
+    const sentence = normalizeQuote(r.sentence!); // the citation field is NOT stripped: it could hide a wrong number
+    const inQuote = new Set(numbersIn(stripCites(r.quote!)));
+    const missing = [...new Set(numbersIn(stripCites(r.sentence!)))].filter((n) => !inQuote.has(n));
     if (missing.length) out.push(F(`NUMBER_MISMATCH ${id}`, `sentence number(s) ${missing.join(", ")} not in the quote`));
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
     if (sn !== qn) out.push(F(`NEGATION_MISMATCH ${id}`, sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"));

@@ -7,7 +7,7 @@ import { mkdtempSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { runGuards } from "./run.ts";
-import { normalizeQuote, quoteHash, numbersIn, hasNegation } from "./rule-quotes.ts";
+import { normalizeQuote, quoteHash, numbersIn, hasNegation, stripCites } from "./rule-quotes.ts";
 
 const NOW = new Date("2026-11-28T12:00:00Z");
 const QUOTE = "Any person 18 or more years of age who is of sound mind may make a will.";
@@ -93,6 +93,19 @@ test("3 NOT_OFFICIAL: http, foreign host, lookalike host", async () => {
 test("4 NUMBER_MISMATCH: 'at least 16' vs an 18 quote; citation numbers ignored; words = digits", async () => {
   assert.deepEqual(await keys(site({ rules: [{ ...good(), sentence: "A person must be at least 16 to make a will." }] })), ["NUMBER_MISMATCH MO.min_age"]);
   await green(site({ rules: [{ ...good(), sentence: "Under Mo. Rev. Stat. § 474.310 a person must be eighteen to make a will." }] }));
+});
+
+test("S2 citation text no longer hides a wrong number; section numbers and years are stripped instead (SN VETO sd105)", async () => {
+  const w = { ...good(), quote: "The will shall be signed by two witnesses." };
+  assert.deepEqual(await keys(site({ rules: [{ ...w, sentence: "A will needs 3 witnesses.", citation: "3" }] })), ["NUMBER_MISMATCH MO.min_age"]);
+  assert.deepEqual(await keys(site({ rules: [{ ...w, sentence: "A will needs 3 witnesses (3).", citation: "3" }] })), ["NUMBER_MISMATCH MO.min_age"]);
+  for (const sentence of ["Under § 474.320 a will needs two witnesses.", "Under section 33-2-1 (1998) a will needs two witnesses.",
+    "Per 20-A:5-102 and 2-504, a will needs two witnesses.", "Since 2019 a will needs 2 witnesses (Sec. 12)."]) {
+    await green(site({ rules: [{ ...w, sentence }] }));
+  }
+  // the quote's own section numbers and years do not count either
+  await green(site({ rules: [{ ...w, quote: "Under section 474.320 (1955), the will shall be signed by two witnesses.", sentence: "A will needs two witnesses." }] }));
+  assert.deepEqual(numbersIn(stripCites("§ 474.310 and section 12, 2-504, 1:2-3, in 1999: 18 people, 18-year-old")), [18, 18]);
 });
 
 test("5 NEGATION_MISMATCH both directions", async () => {
