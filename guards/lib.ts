@@ -6,7 +6,17 @@ import { resolve, extname } from "node:path";
 import { pathToFileURL } from "node:url";
 
 export type Status = "PASS" | "FAIL" | "COULD-NOT-RUN";
-export interface GuardResult { status: Status; reasons: string[]; checked?: string }
+/** One finding with a STABLE key (file plus URL / row id / sentence hash, never a bare line
+ *  number) so a site can baseline it in guards.config.json "baseline". */
+export interface Finding { key: string; msg: string }
+export interface BaselineRow { guard: string; key: string; fixUnit: string }
+export interface GuardResult {
+  status: Status; reasons: string[]; checked?: string;
+  /** Every finding, uncapped. A FAIL without findings is keyed on each reason text. */
+  findings?: Finding[];
+  /** Findings matched by a baseline row (set by run.ts). */
+  baselined?: (Finding & { fixUnit: string })[];
+}
 export interface SiteConfig {
   site?: string;
   /** false = this repo does not consume shared-data (pin-age reports n/a). */
@@ -14,12 +24,20 @@ export interface SiteConfig {
   guards?: Record<string, unknown>;
   /** guardId -> { ruling, reason }. Only a CONTROL ruling id turns a missing guard off. */
   optOut?: Record<string, { ruling?: string; reason?: string }>;
+  /** Known findings that fail on real data today, one row each, each naming its fix unit.
+   *  May only shrink (run.ts --check-baseline-shrinks). */
+  baseline?: BaselineRow[];
 }
 export interface GuardCtx { repoRoot: string; config: SiteConfig; now: Date; sharedDataDir: string }
 export type Guard = (cfg: any, ctx: GuardCtx) => Promise<GuardResult>;
 
 export const pass = (checked: string): GuardResult => ({ status: "PASS", reasons: [], checked });
 export const fail = (reasons: string[], checked?: string): GuardResult => ({ status: "FAIL", reasons, checked });
+/** FAIL from keyed findings: reasons = capped messages (display), findings = all of them. */
+export const failF = (findings: Finding[], checked?: string, n = 8): GuardResult =>
+  ({ status: "FAIL", reasons: cap(findings.map((f) => f.msg), n), checked, findings });
+/** Plain-message finding: the key is the message text (config errors, which do not drift). */
+export const msgF = (msg: string): Finding => ({ key: msg, msg });
 export const cnr = (reason: string): GuardResult => ({ status: "COULD-NOT-RUN", reasons: [reason] });
 
 /** Dotted-path lookup; "" or undefined returns the object itself. */

@@ -69,6 +69,13 @@
       "registry": "guards/claims.yml"
     }
   },
+  "baseline": [
+    {
+      "guard": "stale-datasets",
+      "key": "src/data/offices.ts#OFFICES|office-12|stale",
+      "fixUnit": "EXAMPLE-OFFICES-REFRESH"
+    }
+  ],
   "optOut": {
     "_example": {
       "ruling": "CONTROL-RULING-ID",
