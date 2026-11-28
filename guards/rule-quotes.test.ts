@@ -178,6 +178,14 @@ test("M2 UNLISTED_RULE per path under ruleFields; one rule no longer covers a wh
   await green(site({ cfg, data, rules: [good(), ks, ksw] }));
 });
 
+test("S3 './' and duplicate slashes normalised in ruleFiles, where and ruleFields (SN VETO sd105)", async () => {
+  const where = ".//data//states/all_states.json#MO.minimum_age";
+  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence } } };
+  await green(site({ cfg: { ...CFG, ruleFiles: ["./data/states/all_states.json"] }, data }));
+  await green(site({ cfg: { ...CFG, ruleFiles: ["data/./states//all_states.json"] }, rules: [{ ...good(), where }], data }));
+  await green(site({ cfg: { ...CFG, ruleFiles: ["./data/states/all_states.json"], ruleFields: ["*.minimum_age"] }, rules: [{ ...good(), where }], data }));
+});
+
 test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the mechanical checks", async () => {
   // void vs voidable: same numbers, no negation either side -> not caught here.
   await green(site({ rules: [{ ...good(), sentence: "In Missouri a gift to a witness is void.",

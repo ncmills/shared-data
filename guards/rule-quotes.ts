@@ -12,6 +12,7 @@
 // `where` syntax: "<file>#<path>", file relative to the repo root; path = dot/bracket path into that JSON file:
 //   "data/states/all_states.json#MO.minimum_age", "data/x.json#states[12].witnesses". The value must be a string
 //   or an array of strings (joined with a space).
+// File spellings in ruleFiles, where and ruleFields are normalised ("./" segments and duplicate slashes dropped).
 // ruleFields (config, optional): path patterns whose string leaves are rule text, "*" = any key or index at that
 //   level, e.g. ["*.minimum_age", "*.witnesses"]. A plain pattern applies to every ruleFiles file;
 //   "<file>#<pattern>" scopes it to one file.
@@ -138,6 +139,12 @@ function* matchPattern(o: unknown, pat: Tok[], at: Tok[] = []): Generator<[Tok[]
   for (const [k, v] of entries) if (h === "*" || String(h) === String(k)) yield* matchPattern(v, t, [...at, k]);
 }
 
+/** Repo-relative file spelling: drop "./" segments and duplicate slashes, so "./data//x.json" === "data/x.json". */
+export const normFile = (f: string) => {
+  const parts = String(f ?? "").trim().split("/").filter((x, i) => x !== "." && (x !== "" || i === 0));
+  return parts.join("/");
+};
+
 interface Rule { id?: string; sentence?: string; url?: string; citation?: string; quote?: string; where?: string; added?: string }
 interface Check { id?: string; url?: string; quoteHash?: string; status?: string; checkedAt?: string }
 
@@ -171,7 +178,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   } catch (e) {
     return failF([F("NO_RULES_FILE", `${rulesFile} missing or unreadable: ${(e as Error).message}`)]);
   }
-  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles : [];
+  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles.map(normFile).filter(Boolean) : [];
   if (isRuleSite && (rules.length === 0 || ruleFiles.length === 0)) {
     const site = String(ctx.config.site);
     return failF([
@@ -204,7 +211,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string } | string => {
     const i = where.indexOf("#");
     if (i <= 0) return `"${where}" is not "<file>#<path>"`;
-    const file = where.slice(0, i), toks = parsePath(where.slice(i + 1));
+    const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
     if (!toks) return `bad path "${where.slice(i + 1)}"`;
     const d = loadData(file);
     if (d.err !== undefined) return `${file}: ${d.err}`;
@@ -256,7 +263,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const reported = new Set<string>();
     for (const field of ruleFields) {
       const hash = field.indexOf("#");
-      const files = hash > 0 ? [field.slice(0, hash)] : ruleFiles;
+      const files = hash > 0 ? [normFile(field.slice(0, hash))] : ruleFiles;
       const pat = parsePath(hash > 0 ? field.slice(hash + 1) : field);
       if (!pat) { out.push(F(`BAD_RULE_FIELD ${field}`, `ruleFields entry is not a path pattern`)); continue; }
       for (const f of files) {
@@ -269,7 +276,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
       }
     }
   } else for (const f of ruleFiles) {
-    if (!rules.some((r) => { const w = String(r?.where ?? ""); return w === f || w.startsWith(f + "#"); })) {
+    if (!rules.some((r) => normFile(String(r?.where ?? "").split("#")[0]) === f)) {
       out.push(F(`UNLISTED_RULE_FILE ${f}`, `no rule in ${rulesFile} has a "where" pointing into it`));
     }
   }
