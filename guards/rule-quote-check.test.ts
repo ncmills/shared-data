@@ -91,6 +91,8 @@ function siteDir(rules: object[], checks?: object[]) {
   writeFileSync(join(d, "guards.config.json"), JSON.stringify({ site: "idhaw", sharedData: false, guards: { "rule-quotes": {
     rulesFile: "data/rule-quotes.json", officialHosts: HOSTS, statusFile: "guards/rule-quote-status.json", ruleFiles: ["data/states/all_states.json"] } } }));
   writeFileSync(join(d, "data/rule-quotes.json"), JSON.stringify({ rules }));
+  // Part A M2 resolves `where`: write the page data each rule points at (data/states/all_states.json#MO).
+  writeFileSync(join(d, "data/states/all_states.json"), JSON.stringify({ MO: "In Missouri you must be 18 or older to make a will." }));
   if (checks) writeFileSync(join(d, "guards/rule-quote-status.json"), JSON.stringify({ checks }));
   return d;
 }
