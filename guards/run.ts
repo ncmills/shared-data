@@ -223,7 +223,7 @@ export function applyScopeFloor(config: SiteConfig, site: string | undefined, lo
   });
 }
 
-export function applyCeiling(config: SiteConfig, site: string | undefined, loaded: { ceiling: Ceiling; error?: string; file?: string }, results: { id: string; r: GuardResult }[]) {
+export function applyCeiling(config: SiteConfig, site: string | undefined, loaded: { ceiling: Ceiling; error?: string; fatal?: boolean; file?: string }, results: { id: string; r: GuardResult }[]) {
   const rows = Array.isArray(config.baseline) ? config.baseline : [];
   if (loaded.error && (loaded.fatal || rows.length)) return [...results, { id: "baseline-ceiling", r: fail([loaded.error]) }];
   const allowed = new Set((loaded.ceiling.rows ?? []).map(rowId));
@@ -237,9 +237,9 @@ export function applyCeiling(config: SiteConfig, site: string | undefined, loade
 /** Current findings as baseline rows: already-baselined rows keep their fixUnit, new ones get
  *  "TODO" (which the validator rejects, so a human names the unit before it lands). Writes nothing. */
 export function baselineRows(results: { id: string; r: GuardResult }[]): BaselineRow[] {
-  return results.filter((x) => x.id !== "baseline").flatMap(({ id, r }) => [
+  return results.filter((x) => x.id !== "baseline" && x.id !== "baseline-ceiling").flatMap(({ id, r }) => [
     ...(r.baselined ?? []).map((b) => ({ guard: id, key: b.key, fixUnit: b.fixUnit })),
-    ...(r.status === "FAIL" ? findingsOf(r) : []).filter((f) => !f.key.startsWith("stale-baseline:")).map((f) => ({ guard: id, key: f.key, fixUnit: "TODO" })),
+    ...(r.status === "FAIL" ? findingsOf(r) : []).filter((f) => !f.key.startsWith("stale-baseline:") && !f.key.startsWith("SCOPE BELOW FLOOR")).map((f) => ({ guard: id, key: f.key, fixUnit: "TODO" })),
   ]);
 }
 

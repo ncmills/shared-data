@@ -2,7 +2,7 @@
 // baseline in guards.config.json, one row per finding, each naming its fix unit.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, writeFileSync, readFileSync } from "node:fs";
+import { mkdtempSync, writeFileSync, readFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { execFileSync } from "node:child_process";
@@ -18,7 +18,11 @@ const red = () => makeFixture("red", mkdtempSync(join(tmpdir(), "bl-red-")));
 const edit = (d: string, f: (c: any) => void) => {
   const p = join(d, "guards.config.json"); const c = JSON.parse(readFileSync(p, "utf8")); f(c); writeFileSync(p, JSON.stringify(c, null, 2));
 };
-const run = (d: string) => runGuards(d, { only: ONLY, now });
+// Each fixture gets its own ceiling dir (<d>.ceil) and an empty build env, so the tests never
+// read the real guards/baselines or the CI's GITHUB_REPOSITORY.
+const ceilDir = (d: string) => `${d}.ceil`;
+const ceil = (d: string, c: object, site = "fixture-red") => { mkdirSync(ceilDir(d), { recursive: true }); writeFileSync(join(ceilDir(d), `${site}.json`), JSON.stringify({ site, ...c })); };
+const run = (d: string, env: NodeJS.ProcessEnv = {}) => runGuards(d, { only: ONLY, now, ceilingDir: ceilDir(d), env });
 const status = async (d: string) => Object.fromEntries((await run(d)).map((x) => [x.id, x.r.status]));
 const seed = async (d: string) => baselineRows(await run(d)).map((b) => ({ ...b, fixUnit: "UNIT-1" }));
 
@@ -31,7 +35,7 @@ test("new finding not in the baseline FAILs", async () => {
 test("every current finding baselined -> PASS, printed as BASELINE", async () => {
   const d = red(); const rows = await seed(d);
   assert.ok(rows.length >= 3, JSON.stringify(rows));
-  edit(d, (c) => { c.baseline = rows; });
+  edit(d, (c) => { c.baseline = rows; }); ceil(d, { rows });
   const res = await run(d);
   for (const { id, r } of res) {
     assert.equal(r.status, "PASS", `${id}: ${r.reasons.join("; ")}`);
@@ -41,7 +45,7 @@ test("every current finding baselined -> PASS, printed as BASELINE", async () =>
 
 test("baseline covering only some findings still FAILs on the rest", async () => {
   const d = red(); const rows = await seed(d);
-  edit(d, (c) => { c.baseline = rows.slice(1); });
+  edit(d, (c) => { c.baseline = rows.slice(1); }); ceil(d, { rows });
   const res = await run(d);
   const failed = res.filter((x) => x.r.status === "FAIL");
   assert.equal(failed.length, 1);
