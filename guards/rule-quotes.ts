@@ -11,6 +11,8 @@
 //
 // Faults (Finding key = "<FAULT> <id|file>", stable, so the shrink-only baseline works):
 //   NO_RULES_FILE            site is in fleet.json "ruleSites" and has no config, or the rules file is missing/unreadable
+//   NO_RULES <site>          a ruleSites site whose rules file has zero rules
+//   NO_RULE_FILES <site>     a ruleSites site whose config has no (or an empty) ruleFiles list
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
 //   MISSING_FIELD <id>       sentence, url, citation or quote empty
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
@@ -109,6 +111,14 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   } catch (e) {
     return failF([F("NO_RULES_FILE", `${rulesFile} missing or unreadable: ${(e as Error).message}`)]);
   }
+  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles : [];
+  if (isRuleSite && (rules.length === 0 || ruleFiles.length === 0)) {
+    const site = String(ctx.config.site);
+    return failF([
+      ...(rules.length === 0 ? [F(`NO_RULES ${site}`, `${rulesFile} has no rules on a rule site`)] : []),
+      ...(ruleFiles.length === 0 ? [F(`NO_RULE_FILES ${site}`, `guards["rule-quotes"].ruleFiles is missing or empty on a rule site`)] : []),
+    ]);
+  }
   const hosts: string[] = Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [];
   const statusFile = String(cfg.statusFile ?? "guards/rule-quote-status.json");
   let checks: Check[] = [];
@@ -141,7 +151,6 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
         : c.status === "fetch-failed" && c.quoteHash === h ? `last fetch failed ${c.checkedAt}` : `quote changed since the check of ${c.checkedAt}`));
     }
   }
-  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles : [];
   for (const f of ruleFiles) {
     if (!rules.some((r) => { const w = String(r?.where ?? ""); return w === f || w.startsWith(f + "#"); })) {
       out.push(F(`UNLISTED_RULE_FILE ${f}`, `no rule in ${rulesFile} has a "where" pointing into it`));

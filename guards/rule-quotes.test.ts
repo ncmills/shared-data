@@ -50,6 +50,15 @@ test("1 NO_RULES_FILE: rule site without config FAILs; non-rule site without con
   await green(site());
 });
 
+test("M1 NO_RULES / NO_RULE_FILES on a rule site (SN VETO sd105)", async () => {
+  assert.deepEqual(await keys(site({ rules: [] })), ["NO_RULES idhaw"]);
+  assert.deepEqual(await keys(site({ cfg: { ...CFG, ruleFiles: [] } })), ["NO_RULE_FILES idhaw"]);
+  const { ruleFiles: _omit, ...noFiles } = CFG;
+  assert.deepEqual(await keys(site({ cfg: noFiles })), ["NO_RULE_FILES idhaw"]);
+  await green(site({ site: "fixture-red", rules: [], cfg: { ...CFG, ruleFiles: [] } })); // not a rule site: empty is allowed
+  await green(site());
+});
+
 test("1b NO_RULES_FILE baselined -> BASELINE, not FAIL (when within the ceiling)", async () => {
   const row = { guard: "rule-quotes", key: "NO_RULES_FILE", fixUnit: "IDHAW-WRONG-LAW-P0-C" };
   const d = site({ cfg: null, baseline: [row] }); ceil(d, [row]);
