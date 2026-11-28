@@ -116,3 +116,17 @@ test("rows with no finite actual_usd count as est_usd: 50 no-cost calls close th
   writeFileSync(ledger, JSON.stringify({ day: "2026-11-24", est_usd: 0.6, actual_usd: null }) + "\n");
   assert.equal(spentOn("2026-11-24", ledger), 0.6);
 });
+
+test("the router text survives: researchResults carries {taskId,text,costUsd,model}; non-finite cost falls back to the estimate", async () => {
+  const ledger = tmp();
+  const costs = [0.1, Number.NaN];
+  let i = 0;
+  const { d } = deps(ledger, 0, 2, [], () => ({ text: `body-${i}`, costUsd: costs[i++], model: "stub-model" }));
+  const r = await runGrowthDaily(opts(), d, ON);
+  assert.equal(r.researchResults.length, 2);
+  assert.deepEqual(r.researchResults[0], { taskId: "golf:cell-0", text: "body-0", costUsd: 0.1, model: "stub-model" });
+  assert.equal(r.researchResults[1].text, "body-1");
+  assert.ok(Number.isFinite(r.researchResults[1].costUsd) && r.researchResults[1].costUsd > 0, "NaN cost -> estUsd");
+  // and the NaN row in the ledger still counts (step 1): not zero
+  assert.ok(spentOn("2026-11-24", ledger) > 0.1);
+});

@@ -183,6 +183,8 @@ export interface SpendOutcome {
   calls: number;
   spentUsd: number;
   stopped: string | null;
+  /** The router text for every call made (it used to be discarded). costUsd falls back to estUsd when not finite. */
+  results: { taskId: string; text: string; costUsd: number; model: string }[];
 }
 
 /**
@@ -196,7 +198,7 @@ export async function spendOnResearch(
   tasks: GapTask[],
   env: NodeJS.ProcessEnv,
 ): Promise<SpendOutcome> {
-  const out: SpendOutcome = { calls: 0, spentUsd: 0, stopped: null };
+  const out: SpendOutcome = { calls: 0, spentUsd: 0, stopped: null, results: [] };
   if (!opts.paid) return out;
   if (env[ENABLE_ENV] !== "1") throw new Error(NOT_RULED_MESSAGE);
   const day = utcDay(opts.now);
@@ -219,8 +221,10 @@ export async function spendOnResearch(
       { ts: opts.now.toISOString(), day, job: RESEARCH_JOB_TYPE, model: r.model, est_usd: estUsd, actual_usd: r.costUsd },
       deps.spendLedger,
     );
+    const costUsd = Number.isFinite(r.costUsd) ? r.costUsd : estUsd;
     out.calls++;
-    out.spentUsd += r.costUsd;
+    out.spentUsd += costUsd;
+    out.results.push({ taskId: t.id, text: r.text, costUsd, model: r.model });
   }
   return out;
 }
@@ -230,6 +234,8 @@ export interface GrowthResult {
   ledger: Ledger;
   est: CallEstimate;
   modelCalls: number;
+  /** Router text per paid call. Nothing consumes it yet (the ingest step is not wired); it is exposed so it is not lost. */
+  researchResults: SpendOutcome["results"];
 }
 
 export async function runGrowthDaily(
@@ -301,7 +307,7 @@ export async function runGrowthDaily(
       `${opts.ledgerPath ? `; wrote ${opts.ledgerPath}` : ""}`,
   );
   for (const r of ledger.reasons) log(`    RED: ${r}`);
-  return { ledger, est, modelCalls: spent.calls };
+  return { ledger, est, modelCalls: spent.calls, researchResults: spent.results };
 }
 
 function brandsForRow(row: Record<string, unknown>): string[] {
