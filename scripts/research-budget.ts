@@ -56,7 +56,9 @@ export function readSpend(path: string): SpendRow[] {
 export function spentOn(day: string, path: string): number {
   return readSpend(path)
     .filter((r) => r.day === day)
-    .reduce((n, r) => n + (Number.isFinite(r.actual_usd) ? r.actual_usd : 0), 0);
+    // Fail CLOSED: a row with no finite actual cost counts as its estimate, never as 0
+    // (else 50 no-cost calls leave the $1 cap open). No finite estimate either: 0 (nothing to count).
+    .reduce((n, r) => n + (Number.isFinite(r.actual_usd) ? r.actual_usd : Number.isFinite(r.est_usd) ? r.est_usd : 0), 0);
 }
 
 /** true only if today's actual + the estimate stays within the cap. */

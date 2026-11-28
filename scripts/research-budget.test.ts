@@ -102,3 +102,17 @@ test("nothing in the repo sets the enable env", () => {
   const out = readFileSync(new URL("./growth-daily.ts", import.meta.url), "utf8");
   assert.ok(!/process\.env\.SHARED_DATA_RESEARCH_ENABLED\s*=/.test(out));
 });
+
+test("rows with no finite actual_usd count as est_usd: 50 no-cost calls close the cap (SN veto, fail closed)", () => {
+  const ledger = tmp();
+  let lines = "";
+  for (let i = 0; i < 50; i++) {
+    lines += JSON.stringify({ ts: "2026-11-24T01:00:00Z", day: "2026-11-24", job: "shared_data_research", model: "m", est_usd: 0.05 }) + "\n";
+  }
+  writeFileSync(ledger, lines);
+  assert.ok(spentOn("2026-11-24", ledger) >= 2.5 - 1e-9);
+  assert.equal(canSpend(0.05, "2026-11-24", ledger), false);
+  // null / NaN-ish actuals are the same fault
+  writeFileSync(ledger, JSON.stringify({ day: "2026-11-24", est_usd: 0.6, actual_usd: null }) + "\n");
+  assert.equal(spentOn("2026-11-24", ledger), 0.6);
+});
