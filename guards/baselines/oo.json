@@ -33,11 +33,6 @@
     },
     {
       "guard": "duplicate-assets",
-      "key": "url:src/data/image-cache.json|unsplash:photo-1773415626636-7bff9d6a682c",
-      "fixUnit": "shared-image-cache-dedupe"
-    },
-    {
-      "guard": "duplicate-assets",
       "key": "url:src/data/image-cache.json|images.pexels.com/photos/6782458/pexels-photo-6782458.jpeg",
       "fixUnit": "shared-image-cache-dedupe"
     }
