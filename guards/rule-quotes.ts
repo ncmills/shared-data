@@ -6,8 +6,15 @@
 // Rules file (per site, default data/rule-quotes.json):
 //   { "rules": [ { "id", "sentence", "url", "citation", "quote", "where": "<file>#<path>", "added"?: "YYYY-MM-DD" } ] }
 // Config: guards.config.json guards["rule-quotes"] =
-//   { rulesFile?, officialHosts: [host], statusFile?: "guards/rule-quote-status.json", ruleFiles: [file] }
+//   { rulesFile?, officialHosts: [host], statusFile?: "guards/rule-quote-status.json", ruleFiles: [file], ruleFields?: [pattern] }
 // Status file (written by Part B): { "checks": [ { id, url, quoteHash, status: "present"|"missing"|"fetch-failed", checkedAt } ] }
+//
+// `where` syntax: "<file>#<path>", file relative to the repo root; path = dot/bracket path into that JSON file:
+//   "data/states/all_states.json#MO.minimum_age", "data/x.json#states[12].witnesses". The value must be a string
+//   or an array of strings (joined with a space).
+// ruleFields (config, optional): path patterns whose string leaves are rule text, "*" = any key or index at that
+//   level, e.g. ["*.minimum_age", "*.witnesses"]. A plain pattern applies to every ruleFiles file;
+//   "<file>#<pattern>" scopes it to one file.
 //
 // Faults (Finding key = "<FAULT> <id|file>", stable, so the shrink-only baseline works):
 //   NO_RULES_FILE            site is in fleet.json "ruleSites" and has no config, or the rules file is missing/unreadable
@@ -23,7 +30,14 @@
 //   UNCHECKED <id>           no status entry and the rule has no `added` date or was added > 7 days ago;
 //                            or the entry's quoteHash differs and the entry is > 7 days old;
 //                            or the entry is "fetch-failed" and > 7 days old
-//   UNLISTED_RULE_FILE <f>   a ruleFiles entry with no rule whose `where` points into it (per file, not per sentence)
+//   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
+//                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
+//   SENTENCE_DRIFT <id>      normalizeQuote(text at `where`, arrays joined with " ") does not contain
+//                            normalizeQuote(sentence): the page shows something other than the checked sentence
+//   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
+//                            rule's `where` targets (a where on an array covers its elements)
+//   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
+//   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
 //
 // NUMBER words recognised (both sides map to the same value as digits):
@@ -81,6 +95,33 @@ export function numbersIn(text: string): number[] {
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
 
+type Tok = string | number;
+/** "a.b[2].c" -> ["a","b",2,"c"]; null when the path is empty or malformed. */
+export function parsePath(p: string): Tok[] | null {
+  const toks: Tok[] = []; let rest = p;
+  while (rest.length) {
+    const m = /^(?:\.?([^.[\]]+)|\[(\d+)\])/.exec(rest);
+    if (!m || (toks.length === 0 && rest.startsWith("."))) return null;
+    toks.push(m[2] !== undefined ? Number(m[2]) : m[1]); rest = rest.slice(m[0].length);
+  }
+  return toks.length ? toks : null;
+}
+const fmtPath = (t: Tok[]) => t.map((x, i) => (typeof x === "number" ? `[${x}]` : i ? `.${x}` : x)).join("");
+/** Every string leaf at or under `o`, with its path. */
+function* stringLeaves(o: unknown, at: Tok[]): Generator<Tok[]> {
+  if (typeof o === "string") yield at;
+  else if (Array.isArray(o)) for (let i = 0; i < o.length; i++) yield* stringLeaves(o[i], [...at, i]);
+  else if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) yield* stringLeaves(v, [...at, k]);
+}
+/** Nodes matching a ruleFields pattern ("*" = any key or index at that level). */
+function* matchPattern(o: unknown, pat: Tok[], at: Tok[] = []): Generator<[Tok[], unknown]> {
+  if (!pat.length) { yield [at, o]; return; }
+  if (o === null || typeof o !== "object") return;
+  const [h, ...t] = pat;
+  const entries: [Tok, unknown][] = Array.isArray(o) ? o.map((v, i) => [i, v]) : Object.entries(o);
+  for (const [k, v] of entries) if (h === "*" || String(h) === String(k)) yield* matchPattern(v, t, [...at, k]);
+}
+
 interface Rule { id?: string; sentence?: string; url?: string; citation?: string; quote?: string; where?: string; added?: string }
 interface Check { id?: string; url?: string; quoteHash?: string; status?: string; checkedAt?: string }
 
@@ -129,12 +170,43 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   }
   const out: Finding[] = [];
   const seen = new Set<string>();
+  const dataCache = new Map<string, { v?: unknown; err?: string }>();
+  const loadData = (f: string) => {
+    if (!dataCache.has(f)) {
+      try { dataCache.set(f, { v: JSON.parse(readFileSync(resolve(ctx.repoRoot, f), "utf8")) }); }
+      catch (e) { dataCache.set(f, { err: (e as Error).message }); }
+    }
+    return dataCache.get(f)!;
+  };
+  /** where -> [file, path tokens, displayed text] or an error string. */
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string } | string => {
+    const i = where.indexOf("#");
+    if (i <= 0) return `"${where}" is not "<file>#<path>"`;
+    const file = where.slice(0, i), toks = parsePath(where.slice(i + 1));
+    if (!toks) return `bad path "${where.slice(i + 1)}"`;
+    const d = loadData(file);
+    if (d.err !== undefined) return `${file}: ${d.err}`;
+    let v: unknown = d.v;
+    for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
+    if (typeof v === "string") return { file, toks, text: v };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" ") };
+    return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
+  };
+  const targets: { file: string; toks: Tok[] }[] = [];
   for (const r of rules) {
     const id = String(r?.id ?? "").trim() || "(no id)";
     if (seen.has(id)) out.push(F(`DUPLICATE_ID ${id}`, `rule id used more than once in ${rulesFile}`));
     seen.add(id);
     const empty = (["sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
+    const w = resolveWhere(String(r.where ?? "").trim());
+    if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
+    else {
+      targets.push(w);
+      if (!normalizeQuote(w.text).includes(normalizeQuote(r.sentence!))) {
+        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not contain the rule sentence`));
+      }
+    }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));
     const sentence = normalizeQuote(r.sentence!).split(normalizeQuote(r.citation!)).join(" ");
     const inQuote = new Set(numbersIn(r.quote!));
@@ -151,7 +223,26 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
         : c.status === "fetch-failed" && c.quoteHash === h ? `last fetch failed ${c.checkedAt}` : `quote changed since the check of ${c.checkedAt}`));
     }
   }
-  for (const f of ruleFiles) {
+  const ruleFields: string[] | undefined = Array.isArray(cfg.ruleFields) ? cfg.ruleFields : undefined;
+  if (ruleFields) {
+    const covered = (file: string, leaf: Tok[]) => targets.some((t) => t.file === file && t.toks.length <= leaf.length
+      && t.toks.every((x, i) => String(x) === String(leaf[i])));
+    const reported = new Set<string>();
+    for (const field of ruleFields) {
+      const hash = field.indexOf("#");
+      const files = hash > 0 ? [field.slice(0, hash)] : ruleFiles;
+      const pat = parsePath(hash > 0 ? field.slice(hash + 1) : field);
+      if (!pat) { out.push(F(`BAD_RULE_FIELD ${field}`, `ruleFields entry is not a path pattern`)); continue; }
+      for (const f of files) {
+        const d = loadData(f);
+        if (d.err !== undefined) { if (!reported.has(f)) out.push(F(`BAD_WHERE ${f}`, `rule file unreadable: ${d.err}`)); reported.add(f); continue; }
+        for (const [at, node] of matchPattern(d.v, pat)) for (const leaf of stringLeaves(node, at)) {
+          const key = `${f}#${fmtPath(leaf)}`;
+          if (!reported.has(key) && !covered(f, leaf)) { reported.add(key); out.push(F(`UNLISTED_RULE ${key}`, `no rule's "where" targets this ${field} text`)); }
+        }
+      }
+    }
+  } else for (const f of ruleFiles) {
     if (!rules.some((r) => { const w = String(r?.where ?? ""); return w === f || w.startsWith(f + "#"); })) {
       out.push(F(`UNLISTED_RULE_FILE ${f}`, `no rule in ${rulesFile} has a "where" pointing into it`));
     }

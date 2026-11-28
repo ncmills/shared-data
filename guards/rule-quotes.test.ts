@@ -16,9 +16,20 @@ const good = () => ({ id: "MO.min_age", sentence: "In Missouri you must be 18 or
   quote: QUOTE, where: "data/states/all_states.json#MO.minimum_age", added: "2026-11-27" });
 const CFG = { rulesFile: "data/rule-quotes.json", officialHosts: ["revisor.mo.gov"], statusFile: "guards/rule-quote-status.json", ruleFiles: ["data/states/all_states.json"] };
 
-function site(o: { site?: string; cfg?: object | null; rules?: object[] | null; checks?: object[]; baseline?: object[] } = {}) {
+/** Put `v` at a "<file>#a.b[2].c" target inside the files map (creates objects/arrays on the way). */
+function put(files: Record<string, any>, where: string, v: unknown) {
+  const [f, p] = where.split("#");
+  const toks = [...p.matchAll(/([^.[\]]+)|\[(\d+)\]/g)].map((m) => (m[2] !== undefined ? Number(m[2]) : m[1]));
+  let o = (files[f] ??= typeof toks[0] === "number" ? [] : {});
+  toks.forEach((t, i) => { if (i === toks.length - 1) o[t] = v; else o = (o[t] ??= typeof toks[i + 1] === "number" ? [] : {}); });
+}
+function site(o: { site?: string; cfg?: object | null; rules?: object[] | null; checks?: object[]; baseline?: object[]; data?: Record<string, unknown> } = {}) {
   const d = mkdtempSync(join(tmpdir(), "rq-"));
   mkdirSync(join(d, "data/states"), { recursive: true }); mkdirSync(join(d, "guards"), { recursive: true });
+  // The page data each rule's `where` points at: by default it shows exactly the rule's sentence.
+  const files: Record<string, any> = {};
+  if (!o.data) for (const r of (o.rules ?? [good()]) as any[]) if (r?.where?.includes("#")) put(files, r.where, r.sentence);
+  for (const [f, v] of Object.entries(o.data ?? files)) writeFileSync(join(d, f), JSON.stringify(v));
   const guards = o.cfg === null ? {} : { "rule-quotes": o.cfg ?? CFG };
   writeFileSync(join(d, "guards.config.json"), JSON.stringify({ site: o.site ?? "idhaw", sharedData: false, guards, baseline: o.baseline }));
   if (o.rules !== null) writeFileSync(join(d, "data/rule-quotes.json"), JSON.stringify({ rules: o.rules ?? [good()] }));
@@ -107,6 +118,30 @@ test("7 UNLISTED_RULE_FILE", async () => {
   assert.deepEqual(await keys(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] } })), ["UNLISTED_RULE_FILE data/witnesses.json"]);
   await green(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] },
     rules: [good(), { ...good(), id: "MO.witnesses", sentence: "Two witnesses must sign.", quote: "signed by two or more competent witnesses", where: "data/witnesses.json#MO" }] }));
+});
+
+test("M2 BAD_WHERE / SENTENCE_DRIFT: where is resolved and compared (SN VETO sd105)", async () => {
+  const S = good().sentence;
+  assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: { minimum_age: "Married minors may make a will." } } } })), ["SENTENCE_DRIFT MO.min_age"]);
+  assert.deepEqual(await keys(site({ data: {} })), ["BAD_WHERE MO.min_age"], "file absent");
+  assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: {} } } })), ["BAD_WHERE MO.min_age"], "path absent");
+  assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: { minimum_age: { x: S } } } } })), ["BAD_WHERE MO.min_age"], "path is an object");
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), where: "" }], data: {} })), ["BAD_WHERE MO.min_age", "UNLISTED_RULE_FILE data/states/all_states.json"], "no where");
+  // page text may be longer than the sentence, with other case/spacing
+  await green(site({ data: { "data/states/all_states.json": { MO: { minimum_age: `Note:  ${S.toUpperCase()} See below.` } } } }));
+  // bracket paths and arrays of strings (joined)
+  const w = "data/states/all_states.json#states[1].witnesses";
+  await green(site({ rules: [{ ...good(), where: w }], data: { "data/states/all_states.json": { states: [{}, { witnesses: ["In Missouri you must be 18", "or older to make a will."] }] } } }));
+});
+
+test("M2 UNLISTED_RULE per path under ruleFields; one rule no longer covers a whole file", async () => {
+  const cfg = { ...CFG, ruleFields: ["*.minimum_age", "*.witnesses"] };
+  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence, name: "Missouri" }, KS: { minimum_age: "Kansas: 18.", witnesses: ["two", "credible"] } } };
+  assert.deepEqual((await keys(site({ cfg, data }))).sort(),
+    ["UNLISTED_RULE data/states/all_states.json#KS.minimum_age", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[0]", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[1]"]);
+  const ks = { ...good(), id: "KS.min_age", sentence: "Kansas: 18.", where: "data/states/all_states.json#KS.minimum_age" };
+  const ksw = { ...good(), id: "KS.witnesses", sentence: "credible", where: "data/states/all_states.json#KS.witnesses" };
+  await green(site({ cfg, data, rules: [good(), ks, ksw] }));
 });
 
 test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the mechanical checks", async () => {
