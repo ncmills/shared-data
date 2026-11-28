@@ -1,6 +1,12 @@
 {
   "site": "proposalmoon",
-  "rows": [],
+  "rows": [
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/long-way-trips.ts",
+      "fixUnit": "pm-long-way-sourcing"
+    }
+  ],
   "scopeFloor": {
     "duplicate-assets": {
       "urlSources": [
