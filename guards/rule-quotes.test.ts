@@ -114,6 +114,27 @@ test("6 STATUS_MISMATCH and UNCHECKED", async () => {
   await green(site({ rules: [{ ...good(), added: "2026-11-01" }], checks: chk({}) }));
 });
 
+test("M3 status bypasses closed: BAD_STATUS, FUTURE_DATE, url match, 14-day expiry, BAD_STATUS_FILE (SN VETO sd105)", async () => {
+  const h = quoteHash(QUOTE);
+  const chk = (o: object) => [{ id: "MO.min_age", url: good().url, quoteHash: h, status: "present", checkedAt: "2026-11-27T00:00:00Z", ...o }];
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), added: "2099-01-01" }] })), ["FUTURE_DATE MO.min_age"], "added in the future, no status");
+  assert.deepEqual(await keys(site({ checks: chk({ checkedAt: "2024-01-01T00:00:00Z" }) })), ["UNCHECKED MO.min_age"], "present from 2024");
+  assert.deepEqual(await keys(site({ checks: chk({ checkedAt: "2026-11-13T00:00:00Z" }) })), ["UNCHECKED MO.min_age"], "present 15 days old");
+  assert.deepEqual(await keys(site({ checks: chk({ checkedAt: undefined }) })), ["UNCHECKED MO.min_age"], "present, no checkedAt");
+  assert.deepEqual(await keys(site({ checks: chk({ status: "ok" }) })), ["BAD_STATUS MO.min_age"], "status ok");
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), added: undefined }], checks: chk({ url: "https://revisor.mo.gov/other" }) })), ["UNCHECKED MO.min_age"], "entry for another url = absent");
+  for (const status of ["missing", "fetch-failed", "present"]) {
+    assert.deepEqual(await keys(site({ checks: chk({ status, quoteHash: "x", checkedAt: "2099-01-01T00:00:00Z" }) })), ["FUTURE_DATE MO.min_age"], `${status} 2099`);
+  }
+  for (const top of [[], {}, { checks: {} }, "x"]) {
+    const d = site(); writeFileSync(join(d, "guards/rule-quote-status.json"), JSON.stringify(top));
+    assert.deepEqual(await keys(d), ["BAD_STATUS_FILE"], JSON.stringify(top));
+  }
+  await green(site({ checks: chk({ checkedAt: "2026-11-15T00:00:00Z" }) })); // 13 days: still fresh
+  await green(site({ checks: chk({ checkedAt: "2026-11-29T06:00:00Z" }) })); // < 1 day ahead: clock skew allowed
+  await green(site({ rules: [{ ...good(), added: "2026-11-28" }] }));
+});
+
 test("7 UNLISTED_RULE_FILE", async () => {
   assert.deepEqual(await keys(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] } })), ["UNLISTED_RULE_FILE data/witnesses.json"]);
   await green(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] },

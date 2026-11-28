@@ -27,9 +27,13 @@
 //   NEGATION_MISMATCH <id>   exactly one of sentence / quote contains a negation word (the whole quote is
 //                            treated as the operative clause)
 //   STATUS_MISMATCH <id>     status file says "missing" for this id and the same quote hash
-//   UNCHECKED <id>           no status entry and the rule has no `added` date or was added > 7 days ago;
-//                            or the entry's quoteHash differs and the entry is > 7 days old;
-//                            or the entry is "fetch-failed" and > 7 days old
+//   FUTURE_DATE <id>         the rule's `added` or its status entry's checkedAt is more than 1 day after now
+//   BAD_STATUS <id>          the status entry's status is not present|missing|fetch-failed
+//   UNCHECKED <id>           no status entry with this id AND this url, and the rule has no `added` date or was
+//                            added > 7 days ago; or the entry has no valid checkedAt; or the entry is > 14 days
+//                            old (every status expires, "present" included); or the entry's quoteHash differs
+//                            and it is > 7 days old; or the entry is "fetch-failed" and > 7 days old
+//   BAD_STATUS_FILE          the status file is unreadable or its top level is not an object with a "checks" array
 //   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
 //                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
 //   SENTENCE_DRIFT <id>      normalizeQuote(text at `where`, arrays joined with " ") does not contain
@@ -128,7 +132,10 @@ interface Check { id?: string; url?: string; quoteHash?: string; status?: string
 function ruleSites(): string[] {
   try { const v = JSON.parse(readFileSync(DEFAULT_FLEET, "utf8"))?.ruleSites; return Array.isArray(v) ? v : []; } catch { return []; }
 }
-const old = (iso: string | undefined, now: Date) => { const t = Date.parse(String(iso)); return !Number.isFinite(t) || now.getTime() - t > STALE_DAYS * DAY; };
+const EXPIRE_DAYS = 14;
+const STATUSES = ["present", "missing", "fetch-failed"];
+const old = (iso: string | undefined, now: Date, days = STALE_DAYS) => { const t = Date.parse(String(iso)); return !Number.isFinite(t) || now.getTime() - t > days * DAY; };
+const future = (iso: string, now: Date) => { const t = Date.parse(iso); return Number.isFinite(t) && t > now.getTime() + DAY; };
 const hostOk = (url: string, hosts: string[]) => {
   try { const u = new URL(url); const h = u.hostname.toLowerCase(); return u.protocol === "https:" && hosts.some((x) => h === x.toLowerCase() || h.endsWith("." + x.toLowerCase())); }
   catch { return false; }
@@ -165,8 +172,11 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   let checks: Check[] = [];
   const sp = resolve(ctx.repoRoot, statusFile);
   if (existsSync(sp)) {
-    try { const v = JSON.parse(readFileSync(sp, "utf8"))?.checks; checks = Array.isArray(v) ? v : []; }
-    catch (e) { return failF([F("BAD_STATUS_FILE", `${statusFile} unreadable: ${(e as Error).message}`)]); }
+    try {
+      const top = JSON.parse(readFileSync(sp, "utf8"));
+      if (top === null || typeof top !== "object" || Array.isArray(top) || !Array.isArray(top.checks)) throw new Error(`top level is not an object with a "checks" array`);
+      checks = top.checks;
+    } catch (e) { return failF([F("BAD_STATUS_FILE", `${statusFile} unreadable: ${(e as Error).message}`)]); }
   }
   const out: Finding[] = [];
   const seen = new Set<string>();
@@ -215,13 +225,17 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
     if (sn !== qn) out.push(F(`NEGATION_MISMATCH ${id}`, sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"));
     const h = quoteHash(r.quote!);
-    const c = checks.find((x) => x?.id === r.id);
-    if (c?.status === "missing" && c.quoteHash === h) out.push(F(`STATUS_MISMATCH ${id}`, `quote not found on ${c.url ?? r.url} (checked ${c.checkedAt})`));
-    else if (!c ? (!r.added || old(r.added, ctx.now))
-      : (c.quoteHash !== h && old(c.checkedAt, ctx.now)) || (c.status === "fetch-failed" && old(c.checkedAt, ctx.now))) {
-      out.push(F(`UNCHECKED ${id}`, !c ? `no status entry in ${statusFile} and rule ${r.added ? `added ${r.added}` : "has no added date"}`
-        : c.status === "fetch-failed" && c.quoteHash === h ? `last fetch failed ${c.checkedAt}` : `quote changed since the check of ${c.checkedAt}`));
-    }
+    const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
+    const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
+    const unchecked = (why: string) => out.push(F(`UNCHECKED ${id}`, why));
+    if (fut.length) out.push(F(`FUTURE_DATE ${id}`, `${fut.join(", ")} is more than 1 day after now`));
+    else if (c && !STATUSES.includes(String(c.status))) out.push(F(`BAD_STATUS ${id}`, `status "${c.status}" is not one of ${STATUSES.join("|")}`));
+    else if (c?.status === "missing" && c.quoteHash === h) out.push(F(`STATUS_MISMATCH ${id}`, `quote not found on ${c.url} (checked ${c.checkedAt})`));
+    else if (!c) { if (!r.added || old(r.added, ctx.now)) unchecked(`no status entry in ${statusFile} for this id and url, and rule ${r.added ? `added ${r.added}` : "has no added date"}`); }
+    else if (!Number.isFinite(Date.parse(String(c.checkedAt)))) unchecked(`status "${c.status}" has no valid checkedAt`);
+    else if (old(c.checkedAt, ctx.now, EXPIRE_DAYS)) unchecked(`status "${c.status}" from ${c.checkedAt} expired (> ${EXPIRE_DAYS} days)`);
+    else if (c.quoteHash !== h && old(c.checkedAt, ctx.now)) unchecked(`quote changed since the check of ${c.checkedAt}`);
+    else if (c.status === "fetch-failed" && old(c.checkedAt, ctx.now)) unchecked(`last fetch failed ${c.checkedAt}`);
   }
   const ruleFields: string[] | undefined = Array.isArray(cfg.ruleFields) ? cfg.ruleFields : undefined;
   if (ruleFields) {
