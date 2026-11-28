@@ -114,6 +114,14 @@ test("5 NEGATION_MISMATCH both directions", async () => {
   await green(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
 });
 
+test("S1 NEGATION per clause: a 'not' elsewhere in a long quote no longer fails a true sentence (SN VETO sd105)", async () => {
+  const quote = "A will shall be signed by the testator. A witness need not sign in the presence of other witnesses; the will is valid, unless revoked.";
+  await green(site({ rules: [{ ...good(), quote, sentence: "A will must be signed by the testator." }] }));
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote, sentence: "A will need not be signed by the testator." }] })), ["NEGATION_MISMATCH MO.min_age"]);
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote, sentence: "A witness must sign in the presence of other witnesses." }] })), ["NEGATION_MISMATCH MO.min_age"]);
+  await green(site({ rules: [{ ...good(), quote, sentence: "A witness need not sign in the presence of the other witnesses." }] }));
+});
+
 test("6 STATUS_MISMATCH and UNCHECKED", async () => {
   const h = quoteHash(QUOTE);
   const chk = (o: object) => [{ id: "MO.min_age", url: good().url, quoteHash: h, status: "present", checkedAt: "2026-11-27T00:00:00Z", ...o }];

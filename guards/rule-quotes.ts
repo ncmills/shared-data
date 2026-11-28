@@ -27,8 +27,9 @@
 //   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
 //                            N-N, N:N-N, N.N) and years 1800-2100 are stripped from BOTH first (stripCites). The
 //                            citation field is not stripped from the sentence (it could hide a wrong number).
-//   NEGATION_MISMATCH <id>   exactly one of sentence / quote contains a negation word (the whole quote is
-//                            treated as the operative clause)
+//   NEGATION_MISMATCH <id>   sentence negation differs from the best-matching quote clause (quote split on ; : .
+//                            ", except" ", unless" ", provided"; most shared non-stopword tokens; ties: any
+//                            tied clause may match). A one-clause quote is compared whole.
 //   STATUS_MISMATCH <id>     status file says "missing" for this id and the same quote hash
 //   FUTURE_DATE <id>         the rule's `added` or its status entry's checkedAt is more than 1 day after now
 //   BAD_STATUS <id>          the status entry's status is not present|missing|fetch-failed
@@ -111,6 +112,24 @@ export function stripCites(text: string): string {
 }
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
+const STOP = new Set(("a an the of to in on at by for from with as and or but be is are was were been being it its this that " +
+  "these those which who whom any each every such may shall must should can could would has have had do does any " +
+  "not no never cannot can't without nor").split(" "));
+const toks = (s: string) => new Set(s.split(/[^a-z0-9']+/).filter((t) => t && !STOP.has(t)));
+/** S1 (SN VETO sd105): split a quote into clauses on ; : . (sentence end) and ", except" / ", unless" / ", provided". */
+export function quoteClauses(quote: string): string[] {
+  return normalizeQuote(quote).split(/[;:]|\.(?=\s|$)|,\s*(?=(?:except|unless|provided)\b)/).map((c) => c.trim()).filter((c) => toks(c).size);
+}
+/** True when the sentence's negation matches the best-matching quote clause (most shared non-stopword tokens;
+ *  on a tie any tied clause may match). A one-clause quote compares against the whole quote, as before. */
+export function negationAgrees(sentence: string, quote: string): boolean {
+  const sn = hasNegation(sentence), cl = quoteClauses(quote);
+  if (cl.length <= 1) return sn === hasNegation(quote);
+  const st = toks(normalizeQuote(sentence));
+  const score = cl.map((c) => [...toks(c)].filter((t) => st.has(t)).length);
+  const best = Math.max(...score);
+  return cl.some((c, i) => score[i] === best && hasNegation(c) === sn);
+}
 
 type Tok = string | number;
 /** "a.b[2].c" -> ["a","b",2,"c"]; null when the path is empty or malformed. */
@@ -241,8 +260,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const inQuote = new Set(numbersIn(stripCites(r.quote!)));
     const missing = [...new Set(numbersIn(stripCites(r.sentence!)))].filter((n) => !inQuote.has(n));
     if (missing.length) out.push(F(`NUMBER_MISMATCH ${id}`, `sentence number(s) ${missing.join(", ")} not in the quote`));
-    const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
-    if (sn !== qn) out.push(F(`NEGATION_MISMATCH ${id}`, sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"));
+    if (!negationAgrees(sentence, r.quote!)) out.push(F(`NEGATION_MISMATCH ${id}`, hasNegation(sentence) ? "sentence is negated, its best-matching quote clause is not" : "best-matching quote clause is negated, sentence is not"));
     const h = quoteHash(r.quote!);
     const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
     const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
