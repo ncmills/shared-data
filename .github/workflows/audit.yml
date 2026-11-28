@@ -15,7 +15,10 @@ jobs:
     name: Coverage audit (under-tagged / orphaned / starved regression gate)
     runs-on: ubuntu-latest
     steps:
+      # fetch-depth: 0 so origin/main is present for the ceiling check below.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - uses: actions/setup-node@v4
         with:
@@ -23,6 +26,11 @@ jobs:
 
       - name: Install dependencies
         run: npm ci
+
+      # SN #102 veto must-fix 4: guards/baselines/<site>.json ceilings only go DOWN. Fails on an
+      # added ceiling row, a dropped scopeFloor entry, or a deleted ceiling file vs origin/main.
+      - name: Guard ceilings only go down (vs origin/main)
+        run: node --import tsx guards/check-ceilings.ts --base origin/main
 
       # Runs FIRST: the Record<WizardTag, …> maps that decide what each wizard
       # reads are only enforced by the compiler. Without this step they were
