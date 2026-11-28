@@ -190,6 +190,7 @@ export function scopeOf(id: string, g: any): Record<string, string[]> {
     case "unsourced-facts": return { datasets: arr(g?.datasets).map((d: any) => (d?.row_path ? `${d.file}#${d.row_path}` : String(d?.file))) };
     case "promise-registry": return { roots: (Array.isArray(g?.roots) ? g.roots : CLAIMS_DEFAULT_ROOTS).map(norm) };
     case "no-paid-element": return { roots: (g?.roots?.length ? g.roots : PAID_DEFAULT_ROOTS).map(norm) };
+    case "rule-quotes": return { ruleFiles: arr(g?.ruleFiles).map(norm) };
     default: return {};
   }
 }
