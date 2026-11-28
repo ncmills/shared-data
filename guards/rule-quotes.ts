@@ -25,7 +25,8 @@
 //   MISSING_FIELD <id>       sentence, url, citation or quote empty
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
 //   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
-//                            N-N, N:N-N, N.N) and years 1800-2100 are stripped from BOTH first (stripCites). The
+//                            N-N, N:N-N, N.N), code-title prefixes (20 Pa.C.S., 18-C M.R.S./MRS, 84 O.S., 14 V.S.A.,
+//                            c. 190B) and years 1800-2100 are stripped from BOTH first (stripCites). The
 //                            citation field is not stripped from the sentence (it could hide a wrong number).
 //   NEGATION_MISMATCH <id>   sentence negation differs from the best-matching quote clause (quote split on ; : .
 //                            ", except" ", unless" ", provided"; most shared non-stopword tokens; ties: any
@@ -104,6 +105,9 @@ export function numbersIn(text: string): number[] {
  *  1800-2100, so citations inside a sentence or quote are not read as rule numbers. Applied to BOTH sides. */
 export function stripCites(text: string): string {
   return String(text ?? "").normalize("NFKC")
+    // code-title prefixes: "20 Pa.C.S.", "18-C M.R.S." / "18-C MRS", "84 O.S.", "14 V.S.A.", "c. 190B" / "ch. 190B"
+    .replace(/(?<![\w.])\d+(?:-[A-Z])?\s+(?:(?:[A-Z][a-z]?\.)+(?:[A-Z]\.?)*|[A-Z]{2,5}\b)/g, " ")
+    .replace(/\b(?:c|ch)\.\s*\d+[A-Za-z]*\b/g, " ")
     .replace(/§+\s*[\w.:-]*\d[\w.:-]*(?:\([\w]+\))*/g, " ")
     .replace(/\b(?:sections?|secs?\.?|ss\.)\s*\d[\w.:-]*(?:\([\w]+\))*/gi, " ")
     // N-N, N:N-N, N.N, 20-A:5-102 (a later segment must carry a digit, so "18-year-old" is kept)

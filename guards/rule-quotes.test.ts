@@ -122,6 +122,19 @@ test("S1 NEGATION per clause: a 'not' elsewhere in a long quote no longer fails 
   await green(site({ rules: [{ ...good(), quote, sentence: "A witness need not sign in the presence of the other witnesses." }] }));
 });
 
+test("code-title cites: title prefixes are stripped before the number check (SN VETO sd105)", async () => {
+  const w = { ...good(), quote: "The will shall be signed by two witnesses." };
+  for (const [cite, n] of [["20 Pa.C.S. § 2502", 20], ["18-C M.R.S. § 2-502", 18], ["18-C MRS 2-502", 18], ["84 O.S. § 55", 84],
+    ["14 V.S.A. § 5", 14], ["M.G.L. c. 190B, § 2-502", 190]] as const) {
+    assert.deepEqual(numbersIn(stripCites(`Under ${cite} a will needs two witnesses.`)), [2], cite);
+    await green(site({ rules: [{ ...w, sentence: `Under ${cite} a will needs two witnesses.` }] }));
+    await green(site({ rules: [{ ...w, quote: `${cite}: the will shall be signed by two witnesses.`, sentence: "A will needs two witnesses." }] }));
+    assert.equal(numbersIn(stripCites(`${n} people`)).includes(n), true, `plain ${n} kept`);
+  }
+  // a real wrong number next to a title cite is still caught
+  assert.deepEqual(await keys(site({ rules: [{ ...w, sentence: "Under 20 Pa.C.S. § 2502 a will needs 3 witnesses." }] })), ["NUMBER_MISMATCH MO.min_age"]);
+});
+
 test("6 STATUS_MISMATCH and UNCHECKED", async () => {
   const h = quoteHash(QUOTE);
   const chk = (o: object) => [{ id: "MO.min_age", url: good().url, quoteHash: h, status: "present", checkedAt: "2026-11-27T00:00:00Z", ...o }];
