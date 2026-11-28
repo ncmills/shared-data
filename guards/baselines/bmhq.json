@@ -120,6 +120,21 @@
       "guard": "unsourced-facts",
       "key": "UNLISTED src/data/unhinged-trips.ts",
       "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/atlas-rotation-pool.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/showcase-generated.ts",
+      "fixUnit": "bmhq-showcase-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/showcase.ts",
+      "fixUnit": "bmhq-showcase-sourcing"
     }
   ],
   "scopeFloor": {
