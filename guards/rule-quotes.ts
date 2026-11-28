@@ -6,22 +6,46 @@
 // Rules file (per site, default data/rule-quotes.json):
 //   { "rules": [ { "id", "sentence", "url", "citation", "quote", "where": "<file>#<path>", "added"?: "YYYY-MM-DD" } ] }
 // Config: guards.config.json guards["rule-quotes"] =
-//   { rulesFile?, officialHosts: [host], statusFile?: "guards/rule-quote-status.json", ruleFiles: [file] }
+//   { rulesFile?, officialHosts: [host], statusFile?: "guards/rule-quote-status.json", ruleFiles: [file], ruleFields?: [pattern] }
 // Status file (written by Part B): { "checks": [ { id, url, quoteHash, status: "present"|"missing"|"fetch-failed", checkedAt } ] }
+//
+// `where` syntax: "<file>#<path>", file relative to the repo root; path = dot/bracket path into that JSON file:
+//   "data/states/all_states.json#MO.minimum_age", "data/x.json#states[12].witnesses". The value must be a string
+//   or an array of strings (joined with a space).
+// File spellings in ruleFiles, where and ruleFields are normalised ("./" segments and duplicate slashes dropped).
+// ruleFields (config, optional): path patterns whose string leaves are rule text, "*" = any key or index at that
+//   level, e.g. ["*.minimum_age", "*.witnesses"]. A plain pattern applies to every ruleFiles file;
+//   "<file>#<pattern>" scopes it to one file.
 //
 // Faults (Finding key = "<FAULT> <id|file>", stable, so the shrink-only baseline works):
 //   NO_RULES_FILE            site is in fleet.json "ruleSites" and has no config, or the rules file is missing/unreadable
+//   NO_RULES <site>          a ruleSites site whose rules file has zero rules
+//   NO_RULE_FILES <site>     a ruleSites site whose config has no (or an empty) ruleFiles list
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
 //   MISSING_FIELD <id>       sentence, url, citation or quote empty
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
-//   NUMBER_MISMATCH <id>     a number in the sentence (citation text stripped first) is not in the quote
+//   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
+//                            N-N, N:N-N, N.N), code-title prefixes (20 Pa.C.S., 18-C M.R.S./MRS, 84 O.S., 14 V.S.A.,
+//                            c. 190B) and years 1800-2100 are stripped from BOTH first (stripCites). The
+//                            citation field is not stripped from the sentence (it could hide a wrong number).
 //   NEGATION_MISMATCH <id>   exactly one of sentence / quote contains a negation word (the whole quote is
 //                            treated as the operative clause)
 //   STATUS_MISMATCH <id>     status file says "missing" for this id and the same quote hash
-//   UNCHECKED <id>           no status entry and the rule has no `added` date or was added > 7 days ago;
-//                            or the entry's quoteHash differs and the entry is > 7 days old;
-//                            or the entry is "fetch-failed" and > 7 days old
-//   UNLISTED_RULE_FILE <f>   a ruleFiles entry with no rule whose `where` points into it (per file, not per sentence)
+//   FUTURE_DATE <id>         the rule's `added` or its status entry's checkedAt is more than 1 day after now
+//   BAD_STATUS <id>          the status entry's status is not present|missing|fetch-failed
+//   UNCHECKED <id>           no status entry with this id AND this url, and the rule has no `added` date or was
+//                            added > 7 days ago; or the entry has no valid checkedAt; or the entry is > 14 days
+//                            old (every status expires, "present" included); or the entry's quoteHash differs
+//                            and it is > 7 days old; or the entry is "fetch-failed" and > 7 days old
+//   BAD_STATUS_FILE          the status file is unreadable or its top level is not an object with a "checks" array
+//   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
+//                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
+//   SENTENCE_DRIFT <id>      normalizeQuote(text at `where`, arrays joined with " ") does not contain
+//                            normalizeQuote(sentence): the page shows something other than the checked sentence
+//   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
+//                            rule's `where` targets (a where on an array covers its elements)
+//   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
+//   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
 //
 // NUMBER words recognised (both sides map to the same value as digits):
@@ -76,8 +100,54 @@ export function numbersIn(text: string): number[] {
   }
   return out;
 }
+/** Remove section-like tokens (§ N, "section N", "sec. N", N-N, N:N-N, N.N statute numbers) and 4-digit years
+ *  1800-2100, so citations inside a sentence or quote are not read as rule numbers. Applied to BOTH sides. */
+export function stripCites(text: string): string {
+  return String(text ?? "").normalize("NFKC")
+    // code-title prefixes: "20 Pa.C.S.", "18-C M.R.S." / "18-C MRS", "84 O.S.", "14 V.S.A.", "c. 190B" / "ch. 190B"
+    .replace(/(?<![\w.])\d+(?:-[A-Z])?\s+(?:(?:[A-Z][a-z]?\.)+(?:[A-Z]\.?)*|[A-Z]{2,5}\b)/g, " ")
+    .replace(/\b(?:c|ch)\.\s*\d+[A-Za-z]*\b/g, " ")
+    .replace(/§+\s*[\w.:-]*\d[\w.:-]*(?:\([\w]+\))*/g, " ")
+    .replace(/\b(?:sections?|secs?\.?|ss\.)\s*\d[\w.:-]*(?:\([\w]+\))*/gi, " ")
+    // N-N, N:N-N, N.N, 20-A:5-102 (a later segment must carry a digit, so "18-year-old" is kept)
+    .replace(/(?<![\w.])\d+[A-Za-z]?(?:[-:.][A-Za-z0-9]+)+(?:\([\w]+\))*(?![\w])/g, (m) => (/[-:.][A-Za-z]*\d/.test(m) ? " " : m))
+    .replace(/\b(?:18\d\d|19\d\d|20\d\d|2100)\b/g, " ");
+}
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
+
+type Tok = string | number;
+/** "a.b[2].c" -> ["a","b",2,"c"]; null when the path is empty or malformed. */
+export function parsePath(p: string): Tok[] | null {
+  const toks: Tok[] = []; let rest = p;
+  while (rest.length) {
+    const m = /^(?:\.?([^.[\]]+)|\[(\d+)\])/.exec(rest);
+    if (!m || (toks.length === 0 && rest.startsWith("."))) return null;
+    toks.push(m[2] !== undefined ? Number(m[2]) : m[1]); rest = rest.slice(m[0].length);
+  }
+  return toks.length ? toks : null;
+}
+const fmtPath = (t: Tok[]) => t.map((x, i) => (typeof x === "number" ? `[${x}]` : i ? `.${x}` : x)).join("");
+/** Every string leaf at or under `o`, with its path. */
+function* stringLeaves(o: unknown, at: Tok[]): Generator<Tok[]> {
+  if (typeof o === "string") yield at;
+  else if (Array.isArray(o)) for (let i = 0; i < o.length; i++) yield* stringLeaves(o[i], [...at, i]);
+  else if (o && typeof o === "object") for (const [k, v] of Object.entries(o)) yield* stringLeaves(v, [...at, k]);
+}
+/** Nodes matching a ruleFields pattern ("*" = any key or index at that level). */
+function* matchPattern(o: unknown, pat: Tok[], at: Tok[] = []): Generator<[Tok[], unknown]> {
+  if (!pat.length) { yield [at, o]; return; }
+  if (o === null || typeof o !== "object") return;
+  const [h, ...t] = pat;
+  const entries: [Tok, unknown][] = Array.isArray(o) ? o.map((v, i) => [i, v]) : Object.entries(o);
+  for (const [k, v] of entries) if (h === "*" || String(h) === String(k)) yield* matchPattern(v, t, [...at, k]);
+}
+
+/** Repo-relative file spelling: drop "./" segments and duplicate slashes, so "./data//x.json" === "data/x.json". */
+export const normFile = (f: string) => {
+  const parts = String(f ?? "").trim().split("/").filter((x, i) => x !== "." && (x !== "" || i === 0));
+  return parts.join("/");
+};
 
 interface Rule { id?: string; sentence?: string; url?: string; citation?: string; quote?: string; where?: string; added?: string }
 interface Check { id?: string; url?: string; quoteHash?: string; status?: string; checkedAt?: string }
@@ -85,7 +155,10 @@ interface Check { id?: string; url?: string; quoteHash?: string; status?: string
 function ruleSites(): string[] {
   try { const v = JSON.parse(readFileSync(DEFAULT_FLEET, "utf8"))?.ruleSites; return Array.isArray(v) ? v : []; } catch { return []; }
 }
-const old = (iso: string | undefined, now: Date) => { const t = Date.parse(String(iso)); return !Number.isFinite(t) || now.getTime() - t > STALE_DAYS * DAY; };
+const EXPIRE_DAYS = 14;
+const STATUSES = ["present", "missing", "fetch-failed"];
+const old = (iso: string | undefined, now: Date, days = STALE_DAYS) => { const t = Date.parse(String(iso)); return !Number.isFinite(t) || now.getTime() - t > days * DAY; };
+const future = (iso: string, now: Date) => { const t = Date.parse(iso); return Number.isFinite(t) && t > now.getTime() + DAY; };
 const hostOk = (url: string, hosts: string[]) => {
   try { const u = new URL(url); const h = u.hostname.toLowerCase(); return u.protocol === "https:" && hosts.some((x) => h === x.toLowerCase() || h.endsWith("." + x.toLowerCase())); }
   catch { return false; }
@@ -109,41 +182,105 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   } catch (e) {
     return failF([F("NO_RULES_FILE", `${rulesFile} missing or unreadable: ${(e as Error).message}`)]);
   }
+  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles.map(normFile).filter(Boolean) : [];
+  if (isRuleSite && (rules.length === 0 || ruleFiles.length === 0)) {
+    const site = String(ctx.config.site);
+    return failF([
+      ...(rules.length === 0 ? [F(`NO_RULES ${site}`, `${rulesFile} has no rules on a rule site`)] : []),
+      ...(ruleFiles.length === 0 ? [F(`NO_RULE_FILES ${site}`, `guards["rule-quotes"].ruleFiles is missing or empty on a rule site`)] : []),
+    ]);
+  }
   const hosts: string[] = Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [];
   const statusFile = String(cfg.statusFile ?? "guards/rule-quote-status.json");
   let checks: Check[] = [];
   const sp = resolve(ctx.repoRoot, statusFile);
   if (existsSync(sp)) {
-    try { const v = JSON.parse(readFileSync(sp, "utf8"))?.checks; checks = Array.isArray(v) ? v : []; }
-    catch (e) { return failF([F("BAD_STATUS_FILE", `${statusFile} unreadable: ${(e as Error).message}`)]); }
+    try {
+      const top = JSON.parse(readFileSync(sp, "utf8"));
+      if (top === null || typeof top !== "object" || Array.isArray(top) || !Array.isArray(top.checks)) throw new Error(`top level is not an object with a "checks" array`);
+      checks = top.checks;
+    } catch (e) { return failF([F("BAD_STATUS_FILE", `${statusFile} unreadable: ${(e as Error).message}`)]); }
   }
   const out: Finding[] = [];
   const seen = new Set<string>();
+  const dataCache = new Map<string, { v?: unknown; err?: string }>();
+  const loadData = (f: string) => {
+    if (!dataCache.has(f)) {
+      try { dataCache.set(f, { v: JSON.parse(readFileSync(resolve(ctx.repoRoot, f), "utf8")) }); }
+      catch (e) { dataCache.set(f, { err: (e as Error).message }); }
+    }
+    return dataCache.get(f)!;
+  };
+  /** where -> [file, path tokens, displayed text] or an error string. */
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string } | string => {
+    const i = where.indexOf("#");
+    if (i <= 0) return `"${where}" is not "<file>#<path>"`;
+    const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
+    if (!toks) return `bad path "${where.slice(i + 1)}"`;
+    const d = loadData(file);
+    if (d.err !== undefined) return `${file}: ${d.err}`;
+    let v: unknown = d.v;
+    for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
+    if (typeof v === "string") return { file, toks, text: v };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" ") };
+    return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
+  };
+  const targets: { file: string; toks: Tok[] }[] = [];
   for (const r of rules) {
     const id = String(r?.id ?? "").trim() || "(no id)";
     if (seen.has(id)) out.push(F(`DUPLICATE_ID ${id}`, `rule id used more than once in ${rulesFile}`));
     seen.add(id);
     const empty = (["sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
+    const w = resolveWhere(String(r.where ?? "").trim());
+    if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
+    else {
+      targets.push(w);
+      if (!normalizeQuote(w.text).includes(normalizeQuote(r.sentence!))) {
+        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not contain the rule sentence`));
+      }
+    }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));
-    const sentence = normalizeQuote(r.sentence!).split(normalizeQuote(r.citation!)).join(" ");
-    const inQuote = new Set(numbersIn(r.quote!));
-    const missing = [...new Set(numbersIn(sentence))].filter((n) => !inQuote.has(n));
+    const sentence = normalizeQuote(r.sentence!); // the citation field is NOT stripped: it could hide a wrong number
+    const inQuote = new Set(numbersIn(stripCites(r.quote!)));
+    const missing = [...new Set(numbersIn(stripCites(r.sentence!)))].filter((n) => !inQuote.has(n));
     if (missing.length) out.push(F(`NUMBER_MISMATCH ${id}`, `sentence number(s) ${missing.join(", ")} not in the quote`));
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
     if (sn !== qn) out.push(F(`NEGATION_MISMATCH ${id}`, sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"));
     const h = quoteHash(r.quote!);
-    const c = checks.find((x) => x?.id === r.id);
-    if (c?.status === "missing" && c.quoteHash === h) out.push(F(`STATUS_MISMATCH ${id}`, `quote not found on ${c.url ?? r.url} (checked ${c.checkedAt})`));
-    else if (!c ? (!r.added || old(r.added, ctx.now))
-      : (c.quoteHash !== h && old(c.checkedAt, ctx.now)) || (c.status === "fetch-failed" && old(c.checkedAt, ctx.now))) {
-      out.push(F(`UNCHECKED ${id}`, !c ? `no status entry in ${statusFile} and rule ${r.added ? `added ${r.added}` : "has no added date"}`
-        : c.status === "fetch-failed" && c.quoteHash === h ? `last fetch failed ${c.checkedAt}` : `quote changed since the check of ${c.checkedAt}`));
-    }
+    const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
+    const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
+    const unchecked = (why: string) => out.push(F(`UNCHECKED ${id}`, why));
+    if (fut.length) out.push(F(`FUTURE_DATE ${id}`, `${fut.join(", ")} is more than 1 day after now`));
+    else if (c && !STATUSES.includes(String(c.status))) out.push(F(`BAD_STATUS ${id}`, `status "${c.status}" is not one of ${STATUSES.join("|")}`));
+    else if (c?.status === "missing" && c.quoteHash === h) out.push(F(`STATUS_MISMATCH ${id}`, `quote not found on ${c.url} (checked ${c.checkedAt})`));
+    else if (!c) { if (!r.added || old(r.added, ctx.now)) unchecked(`no status entry in ${statusFile} for this id and url, and rule ${r.added ? `added ${r.added}` : "has no added date"}`); }
+    else if (!Number.isFinite(Date.parse(String(c.checkedAt)))) unchecked(`status "${c.status}" has no valid checkedAt`);
+    else if (old(c.checkedAt, ctx.now, EXPIRE_DAYS)) unchecked(`status "${c.status}" from ${c.checkedAt} expired (> ${EXPIRE_DAYS} days)`);
+    else if (c.quoteHash !== h && old(c.checkedAt, ctx.now)) unchecked(`quote changed since the check of ${c.checkedAt}`);
+    else if (c.status === "fetch-failed" && old(c.checkedAt, ctx.now)) unchecked(`last fetch failed ${c.checkedAt}`);
   }
-  const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles : [];
-  for (const f of ruleFiles) {
-    if (!rules.some((r) => { const w = String(r?.where ?? ""); return w === f || w.startsWith(f + "#"); })) {
+  const ruleFields: string[] | undefined = Array.isArray(cfg.ruleFields) ? cfg.ruleFields : undefined;
+  if (ruleFields) {
+    const covered = (file: string, leaf: Tok[]) => targets.some((t) => t.file === file && t.toks.length <= leaf.length
+      && t.toks.every((x, i) => String(x) === String(leaf[i])));
+    const reported = new Set<string>();
+    for (const field of ruleFields) {
+      const hash = field.indexOf("#");
+      const files = hash > 0 ? [normFile(field.slice(0, hash))] : ruleFiles;
+      const pat = parsePath(hash > 0 ? field.slice(hash + 1) : field);
+      if (!pat) { out.push(F(`BAD_RULE_FIELD ${field}`, `ruleFields entry is not a path pattern`)); continue; }
+      for (const f of files) {
+        const d = loadData(f);
+        if (d.err !== undefined) { if (!reported.has(f)) out.push(F(`BAD_WHERE ${f}`, `rule file unreadable: ${d.err}`)); reported.add(f); continue; }
+        for (const [at, node] of matchPattern(d.v, pat)) for (const leaf of stringLeaves(node, at)) {
+          const key = `${f}#${fmtPath(leaf)}`;
+          if (!reported.has(key) && !covered(f, leaf)) { reported.add(key); out.push(F(`UNLISTED_RULE ${key}`, `no rule's "where" targets this ${field} text`)); }
+        }
+      }
+    }
+  } else for (const f of ruleFiles) {
+    if (!rules.some((r) => normFile(String(r?.where ?? "").split("#")[0]) === f)) {
       out.push(F(`UNLISTED_RULE_FILE ${f}`, `no rule in ${rulesFile} has a "where" pointing into it`));
     }
   }
