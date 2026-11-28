@@ -1,1 +1,28 @@
-{"site":"friendsmoon","rows":[],"scopeFloor":{}}
+{
+  "site": "friendsmoon",
+  "rows": [
+    {
+      "guard": "stale-datasets",
+      "key": "config names no datasets: nothing would be checked",
+      "fixUnit": "friendsmoon-dated-dataset"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/atlas-trips.ts",
+      "fixUnit": "fm-atlas-figures"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "urlSources": [
+        "src/data/.image-cache.json"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}

@@ -1,1 +1,26 @@
-{"site":"oo","rows":[],"scopeFloor":{}}
+{
+  "site": "oo",
+  "rows": [],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "imageDirs": [
+        "public"
+      ],
+      "urlSources": [
+        "src/data/venue-image-overrides.json",
+        "src/data/image-cache.json"
+      ]
+    },
+    "stale-datasets": {
+      "datasets": [
+        "src/data/venue-meeting-rooms.ts#VENUE_MEETING_ROOMS"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}

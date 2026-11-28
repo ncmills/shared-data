@@ -1,1 +1,22 @@
-{"site":"proposalmoon","rows":[],"scopeFloor":{}}
+{
+  "site": "proposalmoon",
+  "rows": [],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "urlSources": [
+        "src/data/image-cache.json"
+      ]
+    },
+    "stale-datasets": {
+      "datasets": [
+        "src/lib/proposal-spots.ts#PROPOSAL_SPOTS"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}

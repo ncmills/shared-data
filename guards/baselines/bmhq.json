@@ -1,1 +1,143 @@
-{"site":"bmhq","rows":[],"scopeFloor":{}}
+{
+  "site": "bmhq",
+  "rows": [
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json+src/data/showcase-images.json|unsplash:photo-1570478085835-87d9b2a9d3c0",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json+src/data/showcase-images.json|unsplash:photo-1683840567396-0867e5547cfc",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json+src/data/showcase-images.json|unsplash:photo-1608768557474-d4c5651d3230",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json+src/data/showcase-images.json|unsplash:photo-1625183281045-d7f356fc2c56",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json+src/data/showcase-images.json|unsplash:photo-1706403222567-06fe8d8dc93e",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1621275471769-e6aa344546d5",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1600891964092-4316c288032e",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1694885190541-40037b8a6b13",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1558368417-57d31049c609",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1615937657715-bc7b4b7962c1",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1695606453510-dc0cf8377836",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1707010085637-2e6f670a6651",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1578818261609-8ebacdc62d94",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/city-images.json|unsplash:photo-1693340210360-24fb2851406e",
+      "fixUnit": "bmhq-image-dedupe"
+    },
+    {
+      "guard": "stale-datasets",
+      "key": "config names no datasets: nothing would be checked",
+      "fixUnit": "bmhq-dated-dataset"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/atlas-hero-slate.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/named-operators-overlay.json",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/place-enrichment.json",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/social-proof-overlay.json",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/unhinged-activities.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/unhinged-trips-extend.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/unhinged-trips-extend2.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/unhinged-trips-research-batch.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/unhinged-trips.ts",
+      "fixUnit": "bmhq-atlas-sourcing"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "imageDirs": [
+        "public"
+      ],
+      "urlSources": [
+        "src/data/showcase-images.json",
+        "src/data/venue-image-overrides.json",
+        "src/data/city-images.json"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}
