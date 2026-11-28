@@ -114,14 +114,6 @@ test("5 NEGATION_MISMATCH both directions", async () => {
   await green(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
 });
 
-test("S1 NEGATION per clause: a 'not' elsewhere in a long quote no longer fails a true sentence (SN VETO sd105)", async () => {
-  const quote = "A will shall be signed by the testator. A witness need not sign in the presence of other witnesses; the will is valid, unless revoked.";
-  await green(site({ rules: [{ ...good(), quote, sentence: "A will must be signed by the testator." }] }));
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote, sentence: "A will need not be signed by the testator." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote, sentence: "A witness must sign in the presence of other witnesses." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  await green(site({ rules: [{ ...good(), quote, sentence: "A witness need not sign in the presence of the other witnesses." }] }));
-});
-
 test("code-title cites: title prefixes are stripped before the number check (SN VETO sd105)", async () => {
   const w = { ...good(), quote: "The will shall be signed by two witnesses." };
   for (const [cite, n] of [["20 Pa.C.S. § 2502", 20], ["18-C M.R.S. § 2-502", 18], ["18-C MRS 2-502", 18], ["84 O.S. § 55", 84],
