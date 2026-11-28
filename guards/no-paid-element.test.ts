@@ -80,3 +80,25 @@ test("fetch('/api/subscribe') whose route opens a Stripe checkout -> RED at the 
   assert.match(all, /src\/components\/Paywall\.tsx:1 price-per-month/);
   assert.match(all, /src\/app\/api\/subscribe\/route\.ts:2 checkout-call/);
 });
+
+// SN #102 veto must-fix 3: findings keyed `${file}|${kind}|${text}` (no line), all of them, uncapped.
+const keys = async (d: string) => ((await run(d))!.r.findings ?? []).map((f) => f.key);
+test("no-paid-element keys: a line shift above the finding keeps the key", async () => {
+  const a = await keys(site("fx-key-a", { "components/Hero.tsx": SUBSCRIBE }));
+  const b = await keys(site("fx-key-b", { "components/Hero.tsx": `// a new comment\nimport x from "y";\n\n${SUBSCRIBE}` }));
+  assert.ok(a.length >= 2, JSON.stringify(a));
+  assert.ok(a.includes('components/Hero.tsx|paid-link|<a href="/subscribe">Subscribe</a>'), JSON.stringify(a));
+  assert.deepEqual(b, a);
+  assert.ok(a.every((k) => !/:\d+ /.test(k)), "no line numbers in keys");
+});
+test("no-paid-element keys: 20 findings -> 20 distinct keys, printed reasons capped at 12", async () => {
+  const lines = Array.from({ length: 20 }, (_, i) => `      <a href="/pricing?p=${i % 10}">Plans</a>`).join("\n"); // 10 texts, each twice
+  const d = site("fx-key-20", { "components/Plans.tsx": `export default () => (\n    <div>\n${lines}\n    </div>\n);\n` });
+  const { r } = (await run(d))!;
+  assert.equal(r.status, "FAIL");
+  assert.equal(r.findings!.length, 20);
+  assert.equal(new Set(r.findings!.map((f) => f.key)).size, 20);
+  assert.ok(r.findings!.some((f) => f.key.endsWith("|#2")));
+  assert.equal(r.reasons.length, 13); // 12 + "... and 8 more"
+  assert.match(r.reasons[12], /and 8 more/);
+});

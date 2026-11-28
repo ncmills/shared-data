@@ -11,7 +11,7 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
-import { type Guard, fail, pass, cap } from "./lib.ts";
+import { type Guard, type Finding as KeyedFinding, failF, fail, pass } from "./lib.ts";
 
 export interface NoPaidConfig { roots?: string[]; exempt?: string[] }
 export interface PaidAllowed { site: string; ruling: string; reason: string }
@@ -91,5 +91,17 @@ export const noPaidElement: Guard = async (cfg: NoPaidConfig, ctx) => {
   const { files, findings } = scanPaid(ctx.repoRoot, cfg ?? {});
   if (files === 0) return fail([`roots ${JSON.stringify(cfg?.roots ?? DEFAULT_ROOTS)} match 0 source files: nothing would be checked`]);
   const checked = `${files} source file(s), ${findings.length} paid element(s)`;
-  return findings.length ? fail(cap(findings.map((x) => `${x.file}:${x.line} ${x.kind}: ${x.text}`), 12), checked) : pass(checked);
+  return findings.length ? failF(keyPaid(findings), checked, 12) : pass(checked);
 };
+
+/** Baseline keys with no line number (SN #102 veto must-fix 3): `${file}|${kind}|${text}`, so an
+ *  edit above the line keeps the key. The 2nd, 3rd... identical line in one file gets "|#2", "|#3"
+ *  (file order), so every finding has its own key. Only the printed reasons are capped (failF). */
+export function keyPaid(findings: Finding[]): KeyedFinding[] {
+  const seen = new Map<string, number>();
+  return findings.map((x) => {
+    const base = `${x.file}|${x.kind}|${x.text}`;
+    const n = (seen.get(base) ?? 0) + 1; seen.set(base, n);
+    return { key: n > 1 ? `${base}|#${n}` : base, msg: `${x.file}:${x.line} ${x.kind}: ${x.text}` };
+  });
+}

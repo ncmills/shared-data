@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { parse } from '@babel/parser';
@@ -59,6 +60,13 @@ const hasSource = (r) => (Array.isArray(r.sources) && r.sources.some((s) => s &&
 
 // Ported from SN site-guards (~/work/site-guards/src/facts.js). The manifest now lives in
 // guards.config.json at guards["unsourced-facts"] (ONE config); the date field is researched_on.
+// Stable row identity for baseline keys: id/slug/key/name, else a hash of the row's content.
+// The row index is printed for humans but never keyed (it drifts when rows are inserted).
+export function rowId(r) {
+  if (r && typeof r === 'object') for (const k of ['id', 'slug', 'key', 'name']) if (typeof r[k] === 'string' || typeof r[k] === 'number') return `${k}=${r[k]}`;
+  return 'h:' + createHash('sha256').update(JSON.stringify(r) ?? 'undefined').digest('hex').slice(0, 12);
+}
+
 export function runFacts({ root, now = new Date(), manifest }) {
   const faults = [];
   if (!manifest || typeof manifest !== 'object') { faults.push('NO_MANIFEST guards.config.json guards["unsourced-facts"]: every data file below is unlisted'); manifest = { datasets: [], exempt: [] }; }
@@ -80,19 +88,21 @@ export function runFacts({ root, now = new Date(), manifest }) {
     catch (e) { faults.push(`UNPARSEABLE ${f}: ${e.message}`); continue; }
     const rows = selectRows(doc, ds.row_path);
     if (rows.length === 0) { faults.push(`NO_ROWS ${f}: row_path "${ds.row_path}" selects no rows`); continue; }
-    rows.forEach((r, i) => {
-      if (!hasSource(r)) faults.push(`NO_SOURCE ${f} row ${i}: no primary http(s) source (sources[{url}] or source_url)`);
+    rows.forEach((r0, i) => {
+      const r = r0 && typeof r0 === 'object' ? r0 : {};
+      const id = rowId(r0);
+      if (!hasSource(r)) faults.push(`NO_SOURCE ${f} row ${i} [${id}]: no primary http(s) source (sources[{url}] or source_url)`);
       const age = Number(r.max_age_days) > 0 ? Number(r.max_age_days) : maxAge;
       const d = r.researched_on ? new Date(r.researched_on) : null;
-      if (!d || isNaN(d)) faults.push(`NO_DATE ${f} row ${i}: no valid researched_on`);
+      if (!d || isNaN(d)) faults.push(`NO_DATE ${f} row ${i} [${id}]: no valid researched_on`);
       else if (age > 0) {
         const days = Math.floor((now - d) / DAY);
-        if (days > age) faults.push(`STALE ${f} row ${i}: researched_on ${r.researched_on} is ${days} days old, max ${age}`);
+        if (days > age) faults.push(`STALE ${f} row ${i} [${id}]: researched_on ${r.researched_on} is ${days} days old, max ${age}`);
       }
       const text = JSON.stringify(r);
       for (const rule of forbid) {
         let re; try { re = new RegExp(rule.match, 'i'); } catch { faults.push(`BAD_POLICY ${rule.match}`); continue; }
-        if (re.test(text)) faults.push(`FORBIDDEN ${f} row ${i}: matches "${rule.match}" (${rule.reason}; ${rule.source})`);
+        if (re.test(text)) faults.push(`FORBIDDEN ${f} row ${i} [${id}]: matches "${rule.match}" (${rule.reason}; ${rule.source})`);
       }
     });
   }

@@ -8,7 +8,7 @@
 import { createHash } from "node:crypto";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { join, relative, resolve } from "node:path";
-import { type Guard, type DataSource, fail, pass, loadRows, getPath, label, cap } from "./lib.ts";
+import { type Guard, type DataSource, type Finding, fail, failF, msgF, pass, loadRows, getPath, label, cap } from "./lib.ts";
 
 export interface UrlSource extends DataSource { urlFields?: string[]; idField?: string; maxUses?: number }
 export interface DuplicateAssetsConfig { imageDirs?: string[]; urlSources?: UrlSource[] }
@@ -35,7 +35,8 @@ export function assetKey(u: string): string {
 
 export const duplicateAssets: Guard = async (cfg: DuplicateAssetsConfig, ctx) => {
   if (!(cfg.imageDirs?.length || cfg.urlSources?.length)) return fail(["config names no imageDirs and no urlSources: nothing would be checked"]);
-  const reasons: string[] = [];
+  const out: Finding[] = [];
+  const reasons = { push: (m: string) => out.push(msgF(m)) }; // config/IO errors: keyed on message
   let files = 0, urls = 0;
   const byHash = new Map<string, string[]>(); // ONE map across all dirs
   for (const d of cfg.imageDirs ?? []) {
@@ -48,8 +49,9 @@ export const duplicateAssets: Guard = async (cfg: DuplicateAssetsConfig, ctx) =>
     }
     files += found.length;
   }
-  for (const [h, fs] of byHash) if (fs.length > 1) reasons.push(`same image bytes (${h.slice(0, 10)}) in ${fs.length} files: ${fs.join(", ")}`);
-  const uses = new Map<string, { url: string; who: string[]; max: number }>(); // ONE map across all lists
+  // key: the sorted file set (stable; the content hash is not, since a fix rewrites bytes)
+  for (const [h, fs] of byHash) if (fs.length > 1) out.push({ key: `bytes:${[...fs].sort().join(",")}`, msg: `same image bytes (${h.slice(0, 10)}) in ${fs.length} files: ${fs.join(", ")}` });
+  const uses = new Map<string, { url: string; who: string[]; max: number; files: Set<string> }>(); // ONE map across all lists
   for (const src of cfg.urlSources ?? []) {
     const max = src.maxUses ?? 1;
     let n = 0;
@@ -57,8 +59,8 @@ export const duplicateAssets: Guard = async (cfg: DuplicateAssetsConfig, ctx) =>
     const note = (u: string, who: string) => {
       n++; urls++;
       const k = assetKey(u);
-      const e = uses.get(k) ?? { url: u, who: [], max };
-      e.who.push(`${label(src)}:${who}`); e.max = Math.min(e.max, max); uses.set(k, e);
+      const e = uses.get(k) ?? { url: u, who: [], max, files: new Set<string>() };
+      e.who.push(`${label(src)}:${who}`); e.files.add(src.file); e.max = Math.min(e.max, max); uses.set(k, e);
     };
     if (src.export !== undefined || src.urlFields) {
       let rows: unknown[];
@@ -81,7 +83,8 @@ export const duplicateAssets: Guard = async (cfg: DuplicateAssetsConfig, ctx) =>
     }
     if (n === 0) reasons.push(`${label(src)}: 0 uses (urlFields ${JSON.stringify(src.urlFields ?? ["image"])} match nothing): nothing would be checked`);
   }
-  for (const [k, e] of uses) if (e.who.length > e.max) reasons.push(`${e.url} used ${e.who.length}x (asset ${k}, max ${e.max}): ${cap(e.who, 5).join(", ")}`);
+  // key: source file(s) + asset identity (file plus URL; never a line number)
+  for (const [k, e] of uses) if (e.who.length > e.max) out.push({ key: `url:${[...e.files].sort().join("+")}|${k}`, msg: `${e.url} used ${e.who.length}x (asset ${k}, max ${e.max}): ${cap(e.who, 5).join(", ")}` });
   const checked = `${files} image files, ${urls} image-url uses`;
-  return reasons.length ? fail(cap(reasons), checked) : pass(checked);
+  return out.length ? failF(out, checked) : pass(checked);
 };
