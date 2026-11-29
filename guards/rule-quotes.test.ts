@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { runGuards } from "./run.ts";
+import { runGuards, format } from "./run.ts";
 import { normalizeQuote, quoteHash, numbersIn, hasNegation, stripCites } from "./rule-quotes.ts";
 
 const NOW = new Date("2026-11-28T12:00:00Z");
@@ -108,10 +108,15 @@ test("S2 citation text no longer hides a wrong number; section numbers and years
   assert.deepEqual(numbersIn(stripCites("§ 474.310 and section 12, 2-504, 1:2-3, in 1999: 18 people, 18-year-old")), [18, 18]);
 });
 
-test("5 NEGATION_MISMATCH both directions", async () => {
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), sentence: "A person 18 or older need not be of sound mind to make a will." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "A person under 18 may make a will." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  await green(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
+test("5 NEGATION_MISMATCH both directions: WARN only, never FAIL (SN 2026-11-28 20:05)", async () => {
+  for (const r of [{ ...good(), sentence: "A person 18 or older need not be of sound mind to make a will." },
+                   { ...good(), quote: "No person under 18 years of age may make a will.", sentence: "A person under 18 may make a will." }]) {
+    const { r: res } = await run(site({ rules: [r] }));
+    assert.equal(res.status, "PASS", res.reasons.join("\n"));
+    assert.deepEqual(res.warnings?.map((w) => w.split(":")[0]), ["NEGATION_MISMATCH MO.min_age"]);
+    assert.match(format("rule-quotes", res), /WARN NEGATION_MISMATCH MO\.min_age/);
+  }  const { r: ok } = await run(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
+  assert.equal(ok.status, "PASS"); assert.equal(ok.warnings, undefined);
 });
 
 test("code-title cites: title prefixes are stripped before the number check (SN VETO sd105)", async () => {

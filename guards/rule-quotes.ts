@@ -28,8 +28,9 @@
 //                            N-N, N:N-N, N.N), code-title prefixes (20 Pa.C.S., 18-C M.R.S./MRS, 84 O.S., 14 V.S.A.,
 //                            c. 190B) and years 1800-2100 are stripped from BOTH first (stripCites). The
 //                            citation field is not stripped from the sentence (it could hide a wrong number).
-//   NEGATION_MISMATCH <id>   exactly one of sentence / quote contains a negation word (the whole quote is
-//                            treated as the operative clause)
+//   NEGATION_MISMATCH <id>   WARN ONLY (SN ruling 2026-11-28 20:05: 29 of 77 correct rows trip it): exactly
+//                            one of sentence / quote contains a negation word (the whole quote is treated as
+//                            the operative clause). Reported in result.warnings; never FAILs, never baselined.
 //   STATUS_MISMATCH <id>     status file says "missing" for this id and the same quote hash
 //   FUTURE_DATE <id>         the rule's `added` or its status entry's checkedAt is more than 1 day after now
 //   BAD_STATUS <id>          the status entry's status is not present|missing|fetch-failed
@@ -202,6 +203,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     } catch (e) { return failF([F("BAD_STATUS_FILE", `${statusFile} unreadable: ${(e as Error).message}`)]); }
   }
   const out: Finding[] = [];
+  const warns: string[] = [];
   const seen = new Set<string>();
   const dataCache = new Map<string, { v?: unknown; err?: string }>();
   const loadData = (f: string) => {
@@ -246,7 +248,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const missing = [...new Set(numbersIn(stripCites(r.sentence!)))].filter((n) => !inQuote.has(n));
     if (missing.length) out.push(F(`NUMBER_MISMATCH ${id}`, `sentence number(s) ${missing.join(", ")} not in the quote`));
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
-    if (sn !== qn) out.push(F(`NEGATION_MISMATCH ${id}`, sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"));
+    if (sn !== qn) warns.push(`NEGATION_MISMATCH ${id}: ${sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"}`);
     const h = quoteHash(r.quote!);
     const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
     const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
@@ -285,5 +287,6 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     }
   }
   const checked = `${rules.length} rule(s), ${ruleFiles.length} rule file(s), ${checks.length} status entr${checks.length === 1 ? "y" : "ies"}`;
-  return out.length ? failF(out, checked, 12) : pass(checked);
+  const res = out.length ? failF(out, checked, 12) : pass(checked);
+  return warns.length ? { ...res, warnings: warns } : res;
 };
