@@ -645,6 +645,11 @@
       "guard": "unsourced-facts",
       "key": "UNLISTED src/data/prose-overview.json",
       "fixUnit": "hhq-unsourced-overlays"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/golf-atlas.ts",
+      "fixUnit": "hhq-atlas-sourcing"
     }
   ],
   "scopeFloor": {
