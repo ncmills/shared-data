@@ -5,7 +5,9 @@
 import { normalizeQuote, quoteHash } from "./rule-quotes.ts";
 
 export type CheckStatus = "present" | "missing" | "fetch-failed";
-export interface StatusEntry { id: string; url: string; quoteHash: string; status: CheckStatus; checkedAt: string }
+export interface StatusEntry { id: string; url: string; quoteHash: string; status: CheckStatus; checkedAt: string;
+  /** Set by mergeStatus when a later fetch failed: checkedAt stays the last real check (SN r2 MF106-1). */
+  lastFailedAt?: string }
 export interface RuleIn { id?: string; url?: string; quote?: string }
 export type FetchLike = (url: string, init?: { headers?: Record<string, string>; signal?: AbortSignal }) =>
   Promise<{ ok: boolean; status: number; text(): Promise<string> }>;

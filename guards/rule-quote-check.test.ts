@@ -89,7 +89,8 @@ function siteDir(rules: object[], checks?: object[]) {
   const d = mkdtempSync(join(tmpdir(), "rqc-"));
   mkdirSync(join(d, "data/states"), { recursive: true }); mkdirSync(join(d, "guards"), { recursive: true });
   writeFileSync(join(d, "guards.config.json"), JSON.stringify({ site: "idhaw", sharedData: false, guards: { "rule-quotes": {
-    rulesFile: "data/rule-quotes.json", officialHosts: HOSTS, statusFile: "guards/rule-quote-status.json", ruleFiles: ["data/states/all_states.json"] } } }));
+    rulesFile: "data/rule-quotes.json", officialHosts: HOSTS, statusFile: "guards/rule-quote-status.json", ruleFiles: ["data/states/all_states.json"],
+    ruleFields: ["data/states/all_states.json#MO"] } } })); // 105 MF105-1: rule sites need ruleFields
   writeFileSync(join(d, "data/rule-quotes.json"), JSON.stringify({ rules }));
   // Part A M2 resolves `where`: write the page data each rule points at (data/states/all_states.json#MO).
   writeFileSync(join(d, "data/states/all_states.json"), JSON.stringify({ MO: "In Missouri you must be 18 or older to make a will." }));
@@ -130,6 +131,38 @@ test("mergeStatus: replaced by id, stale dropped, unrelated (still-listed) kept"
     [{ id: "b", url: URL1, quoteHash: "n", status: "present", checkedAt: NOW.toISOString() }], new Set(["a", "b"]));
   assert.deepEqual(m.map((e) => [e.id, e.status]), [["a", "present"], ["b", "present"]]);
   assert.equal(m[0].quoteHash, "keep");
+});
+
+test("MF106-1 a fetch-failed keeps the last real status; weekly outages cannot launder a missing (SN r2)", async () => {
+  const { mergeStatus } = await import("./rule-quote-check-cli.ts");
+  const ids = new Set(["PA-1"]);
+  const wk1 = { id: "PA-1", url: URL1, quoteHash: "h", status: "missing" as const, checkedAt: "2026-11-01T06:00:00Z" };
+  let st: any[] = mergeStatus([], [wk1], ids);
+  for (const at of ["2026-11-08T06:00:00Z", "2026-11-15T06:00:00Z", "2026-11-22T06:00:00Z"]) {
+    st = mergeStatus(st, [{ ...wk1, status: "fetch-failed", checkedAt: at }], ids);
+    assert.equal(st[0].status, "missing", at); assert.equal(st[0].checkedAt, wk1.checkedAt); assert.equal(st[0].lastFailedAt, at);
+  }
+  // never reachable: the first failure's checkedAt is kept, so it ages
+  let ff: any[] = mergeStatus([], [{ ...wk1, status: "fetch-failed", checkedAt: "2026-11-01T06:00:00Z" }], ids);
+  ff = mergeStatus(ff, [{ ...wk1, status: "fetch-failed", checkedAt: "2026-11-22T06:00:00Z" }], ids);
+  assert.equal(ff[0].checkedAt, "2026-11-01T06:00:00Z");
+  // a real result replaces it; a different url is not the same evidence
+  assert.equal(mergeStatus(st, [{ ...wk1, status: "present", checkedAt: "2026-11-29T06:00:00Z" }], ids)[0].status, "present");
+  assert.equal(mergeStatus(st, [{ ...wk1, url: URL2, status: "fetch-failed", checkedAt: "2026-11-29T06:00:00Z" }], ids)[0].status, "fetch-failed");
+});
+
+test("MF106-1 end to end: missing, then three weekly 403s -> the guard still FAILs PA-1", async () => {
+  // the quote carries the sentence's 18 (no NUMBER_MISMATCH) but is not on the page; added before the run
+  const d = siteDir([{ ...full("PA-1", "A person 18 years old may make a will in this state only."), added: "2026-10-01" }]);
+  const at = (iso: string) => () => new Date(iso);
+  assert.equal(await runCli([d], { fetch: fake({ [URL1]: PAGE }).f, now: at("2026-11-01T06:00:00Z"), log: () => {}, sleep: async () => {} }), 0);
+  mkdirSync(`${d}.ceil`, { recursive: true }); writeFileSync(join(`${d}.ceil`, "idhaw.json"), JSON.stringify({ site: "idhaw", rows: [] }));
+  for (const iso of ["2026-11-08T06:00:00Z", "2026-11-15T06:00:00Z", "2026-11-22T06:00:00Z"]) {
+    assert.equal(await runCli([d], { fetch: fake({ [URL1]: 403 }).f, now: at(iso), log: () => {}, sleep: async () => {} }), 0);
+    const g = (await runGuards(d, { only: ["rule-quotes"], now: new Date(Date.parse(iso) + 6 * 86400000), ceilingDir: `${d}.ceil`, env: {} })).find((x: any) => x.id === "rule-quotes")!;
+    assert.equal(g.r.status, "FAIL", iso);
+    assert.ok(g.r.findings!.some((f) => /^(STATUS_MISMATCH|UNCHECKED) PA-1$/.test(f.key)), JSON.stringify(g.r.findings));
+  }
 });
 
 test("CLI --dry-run writes nothing", async () => {
