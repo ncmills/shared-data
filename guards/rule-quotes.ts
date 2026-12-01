@@ -184,11 +184,14 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     return failF([F("NO_RULES_FILE", `${rulesFile} missing or unreadable: ${(e as Error).message}`)]);
   }
   const ruleFiles: string[] = Array.isArray(cfg.ruleFiles) ? cfg.ruleFiles.map(normFile).filter(Boolean) : [];
-  if (isRuleSite && (rules.length === 0 || ruleFiles.length === 0)) {
+  const hasRuleFields = Array.isArray(cfg.ruleFields) && cfg.ruleFields.length > 0;
+  if (isRuleSite && (rules.length === 0 || ruleFiles.length === 0 || !hasRuleFields)) {
     const site = String(ctx.config.site);
     return failF([
       ...(rules.length === 0 ? [F(`NO_RULES ${site}`, `${rulesFile} has no rules on a rule site`)] : []),
       ...(ruleFiles.length === 0 ? [F(`NO_RULE_FILES ${site}`, `guards["rule-quotes"].ruleFiles is missing or empty on a rule site`)] : []),
+      // MF105-1 (SN r2): without ruleFields one rule with a "where" into a 50-state file covers the whole file.
+      ...(!hasRuleFields ? [F(`NO_RULE_FIELDS ${site}`, `guards["rule-quotes"].ruleFields is missing or empty on a rule site`)] : []),
     ]);
   }
   const hosts: string[] = Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [];
