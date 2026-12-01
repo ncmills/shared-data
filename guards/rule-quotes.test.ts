@@ -6,7 +6,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { runGuards } from "./run.ts";
+import { runGuards, format } from "./run.ts";
 import { normalizeQuote, quoteHash, numbersIn, hasNegation, stripCites } from "./rule-quotes.ts";
 
 const NOW = new Date("2026-11-28T12:00:00Z");
@@ -30,7 +30,13 @@ function site(o: { site?: string; cfg?: object | null; rules?: object[] | null; 
   const files: Record<string, any> = {};
   if (!o.data) for (const r of (o.rules ?? [good()]) as any[]) if (r?.where?.includes("#")) put(files, r.where, r.sentence);
   for (const [f, v] of Object.entries(o.data ?? files)) writeFileSync(join(d, f), JSON.stringify(v));
-  const guards = o.cfg === null ? {} : { "rule-quotes": o.cfg ?? CFG };
+  // MF105-1: rule sites need ruleFields. A fixture that does not set the key gets one ruleField per rule
+  // "where" (exact file#path), so the coverage check is satisfied and the test isolates its own fault.
+  const base: any = o.cfg ?? CFG;
+  const wheres = ((o.rules ?? [good()]) as any[]).map((r) => r?.where).filter((w) => typeof w === "string" && w.includes("#"));
+  const isRule = (o.site ?? "idhaw") === "idhaw";
+  const cfg = "ruleFields" in base || !isRule || !wheres.length ? base : { ...base, ruleFields: wheres };
+  const guards = o.cfg === null ? {} : { "rule-quotes": cfg };
   writeFileSync(join(d, "guards.config.json"), JSON.stringify({ site: o.site ?? "idhaw", sharedData: false, guards, baseline: o.baseline }));
   if (o.rules !== null) writeFileSync(join(d, "data/rule-quotes.json"), JSON.stringify({ rules: o.rules ?? [good()] }));
   if (o.checks) writeFileSync(join(d, "guards/rule-quote-status.json"), JSON.stringify({ checks: o.checks }));
@@ -62,7 +68,7 @@ test("1 NO_RULES_FILE: rule site without config FAILs; non-rule site without con
 });
 
 test("M1 NO_RULES / NO_RULE_FILES on a rule site (SN VETO sd105)", async () => {
-  assert.deepEqual(await keys(site({ rules: [] })), ["NO_RULES idhaw"]);
+  assert.deepEqual(await keys(site({ rules: [] })), ["NO_RULES idhaw", "NO_RULE_FIELDS idhaw"]);
   assert.deepEqual(await keys(site({ cfg: { ...CFG, ruleFiles: [] } })), ["NO_RULE_FILES idhaw"]);
   const { ruleFiles: _omit, ...noFiles } = CFG;
   assert.deepEqual(await keys(site({ cfg: noFiles })), ["NO_RULE_FILES idhaw"]);
@@ -79,7 +85,8 @@ test("1b NO_RULES_FILE baselined -> BASELINE, not FAIL (when within the ceiling)
 });
 
 test("2 MISSING_FIELD", async () => {
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote: " " }] })), ["MISSING_FIELD MO.min_age"]);
+  // a rule with an empty field covers nothing, so its ruleField is also UNLISTED
+  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote: " " }] })), ["MISSING_FIELD MO.min_age", "UNLISTED_RULE data/states/all_states.json#MO.minimum_age"]);
   await green(site({ rules: [good()] }));
 });
 
@@ -108,10 +115,15 @@ test("S2 citation text no longer hides a wrong number; section numbers and years
   assert.deepEqual(numbersIn(stripCites("§ 474.310 and section 12, 2-504, 1:2-3, in 1999: 18 people, 18-year-old")), [18, 18]);
 });
 
-test("5 NEGATION_MISMATCH both directions", async () => {
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), sentence: "A person 18 or older need not be of sound mind to make a will." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "A person under 18 may make a will." }] })), ["NEGATION_MISMATCH MO.min_age"]);
-  await green(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
+test("5 NEGATION_MISMATCH both directions: WARN only, never FAIL (SN 2026-11-28 20:05)", async () => {
+  for (const r of [{ ...good(), sentence: "A person 18 or older need not be of sound mind to make a will." },
+                   { ...good(), quote: "No person under 18 years of age may make a will.", sentence: "A person under 18 may make a will." }]) {
+    const { r: res } = await run(site({ rules: [r] }));
+    assert.equal(res.status, "PASS", res.reasons.join("\n"));
+    assert.deepEqual(res.warnings?.map((w) => w.split(":")[0]), ["NEGATION_MISMATCH MO.min_age"]);
+    assert.match(format("rule-quotes", res), /WARN NEGATION_MISMATCH MO\.min_age/);
+  }  const { r: ok } = await run(site({ rules: [{ ...good(), quote: "No person under 18 years of age may make a will.", sentence: "No one under 18 may make a will." }] }));
+  assert.equal(ok.status, "PASS"); assert.equal(ok.warnings, undefined);
 });
 
 test("code-title cites: title prefixes are stripped before the number check (SN VETO sd105)", async () => {
@@ -161,24 +173,31 @@ test("M3 status bypasses closed: BAD_STATUS, FUTURE_DATE, url match, 14-day expi
   await green(site({ rules: [{ ...good(), added: "2026-11-28" }] }));
 });
 
-test("7 UNLISTED_RULE_FILE", async () => {
-  assert.deepEqual(await keys(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] } })), ["UNLISTED_RULE_FILE data/witnesses.json"]);
-  await green(site({ cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] },
+test("7 UNLISTED_RULE_FILE (file-level coverage; non-rule sites only since MF105-1)", async () => {
+  assert.deepEqual(await keys(site({ site: "fixture-red", cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] } })), ["UNLISTED_RULE_FILE data/witnesses.json"]);
+  await green(site({ site: "fixture-red", cfg: { ...CFG, ruleFiles: [...CFG.ruleFiles, "data/witnesses.json"] },
     rules: [good(), { ...good(), id: "MO.witnesses", sentence: "Two witnesses must sign.", quote: "signed by two or more competent witnesses", where: "data/witnesses.json#MO" }] }));
 });
 
 test("M2 BAD_WHERE / SENTENCE_DRIFT: where is resolved and compared (SN VETO sd105)", async () => {
   const S = good().sentence;
   assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: { minimum_age: "Married minors may make a will." } } } })), ["SENTENCE_DRIFT MO.min_age"]);
-  assert.deepEqual(await keys(site({ data: {} })), ["BAD_WHERE MO.min_age"], "file absent");
+  assert.deepEqual(await keys(site({ data: {} })), ["BAD_WHERE MO.min_age", "BAD_WHERE data/states/all_states.json"], "file absent: the ruleField file is unreadable too");
   assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: {} } } })), ["BAD_WHERE MO.min_age"], "path absent");
-  assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: { minimum_age: { x: S } } } } })), ["BAD_WHERE MO.min_age"], "path is an object");
-  assert.deepEqual(await keys(site({ rules: [{ ...good(), where: "" }], data: {} })), ["BAD_WHERE MO.min_age", "UNLISTED_RULE_FILE data/states/all_states.json"], "no where");
+  assert.deepEqual(await keys(site({ data: { "data/states/all_states.json": { MO: { minimum_age: { x: S } } } } })), ["BAD_WHERE MO.min_age", "UNLISTED_RULE data/states/all_states.json#MO.minimum_age.x"], "path is an object: the bad rule covers nothing");
+  assert.deepEqual(await keys(site({ site: "fixture-red", rules: [{ ...good(), where: "" }], data: {} })), ["BAD_WHERE MO.min_age", "UNLISTED_RULE_FILE data/states/all_states.json"], "no where");
   // page text may be longer than the sentence, with other case/spacing
   await green(site({ data: { "data/states/all_states.json": { MO: { minimum_age: `Note:  ${S.toUpperCase()} See below.` } } } }));
   // bracket paths and arrays of strings (joined)
   const w = "data/states/all_states.json#states[1].witnesses";
   await green(site({ rules: [{ ...good(), where: w }], data: { "data/states/all_states.json": { states: [{}, { witnesses: ["In Missouri you must be 18", "or older to make a will."] }] } } }));
+});
+
+test("MF105-1 rule site needs ruleFields: one rule cannot cover a 50-state file (SN r2)", async () => {
+  const data = { "data/states/all_states.json": Object.fromEntries(Array.from({ length: 50 }, (_, i) => [i === 0 ? "MO" : `S${i}`, { minimum_age: i === 0 ? good().sentence : `State ${i}: 18.` }])) };
+  for (const cfg of [{ ...CFG, ruleFields: undefined }, { ...CFG, ruleFields: [] }]) assert.deepEqual(await keys(site({ cfg, data })), ["NO_RULE_FIELDS idhaw"]);
+  assert.equal((await keys(site({ cfg: { ...CFG, ruleFields: ["*.minimum_age"] }, data }))).length, 49); // 49 UNLISTED_RULE
+  await green(site({ site: "fixture-red", cfg: CFG, data })); // non-rule site: file-level coverage still allowed
 });
 
 test("M2 UNLISTED_RULE per path under ruleFields; one rule no longer covers a whole file", async () => {

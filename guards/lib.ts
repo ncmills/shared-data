@@ -16,6 +16,8 @@ export interface GuardResult {
   findings?: Finding[];
   /** Findings matched by a baseline row (set by run.ts). */
   baselined?: (Finding & { fixUnit: string })[];
+  /** Non-blocking findings: printed as WARN lines, never change the status. */
+  warnings?: string[];
 }
 export interface SiteConfig {
   site?: string;
