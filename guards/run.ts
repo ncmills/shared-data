@@ -190,6 +190,7 @@ export function scopeOf(id: string, g: any): Record<string, string[]> {
     case "unsourced-facts": return { datasets: arr(g?.datasets).map((d: any) => (d?.row_path ? `${d.file}#${d.row_path}` : String(d?.file))) };
     case "promise-registry": return { roots: (Array.isArray(g?.roots) ? g.roots : CLAIMS_DEFAULT_ROOTS).map(norm) };
     case "no-paid-element": return { roots: (g?.roots?.length ? g.roots : PAID_DEFAULT_ROOTS).map(norm) };
+    case "rule-quotes": return { ruleFiles: arr(g?.ruleFiles).map(norm) };
     default: return {};
   }
 }
@@ -252,8 +253,8 @@ export function checkShrinks(prev: SiteConfig, next: SiteConfig): string[] {
 
 export function format(id: string, r: GuardResult, warnOnly = false): string {
   const head = warnOnly && r.status === "FAIL" ? `${"WARN".padEnd(13)} ${id} [warn-only, not blocking]` : `${r.status.padEnd(13)} ${id}`;
-  const base = (r.baselined ?? []).map((b) => `    BASELINE [${b.fixUnit}] ${b.key}`);
-  if (r.status === "PASS") return [`${head} (${r.checked ?? "ok"}${base.length ? `; ${base.length} baselined` : ""})`, ...base].join("\n");
+  const base = [...(r.baselined ?? []).map((b) => `    BASELINE [${b.fixUnit}] ${b.key}`), ...(r.warnings ?? []).map((w) => `    WARN ${w}`)];
+  if (r.status === "PASS") return [`${head} (${r.checked ?? "ok"}${r.baselined?.length ? `; ${r.baselined.length} baselined` : ""}${r.warnings?.length ? `; ${r.warnings.length} warning(s)` : ""})`, ...base].join("\n");
   if (r.status === "COULD-NOT-RUN") return `${head}: ${r.reasons[0]} -- 0 checks executed, NOT a pass`;
   return [`${head}${r.checked ? ` (${r.checked})` : ""}`, ...r.reasons.map((x) => `    - ${x}`), ...base].join("\n");
 }

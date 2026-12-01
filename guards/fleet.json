@@ -3,6 +3,8 @@
   "warnOnly": {
     "no-paid-element": "WARN-ONLY until the three paywall removals (bestmanhq, maidofhonorhq, doppelwriter; NO-PAID-TIERS-2 (3)) are live: its FAILs print as WARN and do not fail the run. Delete this key to make it blocking."
   },
+  "ruleSites": ["idhaw", "imfrustrated", "aissdi", "wpd", "cornerstone"],
+  "_ruleSitesDoc": "Sites that state legal or medical rules: guards/rule-quotes.ts FAILs NO_RULES_FILE until each carries a rules file (IDHAW-WRONG-LAW-P0 (4)).",
   "sites": [
     { "site": "bmhq", "repo": "ncmills/plan-my-party", "cluster": "planning" },
     { "site": "hhq", "repo": "ncmills/handicap-hq", "cluster": "planning" },
