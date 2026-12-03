@@ -275,6 +275,12 @@ export interface RunAuditOptions {
   baselinePath?: string;
   /** When true, write docs/coverage-matrix.md + docs/audit-report.json. Default true. */
   writeFiles?: boolean;
+  /**
+   * Directory the matrix + report are written into. Default: the repo's docs/. Tests MUST pass a
+   * mkdtemp dir: the audit output is a COMMITTED artifact, so a test writing to docs/ rewrites it
+   * from whatever state the test checkout is in and hides staleness from CI.
+   */
+  outDir?: string;
   /** When true, write the CURRENT findings as the new baseline instead of gating against it. */
   updateBaseline?: boolean;
 }
@@ -301,10 +307,13 @@ export function runAudit(opts: RunAuditOptions = {}): AuditResult {
 
   const writeFiles = opts.writeFiles ?? true;
   if (writeFiles) {
-    mkdirSync(DOCS_DIR, { recursive: true });
+    const outDir = opts.outDir ?? DOCS_DIR;
+    const matrixPath = join(outDir, "coverage-matrix.md");
+    const reportPath = join(outDir, "audit-report.json");
+    mkdirSync(outDir, { recursive: true });
 
     const matrix = buildCoverageMatrix(rows);
-    writeFileSync(MATRIX_PATH, renderCoverageMatrixMd(matrix, starvedFinal, regressions));
+    writeFileSync(matrixPath, renderCoverageMatrixMd(matrix, starvedFinal, regressions));
 
     // NO generatedAt. This is a COMMITTED artifact, so a field that changes on
     // every run leaves the working tree permanently dirty — which reads as "a
@@ -319,7 +328,7 @@ export function runAudit(opts: RunAuditOptions = {}): AuditResult {
       regressions,
       exitCode: regressions.length > 0 ? 1 : 0,
     };
-    writeFileSync(REPORT_PATH, JSON.stringify(report, null, 2));
+    writeFileSync(reportPath, JSON.stringify(report, null, 2));
     console.log(`audit generated ${new Date().toISOString()}`);
 
     if (opts.updateBaseline) {
