@@ -41,8 +41,10 @@
 //   BAD_STATUS_FILE          the status file is unreadable or its top level is not an object with a "checks" array
 //   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
 //                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
-//   SENTENCE_DRIFT <id>      normalizeQuote(text at `where`, arrays joined with " ") does not contain
-//                            normalizeQuote(sentence): the page shows something other than the checked sentence
+//   SENTENCE_DRIFT <id>      the sentence's clauses (normalizeQuote, split after . ; : ! ?, trailing punctuation
+//                            dropped) are not a contiguous run of the clauses of the text at `where` (arrays
+//                            joined with " "): the page shows something other than the checked sentence, or the
+//                            sentence is only a fragment of a longer displayed sentence (SF105-1)
 //   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
 //                            rule's `where` targets (a where on an array covers its elements)
 //   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
@@ -113,6 +115,16 @@ export function stripCites(text: string): string {
     // N-N, N:N-N, N.N, 20-A:5-102 (a later segment must carry a digit, so "18-year-old" is kept)
     .replace(/(?<![\w.])\d+[A-Za-z]?(?:[-:.][A-Za-z0-9]+)+(?:\([\w]+\))*(?![\w])/g, (m) => (/[-:.][A-Za-z]*\d/.test(m) ? " " : m))
     .replace(/\b(?:18\d\d|19\d\d|20\d\d|2100)\b/g, " ");
+}
+/** Clauses of normalized text: split after . ; : ! ? followed by a space; trailing punctuation dropped. */
+const clauses = (t: string) => normalizeQuote(t).split(/(?<=[.;:!?])\s+/).map((c) => c.replace(/[\s.;:!?,]+$/, "")).filter(Boolean);
+/** SF105-1 (SN r2): the displayed text shows the sentence when the sentence's clauses equal a contiguous run of
+ *  the displayed text's clauses. A plain contains test let "make a will" pass inside "may not make a will". */
+export function showsSentence(displayed: string, sentence: string): boolean {
+  const d = clauses(displayed), s = clauses(sentence);
+  if (!s.length) return false;
+  for (let i = 0; i + s.length <= d.length; i++) if (s.every((c, j) => d[i + j] === c)) return true;
+  return false;
 }
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
@@ -241,8 +253,8 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
     else {
       targets.push(w);
-      if (!normalizeQuote(w.text).includes(normalizeQuote(r.sentence!))) {
-        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not contain the rule sentence`));
+      if (!showsSentence(w.text, r.sentence!)) {
+        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
       }
     }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));

@@ -202,11 +202,11 @@ test("MF105-1 rule site needs ruleFields: one rule cannot cover a 50-state file 
 
 test("M2 UNLISTED_RULE per path under ruleFields; one rule no longer covers a whole file", async () => {
   const cfg = { ...CFG, ruleFields: ["*.minimum_age", "*.witnesses"] };
-  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence, name: "Missouri" }, KS: { minimum_age: "Kansas: 18.", witnesses: ["two", "credible"] } } };
+  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence, name: "Missouri" }, KS: { minimum_age: "Kansas: 18.", witnesses: ["sound", "credible"] } } };
   assert.deepEqual((await keys(site({ cfg, data }))).sort(),
     ["UNLISTED_RULE data/states/all_states.json#KS.minimum_age", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[0]", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[1]"]);
   const ks = { ...good(), id: "KS.min_age", sentence: "Kansas: 18.", where: "data/states/all_states.json#KS.minimum_age" };
-  const ksw = { ...good(), id: "KS.witnesses", sentence: "credible", where: "data/states/all_states.json#KS.witnesses" };
+  const ksw = { ...good(), id: "KS.witnesses", sentence: "sound credible", where: "data/states/all_states.json#KS.witnesses" }; // SF105-1: whole text, not a fragment
   await green(site({ cfg, data, rules: [good(), ks, ksw] }));
 });
 
@@ -224,4 +224,18 @@ test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the me
     quote: "a devise or bequest to a subscribing witness is voidable" }] }));
   // an exception the quote does not state ("married minors"): no number, no negation -> not caught here.
   await green(site({ rules: [{ ...good(), sentence: "Married minors may make a will." }] }));
+});
+
+test("SF105-1 SENTENCE_DRIFT: the sentence must be whole clause(s) of the displayed text, not a substring (SN r2)", async () => {
+  const at = (text: unknown) => ({ "data/states/all_states.json": { MO: { minimum_age: text } } });
+  // reviewer's case: "fragment sentence, displayed negated -> PASS"
+  const frag = { ...good(), sentence: "make a will" };
+  assert.ok((await keys(site({ rules: [frag], data: at("Married minors may not make a will; 21 witnesses") }))).includes("SENTENCE_DRIFT MO.min_age"));
+  assert.ok((await keys(site({ rules: [{ ...good(), sentence: "18 or older to make a will." }], data: at("You must not be 18 or older to make a will.") }))).includes("SENTENCE_DRIFT MO.min_age"), "tail of a longer sentence");
+  // still green: whole clause(s), any case/spacing, neighbouring clauses, an abbreviation inside the sentence
+  const S = good().sentence;
+  await green(site({ data: at(`Note:  ${S.toUpperCase()} See below; other text.`) }));
+  await green(site({ data: at(`${S.slice(0, -1)}; see below.`) }));
+  const abbr = { ...good(), sentence: "Under Mo. Rev. Stat. you must be 18 or older to make a will." };
+  await green(site({ rules: [abbr], data: at(`Intro. ${abbr.sentence} More.`) }));
 });
