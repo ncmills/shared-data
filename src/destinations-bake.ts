@@ -141,7 +141,7 @@ const outingProducts = (audiences: AudienceTag[]): ProductTag[] =>
  */
 const moonWizards = (audiences: AudienceTag[], friendsmoon: boolean): WizardTag[] => [
   ...(friendsmoon ? (["friendsmoon"] as WizardTag[]) : []),
-  ...(isGeneralAudience(audiences) ? (["engagedmoon"] as WizardTag[]) : []),
+  ...(isGeneralAudience(audiences) ? (["engagedmoon", "honeymoon"] as WizardTag[]) : []),
 ];
 const moonProducts = (audiences: AudienceTag[], friendsmoon: boolean): ProductTag[] => [
   ...(friendsmoon ? (["friends-trip"] as ProductTag[]) : []),
@@ -255,6 +255,7 @@ const HOUSING_WIZARDS: WizardTag[] = [
   "offsite-retreat",
   "friendsmoon",
   "engagedmoon",
+  "honeymoon",
 ];
 const ALL_AUD: AudienceTag[] = ["corporate", "clients", "bachelor", "bachelorette"];
 const HOUSING_PRODUCTS: ProductTag[] = [

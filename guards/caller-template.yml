@@ -1,0 +1,33 @@
+# .github/workflows/guards.yml — copy this file into a site repo, unchanged.
+# Switches on EVERY fleet guard (GUARDS-FLEET-WIDE). Configure them in guards.config.json
+# at the repo root (start from shared-data guards/guards.config.example.json).
+name: guards
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "23 13 * * *"   # daily: catches staleness (dates, pins) with no code change
+  workflow_dispatch:
+jobs:
+  guards:
+    uses: ncmills/shared-data/.github/workflows/site-guards.yml@main
+  # Shrink-only baseline (SN ruling, GUARDS-FLEET-WIDE 13:23): this PR's guards.config.json
+  # "baseline" may not contain any row that origin/main's does not. Fails the check on growth.
+  baseline-shrinks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci --ignore-scripts
+      - name: guards baseline may only shrink vs origin/main
+        run: |
+          git show origin/main:guards.config.json > "$RUNNER_TEMP/prev-guards.config.json" 2>/dev/null || echo '{}' > "$RUNNER_TEMP/prev-guards.config.json"
+          node --import tsx node_modules/shared-data/guards/run.ts . --check-baseline-shrinks "$RUNNER_TEMP/prev-guards.config.json"
+# BLOCKING PATH (required): add to the site's package.json so every Vercel build runs the guards
+#   "prebuild": "node --import tsx node_modules/shared-data/guards/run.ts ."
+# This workflow only REPORTS (private repos cannot have branch protection).

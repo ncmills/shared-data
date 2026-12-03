@@ -84,6 +84,12 @@ export const ALL_WIZARD_TAGS = [
   "handicap",
   "friendsmoon",
   "engagedmoon",
+  // `honeymoon` — READER: a local-only consumer outside this repo reads the
+  // honeymoon tag; it is not published. Tag + reader land together (a tag is
+  // inert without one). Like friendsmoon/engagedmoon it reads party-venue rows
+  // only (activities, dining, nightlife, lodging) and is routed on the same
+  // general-audience predicate; group size is a query-time filter, not routing.
+  "honeymoon",
 ] as const;
 
 export type WizardTag = (typeof ALL_WIZARD_TAGS)[number];
@@ -342,7 +348,7 @@ export function wizardsForActivity(type: string, brands: Brand[] | undefined): W
   // Golf reaches Friendsmoon deliberately (Nick, 2026-08-06): a friends long
   // weekend can include a round. The `moh` golf block above is untouched.
   const fm: WizardTag[] = isFriendsmoonType(type) ? ["friendsmoon"] : [];
-  const em: WizardTag[] = isGeneralAudience(audiences) ? ["engagedmoon"] : [];
+  const em: WizardTag[] = isGeneralAudience(audiences) ? ["engagedmoon", "honeymoon"] : [];
   return Array.from(new Set([...party, ...outing, ...fm, ...em]));
 }
 

@@ -1,0 +1,62 @@
+{
+  "site": "oo",
+  "rows": [
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json+src/data/venue-image-overrides.json|unsplash:photo-1606401900534-da42d9ee862c",
+      "fixUnit": "oo-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|unsplash:photo-1516756953057-acad3b3d8d2d",
+      "fixUnit": "shared-image-cache-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|images.pexels.com/photos/37660265/pexels-photo-37660265.jpeg",
+      "fixUnit": "shared-image-cache-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|unsplash:photo-1698076019037-07ce5f9cc59f",
+      "fixUnit": "shared-image-cache-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|unsplash:photo-1632946269126-0f8edbe8b068",
+      "fixUnit": "shared-image-cache-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|unsplash:photo-1616734755909-bb016ce64930",
+      "fixUnit": "shared-image-cache-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/image-cache.json|images.pexels.com/photos/6782458/pexels-photo-6782458.jpeg",
+      "fixUnit": "shared-image-cache-dedupe"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "imageDirs": [
+        "public"
+      ],
+      "urlSources": [
+        "src/data/venue-image-overrides.json",
+        "src/data/image-cache.json"
+      ]
+    },
+    "stale-datasets": {
+      "datasets": [
+        "src/data/venue-meeting-rooms.ts#VENUE_MEETING_ROOMS"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}
