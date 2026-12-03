@@ -224,6 +224,12 @@ test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the me
     quote: "a devise or bequest to a subscribing witness is voidable" }] }));
   // an exception the quote does not state ("married minors"): no number, no negation -> not caught here.
   await green(site({ rules: [{ ...good(), sentence: "Married minors may make a will." }] }));
+  // SF109-3 (SN r3, probe P2): a label clause that flips the meaning ("Myth:", "False:") is a clause of its
+  // own with no number or negation, so the page still shows the sentence -> not caught here.
+  const labelled = (label: string) => site({ data: { "data/states/all_states.json": { MO: { minimum_age: `${label} ${good().sentence}` } } } });
+  for (const label of ["Myth:", "False:"]) await green(labelled(label));
+  // a label with a negation word is caught (SF109-1), so only the negation-free form is a gap
+  assert.deepEqual(await keys(labelled("Not true:")), ["SENTENCE_DRIFT MO.min_age"]);
 });
 
 test("SF105-1 SENTENCE_DRIFT: the sentence must be whole clause(s) of the displayed text, not a substring (SN r2)", async () => {

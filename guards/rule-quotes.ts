@@ -64,7 +64,8 @@
 // NEGATION words (word-boundary, after normalizeQuote): not, no, never, cannot, can't, without, nor,
 //   "may not" and "need not" (covered by "not").
 // KNOWN GAPS (semantic; Part B's model check is the target): void vs voidable, an exception the quote
-//   does not state (e.g. "married minors may make a will" vs an 18-or-older quote), shall vs may.
+//   does not state (e.g. "married minors may make a will" vs an 18-or-older quote), shall vs may, and a label
+//   clause that flips the meaning ("Myth: <sentence>", "False: <sentence>"; SF109-3).
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
