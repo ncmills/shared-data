@@ -254,3 +254,14 @@ test("SF105-2 a where on an array of strings covers only the items its sentence 
   assert.ok((await keys(site({ site: "fixture-red", rules: [good(), other], data: { "data/states/all_states.json": { MO: { minimum_age: S } }, "data/other.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.other"));
   assert.ok((await keys(site({ site: "fixture-red", rules: [{ ...good(), where: [good().where] }], data: { "data/states/all_states.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.min_age"));
 });
+
+test("SF105-3 duplicate status rows for one id FAIL; an id-less rule is MISSING_FIELD (SN r2)", async () => {
+  const h = quoteHash(QUOTE);
+  const row = (status: string) => ({ id: "MO.min_age", url: good().url, quoteHash: h, status, checkedAt: "2026-11-27T00:00:00Z" });
+  // reviewer's cases: "dup checks present-then-missing -> PASS", "id-less rule + id-less check -> PASS"
+  assert.deepEqual(await keys(site({ checks: [row("present"), row("missing")] })), ["DUPLICATE_STATUS MO.min_age"]);
+  assert.deepEqual(await keys(site({ checks: [row("present"), { ...row("present"), url: "https://revisor.mo.gov/other" }] })), ["DUPLICATE_STATUS MO.min_age"], "two rows for one id, any url");
+  const { id: _, ...noId } = { ...good() };
+  assert.ok((await keys(site({ rules: [noId], checks: [{ ...row("present"), id: undefined }] }))).includes("MISSING_FIELD (no id)"));
+  await green(site({ checks: [row("present")] }));
+});

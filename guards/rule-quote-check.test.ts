@@ -185,3 +185,10 @@ test("end to end with Part A: missing rule -> STATUS_MISMATCH, present rule -> n
   assert.equal(r.status, "FAIL");
   assert.deepEqual(r.findings?.map((x) => x.key), ["STATUS_MISMATCH MO.wrong"]);
 });
+
+test("SF105-3 mergeStatus never writes two rows for one id (duplicates in the old file or in the rules)", async () => {
+  const { mergeStatus } = await import("./rule-quote-check-cli.ts");
+  const e = (id: string, status: string) => ({ id, url: URL1, quoteHash: "h", status, checkedAt: NOW.toISOString() }) as any;
+  const m = mergeStatus([e("a", "present"), e("a", "missing"), e("b", "present"), e("b", "present")], [e("b", "missing"), e("b", "present")], new Set(["a", "b"]));
+  assert.deepEqual(m.map((x) => x.id), ["a", "b"]);
+});

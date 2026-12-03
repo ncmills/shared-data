@@ -22,7 +22,8 @@
 //   NO_RULES <site>          a ruleSites site whose rules file has zero rules
 //   NO_RULE_FILES <site>     a ruleSites site whose config has no (or an empty) ruleFiles list
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
-//   MISSING_FIELD <id>       sentence, url, citation or quote empty
+//   MISSING_FIELD <id>       id, sentence, url, citation or quote empty (an id-less rule is "(no id)")
+//   DUPLICATE_STATUS <id>    the status file has more than one row with this id (SF105-3)
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
 //   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
 //                            N-N, N:N-N, N.N), code-title prefixes (20 Pa.C.S., 18-C M.R.S./MRS, 84 O.S., 14 V.S.A.,
@@ -252,7 +253,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const id = String(r?.id ?? "").trim() || "(no id)";
     if (seen.has(id)) out.push(F(`DUPLICATE_ID ${id}`, `rule id used more than once in ${rulesFile}`));
     seen.add(id);
-    const empty = (["sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
+    const empty = (["id", "sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
     const w = r.where !== undefined && typeof r.where !== "string" ? `where must be one "<file>#<path>" string (got ${Array.isArray(r.where) ? "array" : typeof r.where})`
       : resolveWhere(String(r.where ?? "").trim());
@@ -275,7 +276,9 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
     if (sn !== qn) warns.push(`NEGATION_MISMATCH ${id}: ${sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"}`);
     const h = quoteHash(r.quote!);
-    const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
+    // SF105-3 (SN r2): two rows for one id are ambiguous (find took the first, so present-then-missing passed)
+    if (checks.filter((x) => String(x?.id ?? "").trim() === id).length > 1) { out.push(F(`DUPLICATE_STATUS ${id}`, `${statusFile} has more than one row for this id`)); continue; }
+    const c = checks.find((x) => String(x?.id ?? "").trim() === id && x?.url === r.url); // an entry for another url is no check of this rule
     const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
     const unchecked = (why: string) => out.push(F(`UNCHECKED ${id}`, why));
     if (fut.length) out.push(F(`FUTURE_DATE ${id}`, `${fut.join(", ")} is more than 1 day after now`));
