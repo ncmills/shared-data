@@ -282,3 +282,17 @@ test("SF109-1 a number or negation in another displayed clause is SENTENCE_DRIFT
   // still green: neighbouring clauses with no number and no negation
   await green(site({ data: at(`Note:  ${S.toUpperCase()} See below; other text.`) }));
 });
+
+test("SF109-2 an array item is covered only when it lies inside the sentence's matched clauses, not by substring (SN r3)", async () => {
+  const S = good().sentence;
+  const cfg = { ...CFG, ruleFields: ["*.notes"] };
+  const rules = [{ ...good(), where: "data/states/all_states.json#MO.notes" }];
+  const notes = (n: string[]) => ({ "data/states/all_states.json": { MO: { notes: n } } });
+  // reviewer's probe P3: "make a will" is a substring of the sentence but a clause of its own on the page
+  assert.deepEqual(await keys(site({ cfg, rules, data: notes([S, "make a will"]) })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // an uncovered item is UNLISTED_RULE only; its number is not charged to the rule (SF109-1 checks covered items)
+  assert.deepEqual(await keys(site({ cfg, rules, data: notes([S, "Married minors need not be 21."]) })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // still green: a sentence split over two items covers both; an item with a neighbouring clause is covered
+  await green(site({ cfg, rules, data: notes(["In Missouri you must be 18", "or older to make a will."]) }));
+  await green(site({ cfg, rules, data: notes([`Note: ${S}`]) }));
+});

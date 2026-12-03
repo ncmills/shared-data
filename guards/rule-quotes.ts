@@ -51,8 +51,8 @@
 //                            displayed clause carries a number (after stripCites) or a negation word, which no
 //                            quote backs (SF109-1: "<sentence>; married minors need not be 21")
 //   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
-//                            rule's `where` targets (a where on an array covers only the elements whose text is
-//                            part of the rule sentence, SF105-2)
+//                            rule's `where` targets (a where on an array covers only the elements that overlap
+//                            the sentence's matched clauses, SF105-2 / SF109-2; none when the sentence drifted)
 //   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
 //   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
@@ -254,7 +254,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     return dataCache.get(f)!;
   };
   /** where -> [file, path tokens, displayed text] or an error string. */
-  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; items?: string[] } | string => {
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; spans?: [number, number][] } | string => {
     const i = where.indexOf("#");
     if (i <= 0) return `"${where}" is not "<file>#<path>"`;
     const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
@@ -266,7 +266,12 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     let v: unknown = d.v;
     for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
     if (typeof v === "string") return { file, toks, text: v };
-    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" "), items: v };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) {
+      // normalized items joined with " ", with each item's [s, e) span in the joined text (SF109-2)
+      let text = ""; const spans: [number, number][] = [];
+      for (const x of v.map(normalizeQuote)) { if (text && x) text += " "; spans.push([text.length, text.length + x.length]); text += x; }
+      return { file, toks, text, spans };
+    }
     return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
   };
   /** items: for a where on an array, the indices the rule covers (SF105-2); undefined = the whole node. */
@@ -282,13 +287,14 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
       : resolveWhere(String(r.where ?? "").trim());
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
     else {
-      // SF105-2 (SN r2): a where on an array covers only the items that are part of the rule sentence, so
-      // one rule no longer covers every note in a list.
-      const sent = normalizeQuote(r.sentence!);
-      const items = w.items && new Set(w.items.flatMap((x, i) => { const t = normalizeQuote(x).replace(/[\s.;:!?,]+$/, ""); return t && sent.includes(t) ? [i] : []; }));
-      targets.push({ file: w.file, toks: w.toks, items });
+      // SF105-2 (SN r2) / SF109-2 (SN r3): a where on an array covers only the non-empty items that overlap the
+      // sentence's matched clauses (a substring test let an item "make a will" count as covered), and SF109-1
+      // checks only the other clauses that fall inside those items.
       const m = matchSentence(w.text, r.sentence!);
-      const extra = m?.others.find((x) => unbackedClause(x.c));
+      const items = w.spans && new Set(m ? w.spans.flatMap(([s, e], i) => (e > s && s < m.e && e > m.s ? [i] : [])) : []);
+      const inItems = (x: { s: number; e: number }) => !w.spans || [...items!].some((i) => x.s < w.spans![i][1] && x.e > w.spans![i][0]);
+      targets.push({ file: w.file, toks: w.toks, items });
+      const extra = m?.others.find((x) => inItems(x) && unbackedClause(x.c));
       if (!m) out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
       else if (extra) out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} also shows "${extra.c.slice(0, 120)}", a number or negation outside the rule sentence that no quote backs`));
     }
