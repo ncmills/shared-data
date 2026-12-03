@@ -29,7 +29,8 @@ test("party-locked rows do not route to honeymoon", () => {
 
 test("existing brand routing is unchanged (pinned wizards, honeymoon aside)", () => {
   const strip = (w: string[]) => w.filter((x) => x !== "honeymoon").sort();
-  assert.deepEqual(strip(wizardsForActivity("poker-night", ["bestman"])), ["bestman"]);
+  // friendsmoon is gated by isFriendsmoonType (PR 88), so leisure types like poker-night reach it too.
+  assert.deepEqual(strip(wizardsForActivity("poker-night", ["bestman"])), ["bestman", "friendsmoon"]);
   assert.deepEqual(strip(wizardsForActivity("golf", ["both"])), ["bestman", "engagedmoon", "friendsmoon", "offsite-outing"]);
   assert.deepEqual(strip(wizardsForActivity("spa", ["moh"])), ["engagedmoon", "friendsmoon", "moh", "offsite-outing"]);
   // The baked universe: the new tag reaches real baked rows.
