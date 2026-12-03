@@ -225,6 +225,7 @@ CREATE TABLE public.imf_chat_worker_state (
   id integer DEFAULT 1 NOT NULL,
   paused_reason text,
   updated_at timestamp with time zone DEFAULT now() NOT NULL,
+  beat_at timestamp with time zone,
   CONSTRAINT imf_chat_worker_state_id_check CHECK ((id = 1)),
   CONSTRAINT imf_chat_worker_state_paused_reason_check CHECK (((paused_reason IS NULL) OR (paused_reason = 'day_cap'::text))),
   CONSTRAINT imf_chat_worker_state_pkey PRIMARY KEY (id)
