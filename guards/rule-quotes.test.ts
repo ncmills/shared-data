@@ -271,3 +271,14 @@ test("SF106-1 a quote under 20 normalized chars is MISSING_FIELD (SN r2)", async
   assert.ok((await keys(site({ rules: [{ ...good(), quote: "  18  may   make a  will " }] }))).includes("MISSING_FIELD MO.min_age"), "length counted after normalizing");
   await green(site());
 });
+
+test("SF109-1 a number or negation in another displayed clause is SENTENCE_DRIFT (SN r3)", async () => {
+  const at = (text: unknown) => ({ "data/states/all_states.json": { MO: { minimum_age: text } } });
+  const S = good().sentence;
+  // reviewer's probe P1: the sentence is a whole clause, but the page also shows "need not be 21"
+  assert.deepEqual(await keys(site({ data: at(`${S.slice(0, -1)}; married minors need not be 21.`) })), ["SENTENCE_DRIFT MO.min_age"]);
+  assert.deepEqual(await keys(site({ data: at(`Note: ${S} You do not need witnesses.`) })), ["SENTENCE_DRIFT MO.min_age"], "negation only");
+  assert.deepEqual(await keys(site({ data: at(`${S} Two witnesses sign.`) })), ["SENTENCE_DRIFT MO.min_age"], "number word only");
+  // still green: neighbouring clauses with no number and no negation
+  await green(site({ data: at(`Note:  ${S.toUpperCase()} See below; other text.`) }));
+});
