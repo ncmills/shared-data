@@ -1,0 +1,672 @@
+{
+  "site": "hhq",
+  "rows": [
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1696890806314-6b734448eae1",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1730200760066-fb6f8be75d59",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1692087224072-83f25202ca4a",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1765734779251-6415a79d608b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1658668694988-a15157307cde",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1606443192517-919653213206",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1742498626081-a64f9677f468",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1699720893049-90d5c48df855",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1668542471060-bf560d40e796",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1596782680712-caf5530d2b3c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1632946269126-0f8edbe8b068",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1748636240841-467d0886864f",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1758194403718-b907750fdd56",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1538648759472-7251f7cb2c2f",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1611374243147-44a702c2d44c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1695424911890-789b0f1c9ddb",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315229-070498867aea",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1784412546798-fb4acb7b0f65",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315305-ef2a027f9078",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1636514752242-5def24cbd1b3",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1629673120178-53a664eec9e8",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1689620864530-324ae945efd5",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1593551980323-ae880d1dfbb7",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1640907526554-a617a1a8645c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1624409741069-6b88add82f6b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1768396747921-5a18367415d2",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1777738859687-e79ed3b5acc5",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1593111774642-a746f5006b7b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1779195405106-49b3df30ba99",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1730393604166-2126c56c5531",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114198-356ee710a352",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114266-f33140e2043b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1716464968470-c2162dd998e4",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1516705416642-fa4f130a0bb3",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1651489352579-a525a1519363",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1578142880150-c4df65644560",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1656104561187-04a5a0815e5c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1650465263750-e333c7bcd30c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114206-c13e925ab586",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1709525616616-184c35e772ab",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1761400025076-8fec91f620f2",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1709525615765-17d37e1835aa",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1709525617248-973a183f4e64",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114261-84c0c39890a3",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1709525617656-5498eefc7d03",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1742498626135-67a7d3501eff",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1760866272807-b04595c6d046",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1593111774240-d529f12cf4bb",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1780702828814-b9ac93cf01a9",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1634140245746-096ea26bfa2c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1738692940150-348c4e8f3cc0",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1771729529133-916ed248241a",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1671904942522-8e2a0dbb709f",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114328-1c8b2217e9eb",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1684856111070-0433891d6af5",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1538628166020-9c7589dc6913",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1646204221936-35451c74e3de",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1595827432953-7161e19e303e",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1695418423426-b1e647262e73",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1699564241478-8bcf8f274c1c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1693687650667-7568bf5bd981",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1687291133565-767706032bed",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1672871583062-7613925d0734",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1693113448288-015fb6eed7c9",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1731957235491-c190bbf9fc8d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1634140144664-f84083f1090a",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1777556597830-368613d1d26d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1747336755289-89f02e694606",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1717167398870-510c1c99cafe",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1592459777315-00ab1374a953",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1747406394810-53694756657c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114460-43c5860470e7",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1698169206079-7b46e8377df4",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1778100317177-2394037048fe",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315251-3019090d4056",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315358-50ff032a32f2",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315345-e0c51587b2fd",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1700667315267-6565aaca50c1",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1627955434295-fb7618562b95",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1538423070486-9292881ea10a",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1715761920143-23ec33f378d8",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1638750878526-a446207c16f3",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1720446548662-6845735ba69d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114402-b18f6510b101",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1634140313445-aca9e80dd404",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1766288019801-4ab9dd8f3d7b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1775438816557-ad57588c111d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1779288896759-e3d27ffeebf5",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1688487502503-ae289dcb0178",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1627955433445-d233480dd65d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1712466665763-a5b2c3e98c64",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1782776439472-32b07d02edac",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/golf-images.json+src/data/unsplash-cache.json|unsplash:photo-1776718114191-adf5d27e39b2",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1659059677685-962886c2a5b9",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1694480462467-f66c7c835f93",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1714185421808-0e8ed26c3498",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1525876285538-4cc52d170c0d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1553009043-706fe04b071f",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1645993771413-fb0818adcf67",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1773081557481-31c2fca31c9b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1607468954871-457379d71a05",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1635170870336-67546b863d13",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1608592389995-735d5c7e92fa",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1527568337763-bdc751b22823",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1619497442016-fb99b15c549d",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1698812006564-32bdd360b55c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1610905532525-2fc7e3729f3b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1661497659702-76383128dc18",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1543372742-e08542e25f8b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1704047841368-8b00d50a427c",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1692154600992-463fa9b27abd",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1640970248278-e564ba8c9796",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1668232295546-c8bd49625f4b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1619856699906-09e1f58c98b1",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1616475309237-e218fafab89b",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1644615129463-ca6b88b320ce",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1723080228082-c555e21c7538",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1676934556859-624fa21e2588",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1609309255590-a5785c699b84",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1561393930-8c83ca7d2060",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1557418223-39e7931d52af",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1761059725052-9fe3d153c065",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1763518186257-e679dc84976e",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1669815503102-7c417112b3eb",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1543372654-b45dd90eeee5",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/unsplash-cache.json|unsplash:photo-1592937238247-cd0090e02f65",
+      "fixUnit": "hhq-image-dedupe"
+    },
+    {
+      "guard": "stale-datasets",
+      "key": "config names no datasets: nothing would be checked",
+      "fixUnit": "hhq-dated-dataset"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/place-enrichment.json",
+      "fixUnit": "hhq-unsourced-overlays"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/prose-overview.json",
+      "fixUnit": "hhq-unsourced-overlays"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/golf-atlas.ts",
+      "fixUnit": "hhq-atlas-sourcing"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "imageDirs": [
+        "public"
+      ],
+      "urlSources": [
+        "src/data/golf-images.json",
+        "src/data/unsplash-cache.json"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}
