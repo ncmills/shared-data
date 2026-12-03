@@ -40,13 +40,15 @@
 //                            and it is > 7 days old; or the entry is "fetch-failed" and > 7 days old
 //   BAD_STATUS_FILE          the status file is unreadable or its top level is not an object with a "checks" array
 //   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
-//                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
+//                            string or an array of strings, `where` is not a string, or its file is not in
+//                            ruleFiles (SF105-2) (BAD_WHERE <file> when a ruleFiles file is unreadable)
 //   SENTENCE_DRIFT <id>      the sentence's clauses (normalizeQuote, split after . ; : ! ?, trailing punctuation
 //                            dropped) are not a contiguous run of the clauses of the text at `where` (arrays
 //                            joined with " "): the page shows something other than the checked sentence, or the
 //                            sentence is only a fragment of a longer displayed sentence (SF105-1)
 //   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
-//                            rule's `where` targets (a where on an array covers its elements)
+//                            rule's `where` targets (a where on an array covers only the elements whose text is
+//                            part of the rule sentence, SF105-2)
 //   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
 //   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
@@ -229,30 +231,38 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     return dataCache.get(f)!;
   };
   /** where -> [file, path tokens, displayed text] or an error string. */
-  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string } | string => {
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; items?: string[] } | string => {
     const i = where.indexOf("#");
     if (i <= 0) return `"${where}" is not "<file>#<path>"`;
     const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
     if (!toks) return `bad path "${where.slice(i + 1)}"`;
+    // SF105-2 (SN r2): a where must point into a listed rule file
+    if (ruleFiles.length && !ruleFiles.includes(file)) return `${file} is not in guards["rule-quotes"].ruleFiles`;
     const d = loadData(file);
     if (d.err !== undefined) return `${file}: ${d.err}`;
     let v: unknown = d.v;
     for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
     if (typeof v === "string") return { file, toks, text: v };
-    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" ") };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" "), items: v };
     return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
   };
-  const targets: { file: string; toks: Tok[] }[] = [];
+  /** items: for a where on an array, the indices the rule covers (SF105-2); undefined = the whole node. */
+  const targets: { file: string; toks: Tok[]; items?: Set<number> }[] = [];
   for (const r of rules) {
     const id = String(r?.id ?? "").trim() || "(no id)";
     if (seen.has(id)) out.push(F(`DUPLICATE_ID ${id}`, `rule id used more than once in ${rulesFile}`));
     seen.add(id);
     const empty = (["sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
-    const w = resolveWhere(String(r.where ?? "").trim());
+    const w = r.where !== undefined && typeof r.where !== "string" ? `where must be one "<file>#<path>" string (got ${Array.isArray(r.where) ? "array" : typeof r.where})`
+      : resolveWhere(String(r.where ?? "").trim());
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
     else {
-      targets.push(w);
+      // SF105-2 (SN r2): a where on an array covers only the items that are part of the rule sentence, so
+      // one rule no longer covers every note in a list.
+      const sent = normalizeQuote(r.sentence!);
+      const items = w.items && new Set(w.items.flatMap((x, i) => { const t = normalizeQuote(x).replace(/[\s.;:!?,]+$/, ""); return t && sent.includes(t) ? [i] : []; }));
+      targets.push({ file: w.file, toks: w.toks, items });
       if (!showsSentence(w.text, r.sentence!)) {
         out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
       }
@@ -280,7 +290,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   const ruleFields: string[] | undefined = Array.isArray(cfg.ruleFields) ? cfg.ruleFields : undefined;
   if (ruleFields) {
     const covered = (file: string, leaf: Tok[]) => targets.some((t) => t.file === file && t.toks.length <= leaf.length
-      && t.toks.every((x, i) => String(x) === String(leaf[i])));
+      && t.toks.every((x, i) => String(x) === String(leaf[i])) && (!t.items || t.items.has(Number(leaf[t.toks.length]))));
     const reported = new Set<string>();
     for (const field of ruleFields) {
       const hash = field.indexOf("#");

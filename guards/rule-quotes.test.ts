@@ -239,3 +239,18 @@ test("SF105-1 SENTENCE_DRIFT: the sentence must be whole clause(s) of the displa
   const abbr = { ...good(), sentence: "Under Mo. Rev. Stat. you must be 18 or older to make a will." };
   await green(site({ rules: [abbr], data: at(`Intro. ${abbr.sentence} More.`) }));
 });
+
+test("SF105-2 a where on an array of strings covers only the items its sentence shows; where must be in ruleFiles (SN r2)", async () => {
+  const S = good().sentence;
+  const cfg = { ...CFG, ruleFields: ["*.notes"] };
+  const w = "data/states/all_states.json#MO.notes";
+  // reviewer's case: "array-of-strings where joined -> PASS" (one rule covered notes[0] and notes[1])
+  const data = { "data/states/all_states.json": { MO: { notes: [S, "Married minors may also make a will."] } } };
+  assert.deepEqual(await keys(site({ cfg, rules: [{ ...good(), where: w }], data })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // a sentence split over two items covers both
+  await green(site({ cfg, rules: [{ ...good(), where: w }], data: { "data/states/all_states.json": { MO: { notes: ["In Missouri you must be 18", "or older to make a will."] } } } }));
+  // where into a file that is not in ruleFiles, and a where that is not a string
+  const other = { ...good(), id: "MO.other", where: "data/other.json#MO.minimum_age" };
+  assert.ok((await keys(site({ site: "fixture-red", rules: [good(), other], data: { "data/states/all_states.json": { MO: { minimum_age: S } }, "data/other.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.other"));
+  assert.ok((await keys(site({ site: "fixture-red", rules: [{ ...good(), where: [good().where] }], data: { "data/states/all_states.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.min_age"));
+});
