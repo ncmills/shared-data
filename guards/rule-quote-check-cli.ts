@@ -4,7 +4,7 @@
 // fetch-failed keeps the previous entry for the same url and only sets lastFailedAt; ids no longer in
 // the rules file dropped, others kept), writes it sorted by id with 2-space JSON. One line per status.
 // Exit 0 even when some quotes are missing: the build guard (rule-quotes.ts) is what fails. Exit 2 on a
-// usage or config error. --dry-run prints without writing. Never commits or pushes.
+// usage or config error, or when the status file exists but is unreadable or invalid (it is not rewritten). --dry-run prints without writing. Never commits or pushes.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -40,15 +40,20 @@ export async function runCli(argv: string[], deps: { fetch: FetchLike; now?: () 
   let rules: any[];
   try { rules = JSON.parse(readFileSync(resolve(dir, rulesFile), "utf8"))?.rules; if (!Array.isArray(rules)) throw new Error(`"rules" is not an array`); }
   catch (e) { log(`ERROR ${rulesFile}: ${(e as Error).message}`); return 2; }
-  const fresh = await checkRules(rules, { fetch: deps.fetch, now: deps.now ?? (() => new Date()),
-    officialHosts: Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [], sleep: deps.sleep });
-  for (const e of fresh) log(`${e.status.padEnd(12)} ${e.id} ${e.url}`);
+  // SF106-3 (SN r2): an unreadable or invalid status file is refused before any fetch (exit 2, file untouched);
+  // rewriting it from fresh silently dropped every old row.
   const sp = resolve(dir, statusFile);
   let existing: Partial<StatusEntry>[] = [];
   if (existsSync(sp)) {
-    try { const v = JSON.parse(readFileSync(sp, "utf8"))?.checks; existing = Array.isArray(v) ? v : []; }
-    catch (e) { log(`WARN ${statusFile} unreadable, rewriting: ${(e as Error).message}`); }
+    try {
+      const top = JSON.parse(readFileSync(sp, "utf8"));
+      if (top === null || typeof top !== "object" || Array.isArray(top) || !Array.isArray(top.checks)) throw new Error(`top level is not an object with a "checks" array`);
+      existing = top.checks;
+    } catch (e) { log(`ERROR ${statusFile} unreadable, not rewritten (fix or delete it): ${(e as Error).message}`); return 2; }
   }
+  const fresh = await checkRules(rules, { fetch: deps.fetch, now: deps.now ?? (() => new Date()),
+    officialHosts: Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [], sleep: deps.sleep });
+  for (const e of fresh) log(`${e.status.padEnd(12)} ${e.id} ${e.url}`);
   const ids = new Set(rules.map((r) => String(r?.id ?? "").trim()).filter(Boolean));
   const merged = mergeStatus(existing, fresh, ids);
   const counts = fresh.reduce<Record<string, number>>((a, e) => ((a[e.status] = (a[e.status] ?? 0) + 1), a), {});

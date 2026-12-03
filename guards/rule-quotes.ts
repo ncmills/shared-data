@@ -22,7 +22,9 @@
 //   NO_RULES <site>          a ruleSites site whose rules file has zero rules
 //   NO_RULE_FILES <site>     a ruleSites site whose config has no (or an empty) ruleFiles list
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
-//   MISSING_FIELD <id>       sentence, url, citation or quote empty
+//   MISSING_FIELD <id>       id, sentence, url, citation or quote empty (an id-less rule is "(no id)"), or the
+//                            quote is under MIN_QUOTE_CHARS (20) normalized characters (SF106-1)
+//   DUPLICATE_STATUS <id>    the status file has more than one row with this id (SF105-3)
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
 //   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
 //                            N-N, N:N-N, N.N), code-title prefixes (20 Pa.C.S., 18-C M.R.S./MRS, 84 O.S., 14 V.S.A.,
@@ -40,11 +42,15 @@
 //                            and it is > 7 days old; or the entry is "fetch-failed" and > 7 days old
 //   BAD_STATUS_FILE          the status file is unreadable or its top level is not an object with a "checks" array
 //   BAD_WHERE <id>           `where` is empty, malformed, its file is unreadable, or the path does not resolve to a
-//                            string or an array of strings (BAD_WHERE <file> when a ruleFiles file is unreadable)
-//   SENTENCE_DRIFT <id>      normalizeQuote(text at `where`, arrays joined with " ") does not contain
-//                            normalizeQuote(sentence): the page shows something other than the checked sentence
+//                            string or an array of strings, `where` is not a string, or its file is not in
+//                            ruleFiles (SF105-2) (BAD_WHERE <file> when a ruleFiles file is unreadable)
+//   SENTENCE_DRIFT <id>      the sentence's clauses (normalizeQuote, split after . ; : ! ?, trailing punctuation
+//                            dropped) are not a contiguous run of the clauses of the text at `where` (arrays
+//                            joined with " "): the page shows something other than the checked sentence, or the
+//                            sentence is only a fragment of a longer displayed sentence (SF105-1)
 //   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
-//                            rule's `where` targets (a where on an array covers its elements)
+//                            rule's `where` targets (a where on an array covers only the elements whose text is
+//                            part of the rule sentence, SF105-2)
 //   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
 //   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
@@ -75,6 +81,9 @@ export function normalizeQuote(s: string): string {
     .replace(/§/g, " ").replace(/[   ]/g, " ")
     .replace(/\s+/g, " ").trim().toLowerCase();
 }
+/** SF106-1 (SN r2): a quote shorter than this (normalized chars) matches too much to prove anything. */
+export const MIN_QUOTE_CHARS = 20;
+export const quoteTooShort = (quote: string) => normalizeQuote(quote).length < MIN_QUOTE_CHARS;
 export const quoteHash = (quote: string) => createHash("sha256").update(normalizeQuote(quote)).digest("hex");
 
 const UNITS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
@@ -113,6 +122,16 @@ export function stripCites(text: string): string {
     // N-N, N:N-N, N.N, 20-A:5-102 (a later segment must carry a digit, so "18-year-old" is kept)
     .replace(/(?<![\w.])\d+[A-Za-z]?(?:[-:.][A-Za-z0-9]+)+(?:\([\w]+\))*(?![\w])/g, (m) => (/[-:.][A-Za-z]*\d/.test(m) ? " " : m))
     .replace(/\b(?:18\d\d|19\d\d|20\d\d|2100)\b/g, " ");
+}
+/** Clauses of normalized text: split after . ; : ! ? followed by a space; trailing punctuation dropped. */
+const clauses = (t: string) => normalizeQuote(t).split(/(?<=[.;:!?])\s+/).map((c) => c.replace(/[\s.;:!?,]+$/, "")).filter(Boolean);
+/** SF105-1 (SN r2): the displayed text shows the sentence when the sentence's clauses equal a contiguous run of
+ *  the displayed text's clauses. A plain contains test let "make a will" pass inside "may not make a will". */
+export function showsSentence(displayed: string, sentence: string): boolean {
+  const d = clauses(displayed), s = clauses(sentence);
+  if (!s.length) return false;
+  for (let i = 0; i + s.length <= d.length; i++) if (s.every((c, j) => d[i + j] === c)) return true;
+  return false;
 }
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
@@ -217,32 +236,41 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     return dataCache.get(f)!;
   };
   /** where -> [file, path tokens, displayed text] or an error string. */
-  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string } | string => {
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; items?: string[] } | string => {
     const i = where.indexOf("#");
     if (i <= 0) return `"${where}" is not "<file>#<path>"`;
     const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
     if (!toks) return `bad path "${where.slice(i + 1)}"`;
+    // SF105-2 (SN r2): a where must point into a listed rule file
+    if (ruleFiles.length && !ruleFiles.includes(file)) return `${file} is not in guards["rule-quotes"].ruleFiles`;
     const d = loadData(file);
     if (d.err !== undefined) return `${file}: ${d.err}`;
     let v: unknown = d.v;
     for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
     if (typeof v === "string") return { file, toks, text: v };
-    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" ") };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" "), items: v };
     return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
   };
-  const targets: { file: string; toks: Tok[] }[] = [];
+  /** items: for a where on an array, the indices the rule covers (SF105-2); undefined = the whole node. */
+  const targets: { file: string; toks: Tok[]; items?: Set<number> }[] = [];
   for (const r of rules) {
     const id = String(r?.id ?? "").trim() || "(no id)";
     if (seen.has(id)) out.push(F(`DUPLICATE_ID ${id}`, `rule id used more than once in ${rulesFile}`));
     seen.add(id);
-    const empty = (["sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
+    const empty = (["id", "sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
-    const w = resolveWhere(String(r.where ?? "").trim());
+    if (quoteTooShort(r.quote!)) { out.push(F(`MISSING_FIELD ${id}`, `quote is under ${MIN_QUOTE_CHARS} normalized characters`)); continue; }
+    const w = r.where !== undefined && typeof r.where !== "string" ? `where must be one "<file>#<path>" string (got ${Array.isArray(r.where) ? "array" : typeof r.where})`
+      : resolveWhere(String(r.where ?? "").trim());
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
     else {
-      targets.push(w);
-      if (!normalizeQuote(w.text).includes(normalizeQuote(r.sentence!))) {
-        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not contain the rule sentence`));
+      // SF105-2 (SN r2): a where on an array covers only the items that are part of the rule sentence, so
+      // one rule no longer covers every note in a list.
+      const sent = normalizeQuote(r.sentence!);
+      const items = w.items && new Set(w.items.flatMap((x, i) => { const t = normalizeQuote(x).replace(/[\s.;:!?,]+$/, ""); return t && sent.includes(t) ? [i] : []; }));
+      targets.push({ file: w.file, toks: w.toks, items });
+      if (!showsSentence(w.text, r.sentence!)) {
+        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
       }
     }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));
@@ -253,7 +281,9 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     const sn = hasNegation(sentence), qn = hasNegation(r.quote!);
     if (sn !== qn) warns.push(`NEGATION_MISMATCH ${id}: ${sn ? "sentence is negated, quote is not" : "quote is negated, sentence is not"}`);
     const h = quoteHash(r.quote!);
-    const c = checks.find((x) => x?.id === r.id && x?.url === r.url); // an entry for another url is no check of this rule
+    // SF105-3 (SN r2): two rows for one id are ambiguous (find took the first, so present-then-missing passed)
+    if (checks.filter((x) => String(x?.id ?? "").trim() === id).length > 1) { out.push(F(`DUPLICATE_STATUS ${id}`, `${statusFile} has more than one row for this id`)); continue; }
+    const c = checks.find((x) => String(x?.id ?? "").trim() === id && x?.url === r.url); // an entry for another url is no check of this rule
     const fut = [r.added && future(r.added, ctx.now) ? `added ${r.added}` : "", c?.checkedAt && future(c.checkedAt, ctx.now) ? `checkedAt ${c.checkedAt}` : ""].filter(Boolean);
     const unchecked = (why: string) => out.push(F(`UNCHECKED ${id}`, why));
     if (fut.length) out.push(F(`FUTURE_DATE ${id}`, `${fut.join(", ")} is more than 1 day after now`));
@@ -268,7 +298,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
   const ruleFields: string[] | undefined = Array.isArray(cfg.ruleFields) ? cfg.ruleFields : undefined;
   if (ruleFields) {
     const covered = (file: string, leaf: Tok[]) => targets.some((t) => t.file === file && t.toks.length <= leaf.length
-      && t.toks.every((x, i) => String(x) === String(leaf[i])));
+      && t.toks.every((x, i) => String(x) === String(leaf[i])) && (!t.items || t.items.has(Number(leaf[t.toks.length]))));
     const reported = new Set<string>();
     for (const field of ruleFields) {
       const hash = field.indexOf("#");
