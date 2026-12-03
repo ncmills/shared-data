@@ -79,7 +79,7 @@ test("off-host or non-https url -> fetch-failed and fetch is never called", asyn
 test("a shared url is fetched once; same-host requests are spaced by the gap", async () => {
   const { f, calls } = fake({ [URL1]: PAGE, [URL2]: PAGE });
   const sleeps: number[] = [];
-  const out = await checkRules([rule("a"), rule("b", "sound mind"), rule("c", QUOTE, URL2)], opts(f, sleeps));
+  const out = await checkRules([rule("a"), rule("b", "who is of sound mind may make"), rule("c", QUOTE, URL2)], opts(f, sleeps));
   assert.deepEqual(calls.map((c) => c.url), [URL1, URL2]);
   assert.deepEqual(out.map((e) => e.status), ["present", "present", "present"]);
   assert.equal(sleeps.length, 1); assert.ok(sleeps[0] > 0 && sleeps[0] <= 1000);
@@ -191,4 +191,12 @@ test("SF105-3 mergeStatus never writes two rows for one id (duplicates in the ol
   const e = (id: string, status: string) => ({ id, url: URL1, quoteHash: "h", status, checkedAt: NOW.toISOString() }) as any;
   const m = mergeStatus([e("a", "present"), e("a", "missing"), e("b", "present"), e("b", "present")], [e("b", "missing"), e("b", "present")], new Set(["a", "b"]));
   assert.deepEqual(m.map((x) => x.id), ["a", "b"]);
+});
+
+test("SF106-1 a short quote is never fetched and never 'present' (SN r2)", async () => {
+  // reviewer's case: quote "make a will" was "present" on a page that says "Minors may not make a will"
+  const { f, calls } = fake({ [URL1]: `<p>Minors may not make a will.</p>${PAD}` });
+  const [e] = await checkRules([rule("SHORT", "make a will")], opts(f));
+  assert.equal(e.status, "fetch-failed");
+  assert.equal(calls.length, 0);
 });

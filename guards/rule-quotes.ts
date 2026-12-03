@@ -22,7 +22,8 @@
 //   NO_RULES <site>          a ruleSites site whose rules file has zero rules
 //   NO_RULE_FILES <site>     a ruleSites site whose config has no (or an empty) ruleFiles list
 //   DUPLICATE_ID <id>        two rules share an id (keys would collide)
-//   MISSING_FIELD <id>       id, sentence, url, citation or quote empty (an id-less rule is "(no id)")
+//   MISSING_FIELD <id>       id, sentence, url, citation or quote empty (an id-less rule is "(no id)"), or the
+//                            quote is under MIN_QUOTE_CHARS (20) normalized characters (SF106-1)
 //   DUPLICATE_STATUS <id>    the status file has more than one row with this id (SF105-3)
 //   NOT_OFFICIAL <id>        url not https, or host not in officialHosts (exact host or a subdomain of one)
 //   NUMBER_MISMATCH <id>     a number in the sentence is not in the quote; section-like tokens (§ N, section N,
@@ -80,6 +81,9 @@ export function normalizeQuote(s: string): string {
     .replace(/§/g, " ").replace(/[   ]/g, " ")
     .replace(/\s+/g, " ").trim().toLowerCase();
 }
+/** SF106-1 (SN r2): a quote shorter than this (normalized chars) matches too much to prove anything. */
+export const MIN_QUOTE_CHARS = 20;
+export const quoteTooShort = (quote: string) => normalizeQuote(quote).length < MIN_QUOTE_CHARS;
 export const quoteHash = (quote: string) => createHash("sha256").update(normalizeQuote(quote)).digest("hex");
 
 const UNITS = ["zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
@@ -255,6 +259,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     seen.add(id);
     const empty = (["id", "sentence", "url", "citation", "quote"] as const).filter((k) => !String(r?.[k] ?? "").trim());
     if (empty.length) { out.push(F(`MISSING_FIELD ${id}`, `empty ${empty.join(", ")}`)); continue; }
+    if (quoteTooShort(r.quote!)) { out.push(F(`MISSING_FIELD ${id}`, `quote is under ${MIN_QUOTE_CHARS} normalized characters`)); continue; }
     const w = r.where !== undefined && typeof r.where !== "string" ? `where must be one "<file>#<path>" string (got ${Array.isArray(r.where) ? "array" : typeof r.where})`
       : resolveWhere(String(r.where ?? "").trim());
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));

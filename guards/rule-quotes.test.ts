@@ -265,3 +265,9 @@ test("SF105-3 duplicate status rows for one id FAIL; an id-less rule is MISSING_
   assert.ok((await keys(site({ rules: [noId], checks: [{ ...row("present"), id: undefined }] }))).includes("MISSING_FIELD (no id)"));
   await green(site({ checks: [row("present")] }));
 });
+
+test("SF106-1 a quote under 20 normalized chars is MISSING_FIELD (SN r2)", async () => {
+  assert.ok((await keys(site({ rules: [{ ...good(), quote: "make a will" }] }))).includes("MISSING_FIELD MO.min_age"));
+  assert.ok((await keys(site({ rules: [{ ...good(), quote: "  18  may   make a  will " }] }))).includes("MISSING_FIELD MO.min_age"), "length counted after normalizing");
+  await green(site());
+});

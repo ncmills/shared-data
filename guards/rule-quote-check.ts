@@ -2,7 +2,7 @@
 // record whether its verbatim quote is on the page. Pure: fetch, clock, sleep and host list are injected.
 // Writes nothing; guards/rule-quote-check-cli.ts merges the result into the site's status file, and
 // guards/rule-quotes.ts (Part A) reads that file at build time.
-import { normalizeQuote, quoteHash } from "./rule-quotes.ts";
+import { normalizeQuote, quoteHash, quoteTooShort } from "./rule-quotes.ts";
 
 export type CheckStatus = "present" | "missing" | "fetch-failed";
 export interface StatusEntry { id: string; url: string; quoteHash: string; status: CheckStatus; checkedAt: string;
@@ -68,7 +68,8 @@ export async function checkRules(rules: RuleIn[], opts: CheckOpts): Promise<Stat
     const id = String(r?.id ?? "").trim(), url = String(r?.url ?? "").trim(), quote = String(r?.quote ?? "");
     if (!id) continue;
     let text: string | null = null;
-    if (url && quote.trim() && officialUrl(url, opts.officialHosts)) {
+    // SF106-1 (SN r2): a short quote is never fetched, so it can never be recorded "present"
+    if (url && !quoteTooShort(quote) && officialUrl(url, opts.officialHosts)) {
       if (!pages.has(url)) {
         const host = new URL(url).hostname.toLowerCase();
         const last = lastHit.get(host);
