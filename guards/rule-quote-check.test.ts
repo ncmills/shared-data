@@ -200,3 +200,16 @@ test("SF106-1 a short quote is never fetched and never 'present' (SN r2)", async
   assert.equal(e.status, "fetch-failed");
   assert.equal(calls.length, 0);
 });
+
+test("SF106-3 an invalid status file is refused (exit 2, file untouched), never rewritten (SN r2)", async () => {
+  for (const bad of ["{not json", "[]", '{"checks": 5}', "null"]) {
+    const d = siteDir([full("MO.min_age", QUOTE)]);
+    const sp = join(d, "guards/rule-quote-status.json");
+    writeFileSync(sp, bad);
+    const { f } = fake({ [URL1]: PAGE });
+    const lines: string[] = [];
+    assert.equal(await runCli([d], { fetch: f, now: () => NOW, log: (s) => lines.push(s), sleep: async () => {} }), 2, bad);
+    assert.equal(readFileSync(sp, "utf8"), bad, `${bad}: file untouched`);
+    assert.ok(lines.some((l) => l.startsWith("ERROR")), bad);
+  }
+});
