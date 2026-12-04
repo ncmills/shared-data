@@ -57,3 +57,52 @@ test("parsePinSha", () => {
   assert.equal(parsePinSha("github:ncmills/shared-data"), null);
   assert.equal(parsePinSha(undefined), null);
 });
+
+// ── first-parent lag (2026-12-03 false RED: #76 merged a branch carrying an
+// 08-06 commit; lag must count from when MAIN moved past the pin) ──────────
+const M = "1".repeat(40), P = "2".repeat(40), S = "3".repeat(40), O = "4".repeat(40), F = "5".repeat(40);
+
+test("12-03 shape: an old side commit merged today does not age the pin", () => {
+  // O (200d) <- P (pin, 2d) ; O <- S (118d) ; M (today) = merge [P, S]
+  const commits: LagCommit[] = [
+    { sha: M, date: daysAgo(0), parents: [P, S] },
+    { sha: P, date: daysAgo(2), parents: [O] },
+    { sha: S, date: daysAgo(118), parents: [O] },
+    { sha: O, date: daysAgo(200), parents: [] },
+  ];
+  const r = lagReport({ mainSha: M, pins: [{ site: "siteX", pinSha: P }], commits }, NOW)[0];
+  assert.equal(r.status, "GREEN");
+  assert.ok(r.lagDays !== null && r.lagDays < 1, `lagDays ${r.lagDays}`);
+});
+
+test("broken first-parent chain fails CLOSED", () => {
+  const commits: LagCommit[] = [
+    { sha: M, date: daysAgo(0), parents: ["9".repeat(40)] },
+    { sha: P, date: daysAgo(2), parents: [] },
+  ];
+  const r = lagReport({ mainSha: M, pins: [{ site: "siteX", pinSha: P }], commits }, NOW)[0];
+  assert.equal(r.status, "RED");
+  assert.equal(r.lagDays, null);
+  assert.equal(r.message, "siteX: RED cannot measure — first-parent history incomplete at 9999999 (main 1111111)");
+});
+
+test("NaN date on a counted commit is RED, never GREEN", () => {
+  const commits = history(2).map((c) => (c.sha === B ? { ...c, date: "not-a-date" } : c));
+  const r = lagReport({ mainSha: C, pins: [{ site: "siteX", pinSha: A }], commits }, NOW)[0];
+  assert.equal(r.status, "RED");
+  assert.equal(r.lagDays, null);
+  assert.match(r.message, /cannot measure/);
+});
+
+test("pin on a merged side branch: lag counts from main's older first-parent commit", () => {
+  // O (100d) <- F (10d, main) ; O <- S (pin, 3d) ; M (1d) = merge [F, S]
+  const commits: LagCommit[] = [
+    { sha: M, date: daysAgo(1), parents: [F, S] },
+    { sha: F, date: daysAgo(10), parents: [O] },
+    { sha: S, date: daysAgo(3), parents: [O] },
+    { sha: O, date: daysAgo(100), parents: [] },
+  ];
+  const r = lagReport({ mainSha: M, pins: [{ site: "siteX", pinSha: S }], commits }, NOW)[0];
+  assert.equal(r.status, "RED");
+  assert.ok(r.lagDays !== null && Math.abs(r.lagDays - 10) < 1e-9, `lagDays ${r.lagDays}`);
+});
