@@ -6,8 +6,9 @@
 set -u
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT" || { echo "RED checkout-behind: cannot cd $ROOT"; exit 2; }
-if ! git fetch origin main; then
-  echo "RED checkout-behind: git fetch origin main failed (rc=$?) in $ROOT"; exit 2
+git fetch origin main; rc=$?
+if [ "$rc" -ne 0 ]; then
+  echo "RED checkout-behind: git fetch origin main failed (rc=$rc) in $ROOT"; exit 2
 fi
 if ! git merge --ff-only origin/main; then
   echo "RED checkout-behind: ff-only merge failed in $ROOT (branch $(git rev-parse --abbrev-ref HEAD), dirty=$(git status --porcelain | wc -l | tr -d ' '))"; exit 2
