@@ -4,7 +4,8 @@
 // fetch-failed keeps the previous entry for the same url and only sets lastFailedAt; ids no longer in
 // the rules file dropped, others kept), writes it sorted by id with 2-space JSON. One line per status.
 // Exit 0 even when some quotes are missing: the build guard (rule-quotes.ts) is what fails. Exit 2 on a
-// usage or config error, or when the status file exists but is unreadable or invalid (it is not rewritten). --dry-run prints without writing. Never commits or pushes.
+// usage or config error. Exit 3 when the status file exists but is unreadable or invalid (it is not rewritten;
+// SF109-4: its own code so ops/rule-quote-check.sh can say so). --dry-run prints without writing. Never commits or pushes.
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -40,7 +41,7 @@ export async function runCli(argv: string[], deps: { fetch: FetchLike; now?: () 
   let rules: any[];
   try { rules = JSON.parse(readFileSync(resolve(dir, rulesFile), "utf8"))?.rules; if (!Array.isArray(rules)) throw new Error(`"rules" is not an array`); }
   catch (e) { log(`ERROR ${rulesFile}: ${(e as Error).message}`); return 2; }
-  // SF106-3 (SN r2): an unreadable or invalid status file is refused before any fetch (exit 2, file untouched);
+  // SF106-3 (SN r2): an unreadable or invalid status file is refused before any fetch (exit 3, file untouched);
   // rewriting it from fresh silently dropped every old row.
   const sp = resolve(dir, statusFile);
   let existing: Partial<StatusEntry>[] = [];
@@ -49,7 +50,7 @@ export async function runCli(argv: string[], deps: { fetch: FetchLike; now?: () 
       const top = JSON.parse(readFileSync(sp, "utf8"));
       if (top === null || typeof top !== "object" || Array.isArray(top) || !Array.isArray(top.checks)) throw new Error(`top level is not an object with a "checks" array`);
       existing = top.checks;
-    } catch (e) { log(`ERROR ${statusFile} unreadable, not rewritten (fix or delete it): ${(e as Error).message}`); return 2; }
+    } catch (e) { log(`ERROR ${statusFile} unreadable, not rewritten (fix or delete it): ${(e as Error).message}`); return 3; }
   }
   const fresh = await checkRules(rules, { fetch: deps.fetch, now: deps.now ?? (() => new Date()),
     officialHosts: Array.isArray(cfg.officialHosts) ? cfg.officialHosts : [], sleep: deps.sleep });

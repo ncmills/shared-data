@@ -47,10 +47,12 @@
 //   SENTENCE_DRIFT <id>      the sentence's clauses (normalizeQuote, split after . ; : ! ?, trailing punctuation
 //                            dropped) are not a contiguous run of the clauses of the text at `where` (arrays
 //                            joined with " "): the page shows something other than the checked sentence, or the
-//                            sentence is only a fragment of a longer displayed sentence (SF105-1)
+//                            sentence is only a fragment of a longer displayed sentence (SF105-1); or another
+//                            displayed clause carries a number (after stripCites) or a negation word, which no
+//                            quote backs (SF109-1: "<sentence>; married minors need not be 21")
 //   UNLISTED_RULE <f>#<path> (when config ruleFields is set) a string leaf under a ruleFields pattern that no
-//                            rule's `where` targets (a where on an array covers only the elements whose text is
-//                            part of the rule sentence, SF105-2)
+//                            rule's `where` targets (a where on an array covers only the elements that overlap
+//                            the sentence's matched clauses, SF105-2 / SF109-2; none when the sentence drifted)
 //   BAD_RULE_FIELD <field>   a ruleFields entry that is not a path pattern
 //   UNLISTED_RULE_FILE <f>   (only when ruleFields is absent) a ruleFiles entry with no rule whose `where` points into it
 // Sites not in ruleSites and with no config: PASS n/a.
@@ -62,7 +64,8 @@
 // NEGATION words (word-boundary, after normalizeQuote): not, no, never, cannot, can't, without, nor,
 //   "may not" and "need not" (covered by "not").
 // KNOWN GAPS (semantic; Part B's model check is the target): void vs voidable, an exception the quote
-//   does not state (e.g. "married minors may make a will" vs an 18-or-older quote), shall vs may.
+//   does not state (e.g. "married minors may make a will" vs an 18-or-older quote), shall vs may, and a label
+//   clause that flips the meaning ("Myth: <sentence>", "False: <sentence>"; SF109-3).
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -123,16 +126,32 @@ export function stripCites(text: string): string {
     .replace(/(?<![\w.])\d+[A-Za-z]?(?:[-:.][A-Za-z0-9]+)+(?:\([\w]+\))*(?![\w])/g, (m) => (/[-:.][A-Za-z]*\d/.test(m) ? " " : m))
     .replace(/\b(?:18\d\d|19\d\d|20\d\d|2100)\b/g, " ");
 }
-/** Clauses of normalized text: split after . ; : ! ? followed by a space; trailing punctuation dropped. */
-const clauses = (t: string) => normalizeQuote(t).split(/(?<=[.;:!?])\s+/).map((c) => c.replace(/[\s.;:!?,]+$/, "")).filter(Boolean);
+/** Clauses of normalized text with their [s, e) span in it: split after . ; : ! ? followed by a space;
+ *  trailing punctuation dropped. */
+type Span = { c: string; s: number; e: number };
+function clauseSpans(norm: string): Span[] {
+  const out: Span[] = []; const re = /(?<=[.;:!?])\s+/g; let start = 0;
+  const push = (s: number, e: number) => { const c = norm.slice(s, e).replace(/[\s.;:!?,]+$/, ""); if (c) out.push({ c, s, e }); };
+  for (let m; (m = re.exec(norm)); start = m.index + m[0].length) push(start, m.index);
+  push(start, norm.length);
+  return out;
+}
+/** SF105-1 / SF109-1: where the sentence's clauses equal a contiguous run of the displayed text's clauses:
+ *  the run's span in normalizeQuote(displayed) and the displayed clauses outside it; null when absent. */
+export function matchSentence(displayed: string, sentence: string): { s: number; e: number; others: Span[] } | null {
+  const d = clauseSpans(normalizeQuote(displayed)), s = clauseSpans(normalizeQuote(sentence)).map((x) => x.c);
+  if (!s.length) return null;
+  for (let i = 0; i + s.length <= d.length; i++) {
+    if (s.every((c, j) => d[i + j].c === c)) return { s: d[i].s, e: d[i + s.length - 1].e, others: [...d.slice(0, i), ...d.slice(i + s.length)] };
+  }
+  return null;
+}
 /** SF105-1 (SN r2): the displayed text shows the sentence when the sentence's clauses equal a contiguous run of
  *  the displayed text's clauses. A plain contains test let "make a will" pass inside "may not make a will". */
-export function showsSentence(displayed: string, sentence: string): boolean {
-  const d = clauses(displayed), s = clauses(sentence);
-  if (!s.length) return false;
-  for (let i = 0; i + s.length <= d.length; i++) if (s.every((c, j) => d[i + j] === c)) return true;
-  return false;
-}
+export const showsSentence = (displayed: string, sentence: string) => matchSentence(displayed, sentence) !== null;
+/** SF109-1 (SN r3): a displayed clause outside the sentence that carries a number (after stripCites) or a
+ *  negation word is rule text no sentence or quote backs ("...; married minors need not be 21"). */
+export const unbackedClause = (c: string) => numbersIn(stripCites(c)).length > 0 || NEG.test(c);
 const NEG = /\b(not|no|never|cannot|can't|without|nor)\b/;
 export const hasNegation = (text: string) => NEG.test(normalizeQuote(text));
 
@@ -236,7 +255,7 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     return dataCache.get(f)!;
   };
   /** where -> [file, path tokens, displayed text] or an error string. */
-  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; items?: string[] } | string => {
+  const resolveWhere = (where: string): { file: string; toks: Tok[]; text: string; spans?: [number, number][] } | string => {
     const i = where.indexOf("#");
     if (i <= 0) return `"${where}" is not "<file>#<path>"`;
     const file = normFile(where.slice(0, i)), toks = parsePath(where.slice(i + 1));
@@ -248,7 +267,12 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
     let v: unknown = d.v;
     for (const t of toks) v = v !== null && typeof v === "object" ? (v as Record<string, unknown>)[t as string] : undefined;
     if (typeof v === "string") return { file, toks, text: v };
-    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) return { file, toks, text: v.join(" "), items: v };
+    if (Array.isArray(v) && v.length && v.every((x) => typeof x === "string")) {
+      // normalized items joined with " ", with each item's [s, e) span in the joined text (SF109-2)
+      let text = ""; const spans: [number, number][] = [];
+      for (const x of v.map(normalizeQuote)) { if (text && x) text += " "; spans.push([text.length, text.length + x.length]); text += x; }
+      return { file, toks, text, spans };
+    }
     return `${where} does not resolve to a string or an array of strings (got ${v === undefined ? "nothing" : Array.isArray(v) ? "array" : typeof v})`;
   };
   /** items: for a where on an array, the indices the rule covers (SF105-2); undefined = the whole node. */
@@ -264,14 +288,16 @@ export const ruleQuotes: Guard = async (cfg: any, ctx) => {
       : resolveWhere(String(r.where ?? "").trim());
     if (typeof w === "string") out.push(F(`BAD_WHERE ${id}`, w));
     else {
-      // SF105-2 (SN r2): a where on an array covers only the items that are part of the rule sentence, so
-      // one rule no longer covers every note in a list.
-      const sent = normalizeQuote(r.sentence!);
-      const items = w.items && new Set(w.items.flatMap((x, i) => { const t = normalizeQuote(x).replace(/[\s.;:!?,]+$/, ""); return t && sent.includes(t) ? [i] : []; }));
+      // SF105-2 (SN r2) / SF109-2 (SN r3): a where on an array covers only the non-empty items that overlap the
+      // sentence's matched clauses (a substring test let an item "make a will" count as covered), and SF109-1
+      // checks only the other clauses that fall inside those items.
+      const m = matchSentence(w.text, r.sentence!);
+      const items = w.spans && new Set(m ? w.spans.flatMap(([s, e], i) => (e > s && s < m.e && e > m.s ? [i] : [])) : []);
+      const inItems = (x: { s: number; e: number }) => !w.spans || [...items!].some((i) => x.s < w.spans![i][1] && x.e > w.spans![i][0]);
       targets.push({ file: w.file, toks: w.toks, items });
-      if (!showsSentence(w.text, r.sentence!)) {
-        out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
-      }
+      const extra = m?.others.find((x) => inItems(x) && unbackedClause(x.c));
+      if (!m) out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} shows "${w.text.slice(0, 120)}", which does not show the rule sentence as whole clause(s)`));
+      else if (extra) out.push(F(`SENTENCE_DRIFT ${id}`, `${r.where} also shows "${extra.c.slice(0, 120)}", a number or negation outside the rule sentence that no quote backs`));
     }
     if (!hostOk(r.url!, hosts)) out.push(F(`NOT_OFFICIAL ${id}`, `${r.url} is not https on an officialHosts host (${hosts.join(", ") || "none configured"})`));
     const sentence = normalizeQuote(r.sentence!); // the citation field is NOT stripped: it could hide a wrong number

@@ -201,15 +201,24 @@ test("SF106-1 a short quote is never fetched and never 'present' (SN r2)", async
   assert.equal(calls.length, 0);
 });
 
-test("SF106-3 an invalid status file is refused (exit 2, file untouched), never rewritten (SN r2)", async () => {
+test("SF106-3 an invalid status file is refused (exit 3 since SF109-4, file untouched), never rewritten (SN r2)", async () => {
   for (const bad of ["{not json", "[]", '{"checks": 5}', "null"]) {
     const d = siteDir([full("MO.min_age", QUOTE)]);
     const sp = join(d, "guards/rule-quote-status.json");
     writeFileSync(sp, bad);
     const { f } = fake({ [URL1]: PAGE });
     const lines: string[] = [];
-    assert.equal(await runCli([d], { fetch: f, now: () => NOW, log: (s) => lines.push(s), sleep: async () => {} }), 2, bad);
+    assert.equal(await runCli([d], { fetch: f, now: () => NOW, log: (s) => lines.push(s), sleep: async () => {} }), 3, bad);
     assert.equal(readFileSync(sp, "utf8"), bad, `${bad}: file untouched`);
     assert.ok(lines.some((l) => l.startsWith("ERROR")), bad);
   }
+});
+
+test("SF109-4 a corrupt status file has its own exit code and skip line, apart from an unconfigured repo (SN r3)", async () => {
+  const d = mkdtempSync(join(tmpdir(), "rqc-noconf-"));
+  writeFileSync(join(d, "guards.config.json"), JSON.stringify({ site: "x", guards: {} }));
+  assert.equal(await runCli([d], { fetch: fake({}).f, now: () => NOW, log: () => {}, sleep: async () => {} }), 2, "unconfigured stays exit 2");
+  const sh = readFileSync(new URL("../ops/rule-quote-check.sh", import.meta.url), "utf8");
+  assert.match(sh, /3\) echo "FAIL: status file corrupt/, "the script names exit 3 as a corrupt status file");
+  assert.match(sh, /2\) echo "skip: not configured/, "exit 2 keeps the skip line");
 });
