@@ -1,0 +1,28 @@
+{
+  "site": "proposalmoon",
+  "rows": [
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/long-way-trips.ts",
+      "fixUnit": "pm-long-way-sourcing"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "urlSources": [
+        "src/data/image-cache.json"
+      ]
+    },
+    "stale-datasets": {
+      "datasets": [
+        "src/lib/proposal-spots.ts#PROPOSAL_SPOTS"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src",
+        "content"
+      ]
+    }
+  }
+}

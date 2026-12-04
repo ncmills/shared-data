@@ -1,0 +1,104 @@
+{
+  "site": "moh",
+  "rows": [
+    {
+      "guard": "stale-datasets",
+      "key": "config names no datasets: nothing would be checked",
+      "fixUnit": "moh-dated-dataset"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-activities.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-trips-extend.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-trips-pending.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-trips-research-batch-a.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-trips-research-batch-b.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/feral-trips.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/named-operators-overlay.json",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/place-enrichment.json",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/prose-overview.json",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/showcase-generated.ts",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "unsourced-facts",
+      "key": "UNLISTED src/data/social-proof-overlay.json",
+      "fixUnit": "moh-catalog-sourcing"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/showcase-images.json+src/data/venue-image-overrides.json|unsplash:photo-1701623785014-181cda1bcc37",
+      "fixUnit": "moh-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/homepage-heroes.json+src/data/showcase-images.json|unsplash:photo-1594437001318-2b5c7a9c7291",
+      "fixUnit": "moh-image-dedupe"
+    },
+    {
+      "guard": "duplicate-assets",
+      "key": "url:src/data/homepage-heroes.json+src/data/venue-image-overrides.json|unsplash:photo-1580408357987-bb6e90c881e1",
+      "fixUnit": "moh-image-dedupe"
+    }
+  ],
+  "scopeFloor": {
+    "duplicate-assets": {
+      "imageDirs": [
+        "public"
+      ],
+      "urlSources": [
+        "src/data/showcase-images.json",
+        "src/data/venue-image-overrides.json",
+        "src/data/homepage-heroes.json"
+      ]
+    },
+    "promise-registry": {
+      "roots": [
+        "src/app",
+        "src/components",
+        "src/content",
+        "src/data",
+        "src/fonts",
+        "src/generated",
+        "src/lib",
+        "content"
+      ]
+    }
+  }
+}

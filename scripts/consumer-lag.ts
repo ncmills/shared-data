@@ -3,8 +3,9 @@
  *
  * RED when a consumer's `shared-data` pin is missing a shared-data main commit
  * that is more than LAG_LIMIT_DAYS old. "Lag" for a site = age in days of the
- * OLDEST commit on main that is NOT in the pin's history (0 if the pin is main
- * or ahead). A pin that is not in shared-data's history at all is RED
+ * OLDEST commit on main's FIRST-PARENT chain that is NOT in the pin's history,
+ * i.e. when main first moved past the pin (0 if the pin is main or ahead). A
+ * gap in that chain or an unparseable date is RED "cannot measure". A pin that is not in shared-data's history at all is RED
  * ("unknown sha"), never green — an unmeasurable pin is not a fresh one.
  *
  * The roster is `CONSUMER_REPOS` from scripts/audit/consumer-reach.ts — the one
@@ -89,12 +90,21 @@ export function lagReport(
       return { ...base, status: "RED", lagDays: null,
         message: `${p.site}: RED unknown sha — pin ${short(p.pinSha)} is not in ${DEP_NAME} history (main ${main7})` };
     }
+    // Walk main's FIRST-PARENT chain only: side-branch commits carry the date
+    // they were authored on the branch, not when main gained them (#76 merged
+    // a branch holding an 08-06 commit on 12-03 → false 118.8d RED).
     const have = ancestors(full);
+    const cannot = (why: string): LagLine => ({ ...base, status: "RED", lagDays: null,
+      message: `${p.site}: RED cannot measure — ${why} (main ${main7})` });
     let oldest: number | null = null;
-    for (const c of commits) {
-      if (have.has(c.sha)) continue;
+    let cur: string | undefined = mainSha;
+    while (cur !== undefined && !have.has(cur)) {
+      const c = bySha.get(cur);
+      if (!c) return cannot(`first-parent history incomplete at ${short(cur)}`);
       const t = Date.parse(c.date);
+      if (Number.isNaN(t)) return cannot(`unparseable date on ${short(c.sha)}`);
       if (oldest === null || t < oldest) oldest = t;
+      cur = c.parents[0];
     }
     const lagDays = oldest === null ? 0 : Math.max(0, (now.getTime() - oldest) / DAY_MS);
     const red = lagDays > LAG_LIMIT_DAYS;
@@ -105,7 +115,7 @@ export function lagReport(
 }
 
 // ── CLI ────────────────────────────────────────────────────────────────────
-function readPinFromOrigin(repo: string): string | null {
+export function readPinFromOrigin(repo: string): string | null {
   const out = execFileSync(
     "gh",
     ["api", `repos/ncmills/${repo}/contents/package.json`, "--jq", ".content"],
