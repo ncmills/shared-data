@@ -48,6 +48,16 @@ jobs:
       - name: Run coverage audit (fails on new regressions beyond docs/audit-baseline.json)
         run: npm run audit
 
+      # `npm run audit` regenerates the two committed artifacts. If they differ from what is
+      # committed, the PR changed the data (or the audit) without regenerating them. Tests no
+      # longer rewrite docs/ (they write to a temp dir), so this is the only place staleness shows.
+      - name: Committed audit docs are fresh (docs/coverage-matrix.md, docs/audit-report.json)
+        run: |
+          if ! git diff --exit-code docs/coverage-matrix.md docs/audit-report.json; then
+            echo "::error title=audit docs stale::docs/coverage-matrix.md or docs/audit-report.json differ from what the audit generates. Run 'npm run audit' and commit both files."
+            exit 1
+          fi
+
   # ── snapshot vs LIVE ────────────────────────────────────────────────────────────
   # The test suite above checks db/live-schema.sql against what the signals route
   # writes. This checks it against the DATABASE. They are different questions, and on

@@ -12,10 +12,10 @@
     }
   },
   "counts": {
-    "rows": 7419,
+    "rows": 7421,
     "no": 187,
     "scored": 1000,
-    "unreviewed": 6232,
+    "unreviewed": 6234,
     "byRule": {
       "bestman-activity-types": 187
     }
@@ -7439,6 +7439,8 @@
     {"id":"donabate-county-dublin-ireland--golf--corballis-golf-links","eligible":"unreviewed"},
     {"id":"athlone-county-roscommon-ireland--golf--athlone-golf-club","eligible":"unreviewed"},
     {"id":"leven-fife-scotland--golf--leven-links-golf-course","eligible":"unreviewed"},
-    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"unreviewed"}
+    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"unreviewed"},
+    {"id":"crail-fife--golf--crail-golfing-society-balcomie-links","eligible":"unreviewed"},
+    {"id":"tain-highland--golf--tain-golf-club","eligible":"unreviewed"}
   ]
 }

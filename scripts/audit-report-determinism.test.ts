@@ -15,7 +15,8 @@
 // findings.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, statSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 
 import { runAudit } from "./audit/index";
@@ -32,10 +33,15 @@ test("the committed audit report carries no volatile timestamp", () => {
 });
 
 test("running the audit twice leaves the report byte-identical", () => {
-  runAudit();
-  const first = readFileSync(REPORT, "utf8");
-  runAudit();
-  const second = readFileSync(REPORT, "utf8");
+  // Into a temp dir: the test must not rewrite the committed docs/ artifacts (CI checks them for staleness).
+  const outDir = mkdtempSync(join(tmpdir(), "audit-det-"));
+  const out = join(outDir, "audit-report.json");
+  const mtime = statSync(REPORT).mtimeMs;
+  runAudit({ outDir });
+  const first = readFileSync(out, "utf8");
+  runAudit({ outDir });
+  const second = readFileSync(out, "utf8");
+  assert.equal(statSync(REPORT).mtimeMs, mtime, "the committed docs/audit-report.json must not be rewritten by this test");
   assert.equal(
     first,
     second,
