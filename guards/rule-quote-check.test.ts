@@ -79,7 +79,7 @@ test("off-host or non-https url -> fetch-failed and fetch is never called", asyn
 test("a shared url is fetched once; same-host requests are spaced by the gap", async () => {
   const { f, calls } = fake({ [URL1]: PAGE, [URL2]: PAGE });
   const sleeps: number[] = [];
-  const out = await checkRules([rule("a"), rule("b", "sound mind"), rule("c", QUOTE, URL2)], opts(f, sleeps));
+  const out = await checkRules([rule("a"), rule("b", "who is of sound mind may make"), rule("c", QUOTE, URL2)], opts(f, sleeps));
   assert.deepEqual(calls.map((c) => c.url), [URL1, URL2]);
   assert.deepEqual(out.map((e) => e.status), ["present", "present", "present"]);
   assert.equal(sleeps.length, 1); assert.ok(sleeps[0] > 0 && sleeps[0] <= 1000);
@@ -184,4 +184,32 @@ test("end to end with Part A: missing rule -> STATUS_MISMATCH, present rule -> n
   const r = res.find((x) => x.id === "rule-quotes")!.r;
   assert.equal(r.status, "FAIL");
   assert.deepEqual(r.findings?.map((x) => x.key), ["STATUS_MISMATCH MO.wrong"]);
+});
+
+test("SF105-3 mergeStatus never writes two rows for one id (duplicates in the old file or in the rules)", async () => {
+  const { mergeStatus } = await import("./rule-quote-check-cli.ts");
+  const e = (id: string, status: string) => ({ id, url: URL1, quoteHash: "h", status, checkedAt: NOW.toISOString() }) as any;
+  const m = mergeStatus([e("a", "present"), e("a", "missing"), e("b", "present"), e("b", "present")], [e("b", "missing"), e("b", "present")], new Set(["a", "b"]));
+  assert.deepEqual(m.map((x) => x.id), ["a", "b"]);
+});
+
+test("SF106-1 a short quote is never fetched and never 'present' (SN r2)", async () => {
+  // reviewer's case: quote "make a will" was "present" on a page that says "Minors may not make a will"
+  const { f, calls } = fake({ [URL1]: `<p>Minors may not make a will.</p>${PAD}` });
+  const [e] = await checkRules([rule("SHORT", "make a will")], opts(f));
+  assert.equal(e.status, "fetch-failed");
+  assert.equal(calls.length, 0);
+});
+
+test("SF106-3 an invalid status file is refused (exit 2, file untouched), never rewritten (SN r2)", async () => {
+  for (const bad of ["{not json", "[]", '{"checks": 5}', "null"]) {
+    const d = siteDir([full("MO.min_age", QUOTE)]);
+    const sp = join(d, "guards/rule-quote-status.json");
+    writeFileSync(sp, bad);
+    const { f } = fake({ [URL1]: PAGE });
+    const lines: string[] = [];
+    assert.equal(await runCli([d], { fetch: f, now: () => NOW, log: (s) => lines.push(s), sleep: async () => {} }), 2, bad);
+    assert.equal(readFileSync(sp, "utf8"), bad, `${bad}: file untouched`);
+    assert.ok(lines.some((l) => l.startsWith("ERROR")), bad);
+  }
 });

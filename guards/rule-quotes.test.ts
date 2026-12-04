@@ -202,11 +202,11 @@ test("MF105-1 rule site needs ruleFields: one rule cannot cover a 50-state file 
 
 test("M2 UNLISTED_RULE per path under ruleFields; one rule no longer covers a whole file", async () => {
   const cfg = { ...CFG, ruleFields: ["*.minimum_age", "*.witnesses"] };
-  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence, name: "Missouri" }, KS: { minimum_age: "Kansas: 18.", witnesses: ["two", "credible"] } } };
+  const data = { "data/states/all_states.json": { MO: { minimum_age: good().sentence, name: "Missouri" }, KS: { minimum_age: "Kansas: 18.", witnesses: ["sound", "credible"] } } };
   assert.deepEqual((await keys(site({ cfg, data }))).sort(),
     ["UNLISTED_RULE data/states/all_states.json#KS.minimum_age", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[0]", "UNLISTED_RULE data/states/all_states.json#KS.witnesses[1]"]);
   const ks = { ...good(), id: "KS.min_age", sentence: "Kansas: 18.", where: "data/states/all_states.json#KS.minimum_age" };
-  const ksw = { ...good(), id: "KS.witnesses", sentence: "credible", where: "data/states/all_states.json#KS.witnesses" };
+  const ksw = { ...good(), id: "KS.witnesses", sentence: "sound credible", where: "data/states/all_states.json#KS.witnesses" }; // SF105-1: whole text, not a fragment
   await green(site({ cfg, data, rules: [good(), ks, ksw] }));
 });
 
@@ -224,4 +224,50 @@ test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the me
     quote: "a devise or bequest to a subscribing witness is voidable" }] }));
   // an exception the quote does not state ("married minors"): no number, no negation -> not caught here.
   await green(site({ rules: [{ ...good(), sentence: "Married minors may make a will." }] }));
+});
+
+test("SF105-1 SENTENCE_DRIFT: the sentence must be whole clause(s) of the displayed text, not a substring (SN r2)", async () => {
+  const at = (text: unknown) => ({ "data/states/all_states.json": { MO: { minimum_age: text } } });
+  // reviewer's case: "fragment sentence, displayed negated -> PASS"
+  const frag = { ...good(), sentence: "make a will" };
+  assert.ok((await keys(site({ rules: [frag], data: at("Married minors may not make a will; 21 witnesses") }))).includes("SENTENCE_DRIFT MO.min_age"));
+  assert.ok((await keys(site({ rules: [{ ...good(), sentence: "18 or older to make a will." }], data: at("You must not be 18 or older to make a will.") }))).includes("SENTENCE_DRIFT MO.min_age"), "tail of a longer sentence");
+  // still green: whole clause(s), any case/spacing, neighbouring clauses, an abbreviation inside the sentence
+  const S = good().sentence;
+  await green(site({ data: at(`Note:  ${S.toUpperCase()} See below; other text.`) }));
+  await green(site({ data: at(`${S.slice(0, -1)}; see below.`) }));
+  const abbr = { ...good(), sentence: "Under Mo. Rev. Stat. you must be 18 or older to make a will." };
+  await green(site({ rules: [abbr], data: at(`Intro. ${abbr.sentence} More.`) }));
+});
+
+test("SF105-2 a where on an array of strings covers only the items its sentence shows; where must be in ruleFiles (SN r2)", async () => {
+  const S = good().sentence;
+  const cfg = { ...CFG, ruleFields: ["*.notes"] };
+  const w = "data/states/all_states.json#MO.notes";
+  // reviewer's case: "array-of-strings where joined -> PASS" (one rule covered notes[0] and notes[1])
+  const data = { "data/states/all_states.json": { MO: { notes: [S, "Married minors may also make a will."] } } };
+  assert.deepEqual(await keys(site({ cfg, rules: [{ ...good(), where: w }], data })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // a sentence split over two items covers both
+  await green(site({ cfg, rules: [{ ...good(), where: w }], data: { "data/states/all_states.json": { MO: { notes: ["In Missouri you must be 18", "or older to make a will."] } } } }));
+  // where into a file that is not in ruleFiles, and a where that is not a string
+  const other = { ...good(), id: "MO.other", where: "data/other.json#MO.minimum_age" };
+  assert.ok((await keys(site({ site: "fixture-red", rules: [good(), other], data: { "data/states/all_states.json": { MO: { minimum_age: S } }, "data/other.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.other"));
+  assert.ok((await keys(site({ site: "fixture-red", rules: [{ ...good(), where: [good().where] }], data: { "data/states/all_states.json": { MO: { minimum_age: S } } } }))).includes("BAD_WHERE MO.min_age"));
+});
+
+test("SF105-3 duplicate status rows for one id FAIL; an id-less rule is MISSING_FIELD (SN r2)", async () => {
+  const h = quoteHash(QUOTE);
+  const row = (status: string) => ({ id: "MO.min_age", url: good().url, quoteHash: h, status, checkedAt: "2026-11-27T00:00:00Z" });
+  // reviewer's cases: "dup checks present-then-missing -> PASS", "id-less rule + id-less check -> PASS"
+  assert.deepEqual(await keys(site({ checks: [row("present"), row("missing")] })), ["DUPLICATE_STATUS MO.min_age"]);
+  assert.deepEqual(await keys(site({ checks: [row("present"), { ...row("present"), url: "https://revisor.mo.gov/other" }] })), ["DUPLICATE_STATUS MO.min_age"], "two rows for one id, any url");
+  const { id: _, ...noId } = { ...good() };
+  assert.ok((await keys(site({ rules: [noId], checks: [{ ...row("present"), id: undefined }] }))).includes("MISSING_FIELD (no id)"));
+  await green(site({ checks: [row("present")] }));
+});
+
+test("SF106-1 a quote under 20 normalized chars is MISSING_FIELD (SN r2)", async () => {
+  assert.ok((await keys(site({ rules: [{ ...good(), quote: "make a will" }] }))).includes("MISSING_FIELD MO.min_age"));
+  assert.ok((await keys(site({ rules: [{ ...good(), quote: "  18  may   make a  will " }] }))).includes("MISSING_FIELD MO.min_age"), "length counted after normalizing");
+  await green(site());
 });
