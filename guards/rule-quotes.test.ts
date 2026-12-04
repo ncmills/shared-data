@@ -224,6 +224,12 @@ test("KNOWN GAPS (Part B model-check targets): these semantic errors PASS the me
     quote: "a devise or bequest to a subscribing witness is voidable" }] }));
   // an exception the quote does not state ("married minors"): no number, no negation -> not caught here.
   await green(site({ rules: [{ ...good(), sentence: "Married minors may make a will." }] }));
+  // SF109-3 (SN r3, probe P2): a label clause that flips the meaning ("Myth:", "False:") is a clause of its
+  // own with no number or negation, so the page still shows the sentence -> not caught here.
+  const labelled = (label: string) => site({ data: { "data/states/all_states.json": { MO: { minimum_age: `${label} ${good().sentence}` } } } });
+  for (const label of ["Myth:", "False:"]) await green(labelled(label));
+  // a label with a negation word is caught (SF109-1), so only the negation-free form is a gap
+  assert.deepEqual(await keys(labelled("Not true:")), ["SENTENCE_DRIFT MO.min_age"]);
 });
 
 test("SF105-1 SENTENCE_DRIFT: the sentence must be whole clause(s) of the displayed text, not a substring (SN r2)", async () => {
@@ -270,4 +276,29 @@ test("SF106-1 a quote under 20 normalized chars is MISSING_FIELD (SN r2)", async
   assert.ok((await keys(site({ rules: [{ ...good(), quote: "make a will" }] }))).includes("MISSING_FIELD MO.min_age"));
   assert.ok((await keys(site({ rules: [{ ...good(), quote: "  18  may   make a  will " }] }))).includes("MISSING_FIELD MO.min_age"), "length counted after normalizing");
   await green(site());
+});
+
+test("SF109-1 a number or negation in another displayed clause is SENTENCE_DRIFT (SN r3)", async () => {
+  const at = (text: unknown) => ({ "data/states/all_states.json": { MO: { minimum_age: text } } });
+  const S = good().sentence;
+  // reviewer's probe P1: the sentence is a whole clause, but the page also shows "need not be 21"
+  assert.deepEqual(await keys(site({ data: at(`${S.slice(0, -1)}; married minors need not be 21.`) })), ["SENTENCE_DRIFT MO.min_age"]);
+  assert.deepEqual(await keys(site({ data: at(`Note: ${S} You do not need witnesses.`) })), ["SENTENCE_DRIFT MO.min_age"], "negation only");
+  assert.deepEqual(await keys(site({ data: at(`${S} Two witnesses sign.`) })), ["SENTENCE_DRIFT MO.min_age"], "number word only");
+  // still green: neighbouring clauses with no number and no negation
+  await green(site({ data: at(`Note:  ${S.toUpperCase()} See below; other text.`) }));
+});
+
+test("SF109-2 an array item is covered only when it lies inside the sentence's matched clauses, not by substring (SN r3)", async () => {
+  const S = good().sentence;
+  const cfg = { ...CFG, ruleFields: ["*.notes"] };
+  const rules = [{ ...good(), where: "data/states/all_states.json#MO.notes" }];
+  const notes = (n: string[]) => ({ "data/states/all_states.json": { MO: { notes: n } } });
+  // reviewer's probe P3: "make a will" is a substring of the sentence but a clause of its own on the page
+  assert.deepEqual(await keys(site({ cfg, rules, data: notes([S, "make a will"]) })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // an uncovered item is UNLISTED_RULE only; its number is not charged to the rule (SF109-1 checks covered items)
+  assert.deepEqual(await keys(site({ cfg, rules, data: notes([S, "Married minors need not be 21."]) })), ["UNLISTED_RULE data/states/all_states.json#MO.notes[1]"]);
+  // still green: a sentence split over two items covers both; an item with a neighbouring clause is covered
+  await green(site({ cfg, rules, data: notes(["In Missouri you must be 18", "or older to make a will."]) }));
+  await green(site({ cfg, rules, data: notes([`Note: ${S}`]) }));
 });
