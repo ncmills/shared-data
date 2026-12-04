@@ -20,13 +20,13 @@
     }
   },
   "counts": {
-    "rows": 7419,
-    "no": 1711,
+    "rows": 7421,
+    "no": 1713,
     "scored": 1291,
     "unreviewed": 4417,
     "byRule": {
-      "moh-golf": 1113,
-      "moh-intl": 658,
+      "moh-golf": 1115,
+      "moh-intl": 660,
       "moh-activity-types": 115
     }
   },
@@ -7449,6 +7449,8 @@
     {"id":"donabate-county-dublin-ireland--golf--corballis-golf-links","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"athlone-county-roscommon-ireland--golf--athlone-golf-club","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"leven-fife-scotland--golf--leven-links-golf-course","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}},
-    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}}
+    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}},
+    {"id":"crail-fife--golf--crail-golfing-society-balcomie-links","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}},
+    {"id":"tain-highland--golf--tain-golf-club","eligible":"no","reason":"moh-golf","rules":["moh-golf","moh-intl"],"provenance":{"tagger":"rules@71e66c3ad692","promptOrRulesVersion":"vocab@1.0.0"}}
   ]
 }

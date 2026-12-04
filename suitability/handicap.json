@@ -7,9 +7,9 @@
   "vocab": "1.0.0",
   "rules": {},
   "counts": {
-    "rows": 7419,
+    "rows": 7421,
     "no": 0,
-    "unreviewed": 7419,
+    "unreviewed": 7421,
     "byRule": {}
   },
   "rows": [
@@ -7431,6 +7431,8 @@
     {"id":"donabate-county-dublin-ireland--golf--corballis-golf-links","eligible":"unreviewed"},
     {"id":"athlone-county-roscommon-ireland--golf--athlone-golf-club","eligible":"unreviewed"},
     {"id":"leven-fife-scotland--golf--leven-links-golf-course","eligible":"unreviewed"},
-    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"unreviewed"}
+    {"id":"ardglass-county-down-northern-ireland--golf--ardglass-golf-club","eligible":"unreviewed"},
+    {"id":"crail-fife--golf--crail-golfing-society-balcomie-links","eligible":"unreviewed"},
+    {"id":"tain-highland--golf--tain-golf-club","eligible":"unreviewed"}
   ]
 }
