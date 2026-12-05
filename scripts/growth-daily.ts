@@ -11,7 +11,7 @@
  *   4 land      what propose-pr WOULD open. Nothing is pushed.
  *   5 pins      each consumer's shared-data pin + lag (consumer-lag logic)
  *   6 consumed  new-data-report: types each site's overlay declines
- *   7 ledger    docs/growth-ledger.json: rows MERGED into main per day, per
+ *   7 ledger    growth-ledger.json (outside the checkout, see defaultLedgerPath): rows MERGED into main per day, per
  *               brand, per lane; RED on a zero day, RED on a lag over the limit.
  *
  * THE SWITCH. `--paid` is wired and DISABLED: it throws "not ruled: Nick picks a
@@ -27,7 +27,8 @@
  * Test: npx tsx --test scripts/growth-daily.test.ts
  */
 import { execFileSync } from "node:child_process";
-import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { homedir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -239,7 +240,10 @@ export async function runGrowthDaily(
 
   // 7 ledger
   const ledger = buildLedger(deps.mergedRows(opts.days, opts.now), lag, opts.now, opts.days);
-  if (opts.ledgerPath) writeFileSync(opts.ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
+  if (opts.ledgerPath) {
+    mkdirSync(dirname(opts.ledgerPath), { recursive: true });
+    writeFileSync(opts.ledgerPath, JSON.stringify(ledger, null, 2) + "\n");
+  }
   const j = ledger.days.find((d) => d.date === ledger.judgedDay)!;
   log(
     `[7 ledger] ${ledger.status}: judged ${ledger.judgedDay} merged rows ${j.total} ` +
@@ -354,13 +358,22 @@ export function realDeps(log: (m: string) => void = console.log): GrowthDeps {
   };
 }
 
-export function parseGrowthArgs(argv: string[], now = new Date()): GrowthOptions {
+/**
+ * The ledger is a run artifact, so it lives OUTSIDE the git checkout. It used to be written to
+ * docs/growth-ledger.json (tracked), which dirtied the live checkout and made the next
+ * `git pull --ff-only` fail. Override with GROWTH_LEDGER_PATH.
+ */
+export function defaultLedgerPath(env: NodeJS.ProcessEnv = process.env): string {
+  return env.GROWTH_LEDGER_PATH || join(homedir(), "work", "growth-daily", "growth-ledger.json");
+}
+
+export function parseGrowthArgs(argv: string[], now = new Date(), env: NodeJS.ProcessEnv = process.env): GrowthOptions {
   const has = (f: string) => argv.includes(f);
   return {
     paid: has("--paid"),
     topK: 3,
     backfillTopK: 40,
-    ledgerPath: has("--no-write") ? null : join(ROOT, "docs", "growth-ledger.json"),
+    ledgerPath: has("--no-write") ? null : defaultLedgerPath(env),
     days: 14,
     now,
   };

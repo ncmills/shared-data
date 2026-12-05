@@ -91,3 +91,13 @@ test("dayStatus and lane/row parsing", () => {
   assert.equal(parseRows("x.ts", `export const A: T[] = [{"name":"a"},{"name":"b"}];\n`)!.length, 2);
   assert.equal(parseRows("x.ts", "garbage"), null);
 });
+
+test("ledger never targets the git checkout (a tracked-file write dirties the live tree and breaks git pull --ff-only)", async () => {
+  const { parseGrowthArgs, defaultLedgerPath } = await import("./growth-daily");
+  const { relative, resolve } = await import("node:path");
+  const root = resolve(import.meta.dirname, "..");
+  const p = parseGrowthArgs([], NOW, {}).ledgerPath!;
+  assert.ok(relative(root, p).startsWith(".."), `ledger path ${p} is inside the checkout`);
+  assert.equal(defaultLedgerPath({ GROWTH_LEDGER_PATH: "/x/l.json" }), "/x/l.json");
+  assert.equal(parseGrowthArgs(["--no-write"], NOW, {}).ledgerPath, null);
+});
