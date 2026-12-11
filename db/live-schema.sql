@@ -199,15 +199,15 @@ CREATE TABLE public.imf_chat_reviews (
   rerun_reason text,
   note text,
   reviewed_at timestamp with time zone DEFAULT now() NOT NULL,
+  superseded boolean DEFAULT false NOT NULL,
   CONSTRAINT imf_chat_reviews_letter_version_check CHECK ((letter_version >= 1)),
   CONSTRAINT imf_chat_reviews_reason CHECK (((review = 'rerun'::text) = (rerun_reason IS NOT NULL))),
   CONSTRAINT imf_chat_reviews_rerun_reason_check CHECK ((rerun_reason = ANY (ARRAY['wrong_state_law'::text, 'missed_fact'::text, 'wrong_remedy'::text, 'tone'::text, 'format'::text]))),
   CONSTRAINT imf_chat_reviews_review_check CHECK ((review = ANY (ARRAY['ok'::text, 'rerun'::text, 'close'::text]))),
   CONSTRAINT imf_chat_reviews_case_id_fkey FOREIGN KEY (case_id) REFERENCES imf_chat_cases(id) ON DELETE CASCADE,
-  CONSTRAINT imf_chat_reviews_pkey PRIMARY KEY (id),
-  CONSTRAINT imf_chat_reviews_one_per_version UNIQUE (case_id, letter_version)
+  CONSTRAINT imf_chat_reviews_pkey PRIMARY KEY (id)
 );
-CREATE UNIQUE INDEX imf_chat_reviews_one_per_version ON public.imf_chat_reviews USING btree (case_id, letter_version);
+CREATE UNIQUE INDEX imf_chat_reviews_one_live_per_version ON public.imf_chat_reviews USING btree (case_id, letter_version) WHERE (NOT superseded);
 
 CREATE TABLE public.imf_chat_rl (
   key text NOT NULL,
