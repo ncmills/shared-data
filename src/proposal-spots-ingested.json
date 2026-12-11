@@ -913,7 +913,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "accessNote": "A Wisconsin state park vehicle admission sticker is required to enter Peninsula State Park (https://dnr.wisconsin.gov/topic/parks/peninsula). The DNR's weddings page never mentions proposals or engagements, which is why this row is amber: the only published rule that comes close is that \"if you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property,\" and that a photographer working for a fee needs a commercial use permit from the property manager.",
+    "accessNote": "A Wisconsin state park vehicle admission sticker is required to enter Peninsula State Park (https://dnr.wisconsin.gov/topic/parks/peninsula). The DNR's weddings page never mentions proposals or engagements. The only published rule that comes close is that \"if you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property,\" and that a photographer working for a fee needs a commercial use permit from the property manager.",
     "seasonalClosure": "The tower is shut for roughly half the year: \"Eagle Tower is open seasonally from approximately May 1 to Oct. 31\" and \"visitors can expect the tower to always be closed in the middle of winter\" because frost makes the ramps and stairs hazardous (https://dnr.wisconsin.gov/topic/parks/peninsula/tower).",
     "id": "door-county-wi-eagle-tower-peninsula-state-park"
   },
@@ -945,7 +945,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "FEDERAL LAND — National Park Service jurisdiction, about 35 minutes from Traverse City, not a city or county park. The servicewide rule quoted above says permits are generally not required for eight or fewer people, but Sleeping Bear's own permits page still reads \"the National Park Service (NPS) requires a permit for activities not normally associated with a visit to Sleeping Bear Dunes National Lakeshore. This includes activities such as, commercial photography, memorials, first amendment activities, and powerless flight.\" (https://www.nps.gov/slbe/planyourvisit/permitsandreservations.htm). The two pages have not been reconciled; call the park if a hired photographer is involved.",
-    "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement, which is why this row is amber rather than green.",
+    "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement.",
     "seasonalClosure": null,
     "id": "traverse-city-mi-pyramid-point-overlook"
   },
@@ -1238,7 +1238,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "accessNote": "Reserving space here never buys you privacy — the county states plainly that reserved parks are \"not closed to the public.\" Reservations are also unforgiving: \"All reservations are taken on a first-come, first served basis and are Nonrefundable.\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals). Cave Point is a small park — \"Cave Point County Park consists of 18.6 acres, including 900 feet of shoreline\" — and the ledges are genuinely dangerous: \"Use caution, as rocks are slippery when wet or covered with ice.\" Door County's parks ordinance (Chapter 12) contains no photography-permit provision at all, which is why this row is amber rather than green — call Facilities and Parks before assuming a hired photographer is fine.",
+    "accessNote": "Reserving space here never buys you privacy — the county states plainly that reserved parks are \"not closed to the public.\" Reservations are also unforgiving: \"All reservations are taken on a first-come, first served basis and are Nonrefundable.\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals). Cave Point is a small park — \"Cave Point County Park consists of 18.6 acres, including 900 feet of shoreline\" — and the ledges are genuinely dangerous: \"Use caution, as rocks are slippery when wet or covered with ice.\" Door County's parks ordinance (Chapter 12) contains no photography-permit provision at all — call Facilities and Parks before assuming a hired photographer is fine.",
     "seasonalClosure": null
   },
   {
@@ -1301,7 +1301,7 @@
     "leadTimeDays": 10,
     "fee": "Individual/Group Portrait Fees: $47 per 1.5 hours; $315 annual. Commercial Fees: $315 per day and location. Change Order Fee: \"You will need a new permit. $35 per change order\" (https://www.minneapolisparks.org/permits/photography__filming_permits/)",
     "blocker": null,
-    "accessNote": "MPRB nowhere mentions proposals or engagements — the closest category is the \"Individual/Group Portrait\" still-photo permit, which is why this row is amber. Lead time: \"Step 3: Your application will be reviewed by MPRB staff in the order in which it was received. Please plan on submitting your application at least 10 days prior to your requested date(s).\" And the permit is location-locked: \"You are limited to the physical park location your permit lists, unless otherwise stated in the notes a permit. For example, you may not take photos at Lake Nokomis if your permit lists only Minnehaha Park as your permitted location.\" No insurance for personal work: \"Still Photography: No, for personal use photography we do not require insurance\" (all https://www.minneapolisparks.org/permits/photography__filming_permits/)",
+    "accessNote": "MPRB nowhere mentions proposals or engagements — the closest category is the \"Individual/Group Portrait\" still-photo permit. Lead time: \"Step 3: Your application will be reviewed by MPRB staff in the order in which it was received. Please plan on submitting your application at least 10 days prior to your requested date(s).\" And the permit is location-locked: \"You are limited to the physical park location your permit lists, unless otherwise stated in the notes a permit. For example, you may not take photos at Lake Nokomis if your permit lists only Minnehaha Park as your permitted location.\" No insurance for personal work: \"Still Photography: No, for personal use photography we do not require insurance\" (all https://www.minneapolisparks.org/permits/photography__filming_permits/)",
     "seasonalClosure": null
   },
   {
