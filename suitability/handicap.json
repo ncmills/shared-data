@@ -7,9 +7,9 @@
   "vocab": "1.0.0",
   "rules": {},
   "counts": {
-    "rows": 7421,
+    "rows": 7420,
     "no": 0,
-    "unreviewed": 7421,
+    "unreviewed": 7420,
     "byRule": {}
   },
   "rows": [
@@ -3067,7 +3067,6 @@
     {"id":"boise-id--dining--guru-donuts","eligible":"unreviewed"},
     {"id":"boise-id--dining--leku-ona","eligible":"unreviewed"},
     {"id":"boise-id--activity--boise-river-float","eligible":"unreviewed"},
-    {"id":"boise-id--activity--boise-brewery-tour","eligible":"unreviewed"},
     {"id":"boise-id--activity--bogus-basin","eligible":"unreviewed"},
     {"id":"boise-id--activity--payette-river-whitewater-rafting","eligible":"unreviewed"},
     {"id":"boise-id--activity--banbury-hot-springs","eligible":"unreviewed"},

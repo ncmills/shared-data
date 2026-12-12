@@ -12,10 +12,10 @@
     }
   },
   "counts": {
-    "rows": 7421,
+    "rows": 7420,
     "no": 187,
     "scored": 1000,
-    "unreviewed": 6234,
+    "unreviewed": 6233,
     "byRule": {
       "bestman-activity-types": 187
     }
@@ -3075,7 +3075,6 @@
     {"id":"boise-id--dining--guru-donuts","eligible":"unreviewed"},
     {"id":"boise-id--dining--leku-ona","eligible":"scored","class":"fit","fit":0.35,"flags":["bestman-r-pitched-at-other-occasion"],"reason":"bestman-c-venue: A Basque pintxos-and-wine restaurant is a pleasant long lunch, not a rugged field outing.","provenance":{"tagger":"llm","model":"claude-sonnet-5","promptOrRulesVersion":"rubric-bestman@1.1.0+bcf1e68f72c0","scoredAt":"2026-09-26T00:27:45.300Z","runId":"m5-fullrun-bestman-b16"}},
     {"id":"boise-id--activity--boise-river-float","eligible":"unreviewed"},
-    {"id":"boise-id--activity--boise-brewery-tour","eligible":"unreviewed"},
     {"id":"boise-id--activity--bogus-basin","eligible":"unreviewed"},
     {"id":"boise-id--activity--payette-river-whitewater-rafting","eligible":"unreviewed"},
     {"id":"boise-id--activity--banbury-hot-springs","eligible":"unreviewed"},
