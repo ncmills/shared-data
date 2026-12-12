@@ -4421,7 +4421,6 @@ export const sharedDestinations: CanonicalDestination[] = [
     ],
     activities: [
       { name: "Boise River Float", type: "boat-cruise", duration: "2-3 hours", pricePerPerson: [10, 25], groupMin: 2, groupMax: 30, highlight: "Lazy float down the Boise River through downtown parks", bestFor: "Quintessential Boise summer activity", brands: ["both"] },
-      { name: "Boise Brewery Tour", type: "brewery-tour", duration: "3-4 hours", pricePerPerson: [40, 70], groupMin: 4, groupMax: 16, highlight: "Guided walking tour of downtown Boise breweries", bestFor: "Craft beer enthusiasts", brands: ["both"] },
       { name: "Bogus Basin", type: "skiing", duration: "4-6 hours", pricePerPerson: [50, 90], groupMin: 2, groupMax: 20, highlight: "Skiing in winter, mountain biking in summer, just 16 miles from downtown", bestFor: "Year-round mountain fun", brands: ["both"] },
       { name: "Payette River Whitewater Rafting", type: "rafting", duration: "4-6 hours", pricePerPerson: [75, 150], groupMin: 4, groupMax: 20, highlight: "Class III-IV rapids on the Payette River", bestFor: "Adrenaline-pumping bachelor adventure", brands: ["both"] },
       { name: "Banbury Hot Springs", type: "spa", duration: "3-4 hours", pricePerPerson: [15, 25], groupMin: 2, groupMax: 20, highlight: "Natural hot springs pool complex south of Boise", bestFor: "Relaxing group soak", brands: ["both"] },
