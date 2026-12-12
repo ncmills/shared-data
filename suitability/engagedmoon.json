@@ -28,15 +28,15 @@
     }
   },
   "counts": {
-    "rows": 7421,
-    "no": 5094,
+    "rows": 7420,
+    "no": 5093,
     "unreviewed": 2327,
     "byRule": {
       "engagedmoon-nightlife-allow": 937,
-      "engagedmoon-activity-allow": 755,
+      "engagedmoon-activity-allow": 754,
       "engagedmoon-row-register": 711,
       "engagedmoon-row-vocab": 161,
-      "engagedmoon-viable-destination": 4516
+      "engagedmoon-viable-destination": 4515
     }
   },
   "rows": [
@@ -3094,7 +3094,6 @@
     {"id":"boise-id--dining--guru-donuts","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"boise-id--dining--leku-ona","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"boise-id--activity--boise-river-float","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
-    {"id":"boise-id--activity--boise-brewery-tour","eligible":"no","reason":"engagedmoon-activity-allow","rules":["engagedmoon-activity-allow","engagedmoon-viable-destination"],"provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"boise-id--activity--bogus-basin","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"boise-id--activity--payette-river-whitewater-rafting","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},
     {"id":"boise-id--activity--banbury-hot-springs","eligible":"no","reason":"engagedmoon-viable-destination","provenance":{"tagger":"rules@0ab9f11cc003","promptOrRulesVersion":"vocab@1.0.0"}},

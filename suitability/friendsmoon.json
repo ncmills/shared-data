@@ -12,9 +12,9 @@
     }
   },
   "counts": {
-    "rows": 7421,
+    "rows": 7420,
     "no": 24,
-    "unreviewed": 7397,
+    "unreviewed": 7396,
     "byRule": {
       "friendsmoon-wrong-occasion": 24
     }
@@ -3074,7 +3074,6 @@
     {"id":"boise-id--dining--guru-donuts","eligible":"unreviewed"},
     {"id":"boise-id--dining--leku-ona","eligible":"unreviewed"},
     {"id":"boise-id--activity--boise-river-float","eligible":"unreviewed"},
-    {"id":"boise-id--activity--boise-brewery-tour","eligible":"unreviewed"},
     {"id":"boise-id--activity--bogus-basin","eligible":"unreviewed"},
     {"id":"boise-id--activity--payette-river-whitewater-rafting","eligible":"unreviewed"},
     {"id":"boise-id--activity--banbury-hot-springs","eligible":"unreviewed"},
