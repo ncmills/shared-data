@@ -302,6 +302,15 @@ export const DEFAULT_FILES_TO_COMMIT = [
   "src/party-venue-patches.ts",
   "docs/coverage-matrix.md",
   "docs/audit-report.json",
+  "suitability",
+  "slices",
+];
+
+/** Regenerated before commit so every new row carries suitability + slice tags. */
+export const REGEN_COMMANDS: string[][] = [
+  ["npx", "tsx", "scripts/corpus/suitability.ts"],
+  ["npx", "tsx", "scripts/corpus/slice.ts"],
+  ["npx", "tsx", "scripts/audit/index.ts"],
 ];
 
 function defaultCommitMessage(rowCountsByDataset: Record<string, number>, branch: string): string {
@@ -404,6 +413,11 @@ export function proposePr(opts: ProposePrOptions): ProposePrResult {
 
   // ── Step 1: branch off current HEAD ──────────────────────────────────────
   run("git", ["checkout", "-b", branch], { cwd: repoRoot });
+
+  // ── Step 1b: regenerate tags + coverage matrix for the new rows ──────────
+  for (const [cmd, ...args] of REGEN_COMMANDS) {
+    mustSucceed(run(cmd, args, { cwd: repoRoot }), `regenerate: ${args.join(" ")}`);
+  }
 
   // ── Step 2: stage + commit whatever changed in the sanctioned files ──────
   const filesToCommit = opts.filesToCommit ?? DEFAULT_FILES_TO_COMMIT;
