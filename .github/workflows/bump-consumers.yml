@@ -1,0 +1,138 @@
+name: Bump consumers
+
+# Opens one shared-data pin-bump PR per consumer when the data gate (Audit) is green on main.
+# Plain Actions: no LLM, no subscription. Merging is OFF by default (see `merge` job).
+
+on:
+  workflow_run:
+    workflows: ["Audit"]
+    types: [completed]
+  schedule:
+    - cron: "47 13 * * *" # daily backstop for a missed or late event
+  workflow_dispatch:
+    inputs:
+      auto_merge:
+        description: "Merge green bump PRs (keep false until the plan smoke check gates merges)"
+        type: boolean
+        default: false
+
+# Every write goes through CONSUMER_BUMP_TOKEN (a PAT), so GITHUB_TOKEN gets no permissions.
+permissions: {}
+
+jobs:
+  # Resolve the shared-data sha to pin: the audited sha for workflow_run, main head otherwise.
+  resolve:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.head_branch == 'main')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      sha: ${{ steps.sha.outputs.sha }}
+      sha7: ${{ steps.sha.outputs.sha7 }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || 'main' }}
+      - id: sha
+        run: |
+          SHA=$(git rev-parse HEAD)
+          echo "sha=$SHA" >> "$GITHUB_OUTPUT"
+          echo "sha7=${SHA:0:7}" >> "$GITHUB_OUTPUT"
+
+  # One PR per consumer. Skips a consumer that is already pinned or already has an open bump PR.
+  bump:
+    needs: resolve
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: [plan-my-party, maid-of-honor-hq, handicap-hq, offsite-outpost, friendsmoon, engagedmoon]
+    concurrency:
+      group: bump-${{ matrix.repo }}
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ secrets.CONSUMER_BUMP_TOKEN }}
+      REPO: ${{ format('ncmills/{0}', matrix.repo) }}
+      SHA: ${{ needs.resolve.outputs.sha }}
+      SHA7: ${{ needs.resolve.outputs.sha7 }}
+      BRANCH: ${{ format('bot/shared-data-{0}', needs.resolve.outputs.sha7) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: shared-data
+          ref: ${{ env.SHA }}
+      - uses: actions/checkout@v4
+        with:
+          repository: ${{ env.REPO }}
+          token: ${{ secrets.CONSUMER_BUMP_TOKEN }}
+          path: consumer
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Decide whether a bump is needed
+        id: plan
+        run: |
+          set -euo pipefail
+          CUR=$(node -p "const p=require('./consumer/package.json');(p.dependencies||{})['shared-data']||(p.devDependencies||{})['shared-data']||''")
+          echo "current pin: ${CUR:-<none>}"
+          if [ "$CUR" = "github:ncmills/shared-data#$SHA" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "already pinned"; exit 0
+          fi
+          OPEN=$(gh pr list --repo "$REPO" --head "$BRANCH" --state open --json number -q '.[0].number // empty')
+          if [ -n "$OPEN" ]; then
+            echo "run=false" >> "$GITHUB_OUTPUT"; echo "bump PR #$OPEN already open"; exit 0
+          fi
+          echo "run=true" >> "$GITHUB_OUTPUT"
+          echo "old=$CUR" >> "$GITHUB_OUTPUT"
+
+      # Same rewrite + lockfile refresh as `npx tsx scripts/bump-consumers.ts <sha>`; it also
+      # verifies that package-lock.json resolves the new sha and fails otherwise.
+      - name: Rewrite pin and refresh lockfile
+        if: steps.plan.outputs.run == 'true'
+        working-directory: shared-data
+        run: npx --yes tsx@4.19.2 scripts/bump-consumers.ts "$SHA" "$GITHUB_WORKSPACE/consumer"
+
+      - name: Commit, push and open PR
+        if: steps.plan.outputs.run == 'true'
+        working-directory: consumer
+        run: |
+          set -euo pipefail
+          git config user.name "shared-data-bot"
+          git config user.email "shared-data-bot@users.noreply.github.com"
+          git checkout -B "$BRANCH"
+          git add package.json package-lock.json
+          if git diff --cached --quiet; then echo "no change to commit"; exit 1; fi
+          git commit -m "chore: bump shared-data pin to $SHA7" \
+            -m "Pin ncmills/shared-data#$SHA (was ${{ steps.plan.outputs.old }})." \
+            -m "Co-Authored-By: Claude Haiku 5.5 <noreply@anthropic.com>" \
+            -m "Claude-Session: https://claude.ai/code/session_01XkhxfNJEsFn28MXTaftex8"
+          # Branch is bot-owned and keyed by sha, so a rebuilt bump may overwrite a stale one.
+          git push --force origin "$BRANCH"
+          gh pr create --repo "$REPO" --base main --head "$BRANCH" \
+            --title "chore: bump shared-data pin to $SHA7" \
+            --body "Pins shared-data to ncmills/shared-data@$SHA. Site checks run on this PR. Not auto-merged."
+
+  # Gated: runs only on a manual dispatch with auto_merge=true. Waits for the PR's checks
+  # and squash-merges. The plan smoke check is not part of this gate yet, so leave it false.
+  merge:
+    if: github.event_name == 'workflow_dispatch' && inputs.auto_merge == true
+    needs: [resolve, bump]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        repo: [plan-my-party, maid-of-honor-hq, handicap-hq, offsite-outpost, friendsmoon, engagedmoon]
+    env:
+      GH_TOKEN: ${{ secrets.CONSUMER_BUMP_TOKEN }}
+      REPO: ${{ format('ncmills/{0}', matrix.repo) }}
+      BRANCH: ${{ format('bot/shared-data-{0}', needs.resolve.outputs.sha7) }}
+    steps:
+      - name: Wait for checks, then squash-merge
+        run: |
+          set -euo pipefail
+          PR=$(gh pr list --repo "$REPO" --head "$BRANCH" --state open --json number -q '.[0].number // empty')
+          if [ -z "$PR" ]; then echo "no open bump PR; nothing to merge"; exit 0; fi
+          gh pr checks "$PR" --repo "$REPO" --watch --fail-fast
+          gh pr merge "$PR" --repo "$REPO" --squash
