@@ -8,7 +8,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -43,7 +43,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -78,7 +78,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -112,7 +112,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Section 34. Permits. (a) Applicants desiring to use City parks properties for commercial filming purposes shall first secure a permit from the Department. (b) Permits shall be issued in the name of the commercial film company designated on the Certificate of Insurance. (c) Permits shall be non-transferable. (d) Daily, monthly, annual permits may be issued to still photographers shooting wedding ceremonies, portraits, scenics, etc., or if shooting does not involve any commercial product or the use of props such as birds, animals, etc.",
         "sourceUrl": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf"
@@ -144,7 +144,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -178,7 +178,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -209,7 +209,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Permits are required for all planned individual or group photo shoots, whether personal or professional, such as graduation, family portraits, special events, etc.",
         "sourceUrl": "https://byodo-in.com/visit/"
@@ -243,7 +243,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"
@@ -277,7 +277,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property.",
         "sourceUrl": "https://filmoffice.hawaii.gov/permit-procedures/"

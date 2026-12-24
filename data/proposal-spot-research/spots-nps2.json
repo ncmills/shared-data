@@ -10,7 +10,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -39,13 +39,16 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
-      "authority": "National Park Service",
-      "authorityContact": "https://www.nps.gov/romo/planyourvisit/permitsandreservations.htm — Public Affairs Office (970) 586-1363"
+      "authority": "National Park Service — Rocky Mountain National Park",
+      "authorityContact": "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
     },
-    "crowdWindow": null,
+    "crowdWindow": {
+      "verbatim": "Bear Lake Parking fills early in the day year-round. The parking area is often full by 9 a.m each day.",
+      "sourceUrl": "https://www.nps.gov/romo/planyourvisit/exploring-the-bear-lake-road-corridor.htm"
+    },
     "privacy": null,
     "backup": null,
     "sourceUrl": "https://www.nps.gov/romo/planyourvisit/permitsandreservations.htm",
@@ -54,7 +57,7 @@
       "https://www.nps.gov/romo/planyourvisit/permitsandreservations.htm",
       "https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm"
     ],
-    "accessNote": "This is the single biggest date-killer on this list. Rocky Mountain requires a timed entry reservation in season: \"Beginning on Friday, May 22 to mid-October, a timed entry reservation will be required to enter and visit all areas of Rocky Mountain National Park.\" Dream Lake sits in the Bear Lake Road corridor, which needs the stricter \"Timed Entry+ Bear Lake Road\" permit covering \"5 a.m. to 6 p.m. daily beginning on Friday, May 22 through Sunday, October 18, 2026\" — i.e. sunrise AND sunset. Reserve on Recreation.gov (https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm)."
+    "accessNote": "No photo permit is needed, but you cannot drive to the trailhead without a separate reservation in season: \"Timed Entry + Bear Lake Road Reservations are needed to enter the Bear Lake Road Corridor between the hours of 5 a.m. to 6 p.m. daily beginning on Friday, May 22 through Sunday, October 18, 2026.\" They are not first-choice-of-date guaranteed — \"Timed entry reservations are released on a first-come, first-served basis on Recreation.gov\", with a last-chance batch at \"7 p.m. MDT on the night before a desired arrival date\" (https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm)."
   },
   {
     "id": "bozeman-mt-lake-butte-overlook",
@@ -67,7 +70,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -94,10 +97,7 @@
     "permit": {
       "required": true,
       "appliesToProposal": true,
-      "fact": {
-        "verbatim": "The activity does not take place in a small or confined area that receives a high volume of visitation.",
-        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm"
-      },
+      "fact": null,
       "authority": "National Park Service",
       "authorityContact": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm — yell_film_permits@nps.gov, (307) 344-2110, Mon-Fri 8am-5pm MT"
     },
@@ -112,7 +112,13 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/yell/planyourvisit/filmpermit.htm"
     ],
-    "accessNote": "Two rules disagree here and you should know both. Servicewide, NPS says: \"In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals\" (https://www.nps.gov/aboutus/news/film-and-photo-permits.htm). But Yellowstone's own film permit page adds a condition the servicewide page does not — you are exempt only if \"The activity does not take place in a small or confined area that receives a high volume of visitation\" — and the same page names Artist Point as one of those areas in summer. A hired photographer at Artist Point in July arguably falls outside the exemption. Call the Film Permit Office at (307) 344-2110 or email yell_film_permits@nps.gov before booking, or use Lake Butte Overlook instead."
+    "accessNote": "Two rules disagree here and you should know both. Servicewide, NPS says: \"In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals\" (https://www.nps.gov/aboutus/news/film-and-photo-permits.htm). But Yellowstone's own film permit page adds a condition the servicewide page does not — you are exempt only if \"The activity does not take place in a small or confined area that receives a high volume of visitation\" — and the same page names Artist Point as one of those areas in summer. A hired photographer at Artist Point in July arguably falls outside the exemption. Call the Film Permit Office at (307) 344-2110 or email yell_film_permits@nps.gov before booking, or use Lake Butte Overlook instead.",
+    "disputed": [
+      {
+        "verbatim": "The activity does not take place in a small or confined area that receives a high volume of visitation.",
+        "sourceUrl": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm"
+      }
+    ]
   },
   {
     "id": "seattle-wa-hurricane-ridge",
@@ -125,7 +131,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -153,7 +159,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -182,7 +188,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -211,7 +217,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -238,7 +244,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -265,7 +271,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -293,7 +299,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -320,7 +326,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -347,7 +353,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -375,7 +381,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -401,10 +407,7 @@
     "permit": {
       "required": true,
       "appliesToProposal": true,
-      "fact": {
-        "verbatim": "Federal law requires a permit for all filming, no matter the size of the crew or the type of equipment.",
-        "sourceUrl": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm"
-      },
+      "fact": null,
       "authority": "National Park Service",
       "authorityContact": "https://www.nps.gov/drto/getinvolved/filming-permits.htm — Dry Tortugas National Park, 305-242-7700"
     },
@@ -417,6 +420,12 @@
       "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm",
       "https://www.nps.gov/drto/planyourvisit/directions.htm"
     ],
-    "accessNote": "Two federal pages say different things and Dry Tortugas is the stricter one. Servicewide, NPS says \"In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals\" (https://www.nps.gov/aboutus/news/film-and-photo-permits.htm). Dry Tortugas' own permits page, last updated March 18, 2025 — after the EXPLORE Act took effect — says \"Federal law requires a permit for all filming, no matter the size of the crew or the type of equipment.\" Call the park at 305-242-7700 and get the answer in writing before you book a photographer. Access is the other constraint: \"Cars are not able to access the island. The only methods of transportation are by boat or seaplane\" — the ferry and seaplane run once a day and book out weeks ahead (https://www.nps.gov/drto/planyourvisit/directions.htm)."
+    "accessNote": "Two federal pages say different things and Dry Tortugas is the stricter one. Servicewide, NPS says \"In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals\" (https://www.nps.gov/aboutus/news/film-and-photo-permits.htm). Dry Tortugas' own permits page, last updated March 18, 2025 — after the EXPLORE Act took effect — says \"Federal law requires a permit for all filming, no matter the size of the crew or the type of equipment.\" Call the park at 305-242-7700 and get the answer in writing before you book a photographer. Access is the other constraint: \"Cars are not able to access the island. The only methods of transportation are by boat or seaplane\" — the ferry and seaplane run once a day and book out weeks ahead (https://www.nps.gov/drto/planyourvisit/directions.htm).",
+    "disputed": [
+      {
+        "verbatim": "Federal law requires a permit for all filming, no matter the size of the crew or the type of equipment.",
+        "sourceUrl": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm"
+      }
+    ]
   }
 ]

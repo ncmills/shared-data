@@ -43,7 +43,7 @@
       "required": true,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "Photography Permit is required from the Event Scheduling Office if you are a hired photographer, plan to hire a photographer, and/or plan to sell or profit from any photos/videos taken on Parks property.",
+        "verbatim": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer.",
         "sourceUrl": "https://www.seattle.gov/parks/reserve/photography-permits"
       },
       "authority": "Seattle Parks and Recreation",

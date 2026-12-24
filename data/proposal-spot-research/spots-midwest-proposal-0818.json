@@ -183,7 +183,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "accessNote": "A Wisconsin state park vehicle admission sticker is required to enter Peninsula State Park (https://dnr.wisconsin.gov/topic/parks/peninsula). The DNR's weddings page never mentions proposals or engagements, which is why this row is amber: the only published rule that comes close is that \"if you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property,\" and that a photographer working for a fee needs a commercial use permit from the property manager.",
+    "accessNote": "A Wisconsin state park vehicle admission sticker is required to enter Peninsula State Park (https://dnr.wisconsin.gov/topic/parks/peninsula). The DNR's weddings page never mentions proposals or engagements. The only published rule that comes close is that \"if you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property,\" and that a photographer working for a fee needs a commercial use permit from the property manager.",
     "seasonalClosure": "The tower is shut for roughly half the year: \"Eagle Tower is open seasonally from approximately May 1 to Oct. 31\" and \"visitors can expect the tower to always be closed in the middle of winter\" because frost makes the ramps and stairs hazardous (https://dnr.wisconsin.gov/topic/parks/peninsula/tower)."
   },
   {
@@ -196,7 +196,7 @@
       "required": false,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Sleeping Bear Dunes National Lakeshore (FEDERAL)",
@@ -214,7 +214,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "FEDERAL LAND — National Park Service jurisdiction, about 35 minutes from Traverse City, not a city or county park. The servicewide rule quoted above says permits are generally not required for eight or fewer people, but Sleeping Bear's own permits page still reads \"the National Park Service (NPS) requires a permit for activities not normally associated with a visit to Sleeping Bear Dunes National Lakeshore. This includes activities such as, commercial photography, memorials, first amendment activities, and powerless flight.\" (https://www.nps.gov/slbe/planyourvisit/permitsandreservations.htm). The two pages have not been reconciled; call the park if a hired photographer is involved.",
-    "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement, which is why this row is amber rather than green.",
+    "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement.",
     "seasonalClosure": null
   },
   {

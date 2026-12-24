@@ -221,7 +221,7 @@
       "required": false,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "No person shall, in any public park (including any boundary road thereof), or other public place (including any parkway) under the control of the Parks and Recreation Commission; unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter",
+        "verbatim": "unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter",
         "sourceUrl": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations"
       },
       "authority": "City of Boston Parks and Recreation Department / Parks and Recreation Commission",
