@@ -320,19 +320,8 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://griffithobservatory.lacity.gov/about/filming/",
-        "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://griffithobservatory.lacity.gov/about/filming/",
-        "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence limits commercial shoots to days the building is closed; it states no permit rule for a proposal or a couple's own photos (checked 2026-12-24)"
   },
   {
     "id": "santa-barbara-ca-shoreline-park-bluff",
@@ -484,19 +473,8 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.sonomacity.org/park-rules/",
-        "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://www.sonomacity.org/park-rules/",
-        "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence covers filming for motion pictures, television and commercial productions and says 'certain exemptions apply' without naming them; no sentence states the rule for a couple's own photos or a hired photographer (checked 2026-12-24)"
   },
   {
     "id": "palm-springs-ca-tramway-mountain-station",
@@ -1379,14 +1357,8 @@
     "blocker": null,
     "accessNote": "DIFFERENT AUTHORITY from the three Chicago Park District rows above — the Riverwalk is City of Chicago, not Park District, and its rules do not carry over in either direction. A personal proposal needs no permit per the FAQ; a crewed shoot goes through the Chicago Film Office (https://www.chicago.gov/city/en/depts/dca/supp_info/permits.html). Riverwalk vendor patios are separately controlled: \"Vendor areas may have a separate policy please inquire with a vendor or contact us.\"",
     "seasonalClosure": null,
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
-        "sentence": "Can I take photos for a special event on the Riverwalk? The Riverwalk is free and open to the public. Please be respectful, courteous and mindful of everyone who is also enjoying the Riverwalk. Vendor areas may have a separate policy please inquire with a vendor or contact us."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "permit:solo: the stored sentence is a Riverwalk FAQ answer about special events and vendors; it states no permit rule for a couple's own photos (checked 2026-12-24)"
   },
   {
     "id": "mackinac-island-mi-arch-rock",
@@ -1842,19 +1814,8 @@
     "blocker": "commercial / industrial use is not permitted",
     "accessNote": "Half the year is off the table on the trail: \"Seasonal closure: December 1 - April 30.\" The land manager is a partnership, not one agency — \"This trail is the result of a cooperative effort with the Town of Telluride, Idarado Mining Company, Telluride Mountain Club and San Miguel County.\" Because commercial use is barred outright, a paid photographer is a question to put to the county before booking one (https://www.sanmiguelcountyco.gov/293/Trails).",
     "seasonalClosure": "Seasonal closure: December 1 - April 30.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.sanmiguelcountyco.gov/293/Trails",
-        "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://www.sanmiguelcountyco.gov/293/Trails",
-        "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence sets a group-size limit and bars commercial use; it states no permit rule for a three-person proposal, and the row records the requirement as unknown (checked 2026-12-24)"
   },
   {
     "id": "denver-co-dream-lake-rmnp",
@@ -5261,13 +5222,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "Drone use is not permitted at Heceta Head Lighthouse State Scenic Viewpoint due to the historical nature of the building as well as the presence of wildlife in the area.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
-        "sentence": "No, but you can get married outside of the lighthouse. Please contact the park for further information."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence is about getting married outside the lighthouse; no sentence on the page states a photo permit rule (checked 2026-12-24)"
   }
 ]

@@ -40,7 +40,7 @@
   "https://www.sonomacity.org/park-rules/": {
    "status": 200,
    "fetched_on": "2026-12-24",
-   "text_sha256": "a7d0c1d355a0d080b65b09c2d3043ab3a58e415fd735e30f960ae31f496faafe"
+   "text_sha256": "d2f41c342fedfae737b7c70a584b9ba47b8b1f3c57966ce952ec4db153fbe9b2"
   },
   "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf": {
    "status": 200,
@@ -60,7 +60,7 @@
   "https://byodo-in.com/visit/": {
    "status": 200,
    "fetched_on": "2026-12-24",
-   "text_sha256": "4ea63fdabaeb12913d11595cabbe539ac38c1cacebfa72a0408308d99036c49a"
+   "text_sha256": "6d2f1d16bb3638e4dec80058547c147c61eb69a7ea9bbe2cffef6ee03f7ca31d"
   },
   "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/": {
    "status": 200,
@@ -145,7 +145,7 @@
   "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations": {
    "status": 200,
    "fetched_on": "2026-12-24",
-   "text_sha256": "7885fb9567efd92fb3cb2226e362c786e1bf7999d12f6ccc2733aeb7d2cbfe2e"
+   "text_sha256": "7cf3f99c7e8aa5f5ce95014b416375e474c64ef2804e2572fd7e89fee49b012c"
   },
   "https://www.mass.gov/info-details/weddings-at-state-parks": {
    "status": 200,
@@ -508,12 +508,12 @@
     {
      "claim": "permit:solo",
      "url": "https://www.parks.ca.gov/?page_id=25997",
-     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+     "sentence": "personal photography that enhances the visitor experience but does not otherwise fall within a category requiring a permit"
     },
     {
      "claim": "permit:with-photographer",
      "url": "https://www.parks.ca.gov/?page_id=25997",
-     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+     "sentence": "everything beyond what is listed above requires a permit from the california film commission and anyone engaged in commercial (profit and sale) photography on state property"
     }
    ]
   },
@@ -523,23 +523,23 @@
     {
      "claim": "permit:solo",
      "url": "https://www.parks.ca.gov/?page_id=25997",
-     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+     "sentence": "personal photography that enhances the visitor experience but does not otherwise fall within a category requiring a permit"
     },
     {
      "claim": "permit:with-photographer",
      "url": "https://www.parks.ca.gov/?page_id=25997",
-     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+     "sentence": "everything beyond what is listed above requires a permit from the california film commission and anyone engaged in commercial (profit and sale) photography on state property"
     }
    ]
   },
   "carmel-ca-carmel-beach": {
    "status": "unconfirmed",
-   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "unconfirmedReason": "no permit rule: the city homepage fetched 2026-12-24 states no beach permit rule; the row records the requirement as unknown (tier red)",
    "claims": []
   },
   "cannon-beach-or-haystack-rock": {
    "status": "unconfirmed",
-   "unconfirmedReason": "the stored permit sentence is not on the page today",
+   "unconfirmedReason": "permit: the sentence stored in this row is no longer on the page; the page now says to check each park for special use permits and states no rule for this beach (checked 2026-12-24)",
    "claims": []
   },
   "new-york-ny-conservatory-garden": {
@@ -559,7 +559,7 @@
   },
   "savannah-ga-forsyth-park": {
    "status": "unconfirmed",
-   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "unconfirmedReason": "the city's wedding page fetched 2026-12-24 contradicts itself: under fifty people 'may proceed without a permit', but squares 'typically need a permit'; the row is disputed (tier red)",
    "claims": []
   },
   "carmel-ca-mcway-falls-overlook": {
@@ -644,19 +644,9 @@
    ]
   },
   "los-angeles-ca-griffith-observatory": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://griffithobservatory.lacity.gov/about/filming/",
-     "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://griffithobservatory.lacity.gov/about/filming/",
-     "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
-    }
-   ]
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit: the stored sentence limits commercial shoots to days the building is closed; it states no permit rule for a proposal or a couple's own photos (checked 2026-12-24)",
+   "claims": []
   },
   "santa-barbara-ca-shoreline-park-bluff": {
    "status": "confirmed",
@@ -706,19 +696,9 @@
    ]
   },
   "sonoma-ca-sonoma-overlook-trail": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.sonomacity.org/park-rules/",
-     "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.sonomacity.org/park-rules/",
-     "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
-    }
-   ]
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit: the stored sentence covers filming for motion pictures, television and commercial productions and says 'certain exemptions apply' without naming them; no sentence states the rule for a couple's own photos or a hired photographer (checked 2026-12-24)",
+   "claims": []
   },
   "palm-springs-ca-tramway-mountain-station": {
    "status": "confirmed",
@@ -1018,14 +998,9 @@
    ]
   },
   "chicago-il-chicago-riverwalk": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
-     "sentence": "Can I take photos for a special event on the Riverwalk? The Riverwalk is free and open to the public. Please be respectful, courteous and mindful of everyone who is also enjoying the Riverwalk. Vendor areas may have a separate policy please inquire with a vendor or contact us."
-    }
-   ]
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit:solo: the stored sentence is a Riverwalk FAQ answer about special events and vendors; it states no permit rule for a couple's own photos (checked 2026-12-24)",
+   "claims": []
   },
   "mackinac-island-mi-arch-rock": {
    "status": "confirmed",
@@ -1164,19 +1139,9 @@
    "claims": []
   },
   "telluride-co-bridal-veil-falls": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.sanmiguelcountyco.gov/293/Trails",
-     "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.sanmiguelcountyco.gov/293/Trails",
-     "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
-    }
-   ]
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit: the stored sentence sets a group-size limit and bars commercial use; it states no permit rule for a three-person proposal, and the row records the requirement as unknown (checked 2026-12-24)",
+   "claims": []
   },
   "denver-co-dream-lake-rmnp": {
    "status": "confirmed",
@@ -2272,14 +2237,9 @@
    ]
   },
   "eugene-or-heceta-head-lighthouse": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
-     "sentence": "No, but you can get married outside of the lighthouse. Please contact the park for further information."
-    }
-   ]
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit: the stored sentence is about getting married outside the lighthouse; no sentence on the page states a photo permit rule (checked 2026-12-24)",
+   "claims": []
   },
   "lake-placid-ny-whiteface-summit": {
    "status": "unconfirmed",

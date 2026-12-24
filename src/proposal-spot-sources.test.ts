@@ -114,11 +114,43 @@ test("live data: every row is either dated with sources or unconfirmed with a re
   assert.equal(PROPOSAL_SPOTS_DATA.length, 156);
 });
 
-test("live data: the counts match the stored record (76 dated, 80 unconfirmed)", () => {
+test("live data: the counts match the stored record (71 dated, 85 unconfirmed)", () => {
   const dated = PROPOSAL_SPOTS_DATA.filter((s) => s.verifiedOn !== undefined);
-  assert.equal(dated.length, 76);
-  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 80);
+  assert.equal(dated.length, 71);
+  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 85);
   for (const s of dated) assert.equal(s.verifiedOn, SOURCE_FILE.checkedOn);
+});
+
+// SPOTS3, 2026-12-24: a random sample of 10 dated rows (seed 20261224) found five whose
+// stored sentence is on the page but does not state the permit outcome for the row's
+// claim (a weather- or group-size sentence, a commercial-shoot sentence, or a sentence
+// about weddings rather than photos). Each is unconfirmed until a sentence states it.
+test("live data: the five spots SPOTS3 found without a stated permit outcome are unconfirmed", () => {
+  for (const id of [
+    "chicago-il-chicago-riverwalk",
+    "sonoma-ca-sonoma-overlook-trail",
+    "telluride-co-bridal-veil-falls",
+    "los-angeles-ca-griffith-observatory",
+    "eugene-or-heceta-head-lighthouse",
+  ]) {
+    const s = PROPOSAL_SPOTS_DATA.find((x) => x.id === id)!;
+    assert.equal(s.unconfirmed, true, id);
+    assert.equal(s.verifiedOn, undefined, id);
+  }
+});
+
+// SPOTS3: Point Lobos and Emerald Bay share one page. Its "what doesn't require a film
+// permit" list states personal photography is exempt; "everything beyond what is listed
+// above requires a permit" covers a hired photographer. Those sentences, not the
+// commercial-photography sentence, are what each claim rests on.
+test("live data: Point Lobos and Emerald Bay cite the page's exemption and its rule", () => {
+  for (const id of ["carmel-ca-point-lobos", "lake-tahoe-ca-emerald-bay"]) {
+    const s = PROPOSAL_SPOTS_DATA.find((x) => x.id === id)!;
+    const solo = s.verifiedSources?.find((c) => c.claim === "permit:solo");
+    const withPhoto = s.verifiedSources?.find((c) => c.claim === "permit:with-photographer");
+    assert.match(solo?.sentence ?? "", /personal photography that enhances the visitor experience/, id);
+    assert.match(withPhoto?.sentence ?? "", /everything beyond what is listed above requires a permit/, id);
+  }
 });
 
 test("live data: a dated spot's claims each carry an official address and a sentence", () => {
