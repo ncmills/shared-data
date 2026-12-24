@@ -1,0 +1,945 @@
+{
+ "date": "2026-12-24",
+ "verdicts": [
+  {
+   "id": "jackson-hole-wy-schwabacher-landing",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "jackson-hole-wy-oxbow-bend",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "asheville-nc-craggy-gardens",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bar-harbor-me-cadillac-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bar-harbor-me-jordan-pond",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "outer-banks-nc-cape-hatteras",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "washington-dc-tidal-basin",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "san-francisco-ca-battery-spencer",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "maui-hi-haleakala-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "moab-ut-delicate-arch",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "moab-ut-mesa-arch",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "whitefish-mt-wild-goose-island",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "flagstaff-az-hopi-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "aspen-co-maroon-bells",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
+   ]
+  },
+  {
+   "id": "hood-river-or-multnomah-falls",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
+   ]
+  },
+  {
+   "id": "carmel-ca-point-lobos",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "lake-tahoe-ca-emerald-bay",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "carmel-ca-carmel-beach",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "cannon-beach-or-haystack-rock",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "the stored permit sentence is not on the page today"
+   ]
+  },
+  {
+   "id": "new-york-ny-conservatory-garden",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "savannah-ga-forsyth-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "carmel-ca-mcway-falls-overlook",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "BAN: California State Parks page: \"Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice.\""
+   ]
+  },
+  {
+   "id": "carmel-ca-garrapata-soberanes-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
+   ]
+  },
+  {
+   "id": "san-diego-ca-torrey-pines-razor-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page's 45 days is a reservation booking rule, not a stated permit notice"
+   ]
+  },
+  {
+   "id": "san-diego-ca-sunset-cliffs-luscomb-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says three BUSINESS days; the row stores 3 calendar days"
+   ]
+  },
+  {
+   "id": "san-francisco-ca-palace-of-fine-arts",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice"
+   ]
+  },
+  {
+   "id": "san-francisco-ca-shakespeare-garden",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice"
+   ]
+  },
+  {
+   "id": "los-angeles-ca-griffith-observatory",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "santa-barbara-ca-shoreline-park-bluff",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "mendocino-ca-mendocino-headlands",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
+   ]
+  },
+  {
+   "id": "mendocino-ca-point-cabrillo-light",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
+   ]
+  },
+  {
+   "id": "sonoma-ca-sonoma-overlook-trail",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "palm-springs-ca-tramway-mountain-station",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "honolulu-hi-diamond-head-summit",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is an entry and parking fee, not a permit fee, and is shown as a table; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "honolulu-hi-nuuanu-pali-lookout",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "honolulu-hi-manoa-falls-trail",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "oahu-hi-makapuu-point-lighthouse-trail",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the 'No entrance fee' and the quoted location-fee sentence are not verbatim on the page; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "oahu-hi-lanikai-pillbox-kaiwa-ridge",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "oahu-hi-kualoa-regional-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "oahu-hi-byodo-in-temple",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is an admission fee, not a permit fee"
+   ]
+  },
+  {
+   "id": "maui-hi-waianapanapa-black-sand-beach",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "maui-hi-iao-valley-needle-lookout",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
+   ]
+  },
+  {
+   "id": "maui-hi-hookipa-lookout",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)"
+   ]
+  },
+  {
+   "id": "mackinac-island-mi-fort-holmes",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "mackinac-island-mi-british-landing",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "mackinac-island-mi-sugarloaf-rock",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "door-county-wi-ellison-bluff-county-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "door-county-wi-door-bluff-headlands-county-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "door-county-wi-eagle-tower-peninsula-state-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "traverse-city-mi-pyramid-point-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "traverse-city-mi-mission-point-lighthouse-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "traverse-city-mi-clinch-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "chicago-il-promontory-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots, and lists wedding photos as 'no fee'; it does not settle the figure"
+   ]
+  },
+  {
+   "id": "chicago-il-lincoln-park-conservatory",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure"
+   ]
+  },
+  {
+   "id": "chicago-il-museum-campus-skyline-view",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure"
+   ]
+  },
+  {
+   "id": "chicago-il-chicago-riverwalk",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "mackinac-island-mi-arch-rock",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "traverse-city-mi-sleeping-bear-lake-michigan-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "door-county-wi-cave-point-county-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "duluth-mn-split-rock-lighthouse-overlook",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a vehicle permit, not a photography permit"
+   ]
+  },
+  {
+   "id": "minneapolis-mn-minnehaha-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "fredericksburg-tx-enchanted-rock-summit",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page says passes can be bought up to 30 days ahead; that is a booking window, not a minimum notice"
+   ]
+  },
+  {
+   "id": "austin-tx-hamilton-pool-preserve",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a reservation and entrance fee, not a permit fee"
+   ]
+  },
+  {
+   "id": "austin-tx-mount-bonnell",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "the stored list naming Mount Bonnell is not on the page today; lead time: the page's '4 days or up to 30 days prior' is ambiguous as a minimum"
+   ]
+  },
+  {
+   "id": "st-louis-mo-garden-of-the-gods-observation-trail",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
+   ]
+  },
+  {
+   "id": "colorado-springs-co-garden-of-the-gods",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the stored wording is not on the page"
+   ]
+  },
+  {
+   "id": "glenwood-springs-co-hanging-lake",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)"
+   ]
+  },
+  {
+   "id": "telluride-co-bridal-veil-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "denver-co-dream-lake-rmnp",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "whitefish-mt-hidden-lake-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "santa-fe-nm-kasha-katuwe-tent-rocks",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a ticket reservation fee for entry, not a permit fee"
+   ]
+  },
+  {
+   "id": "taos-nm-rio-grande-gorge-bridge",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "sedona-az-bell-rock",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is the Red Rock Pass (entry and parking); lead time: no lead-time sentence on the page (source refused)"
+   ]
+  },
+  {
+   "id": "flagstaff-az-havasu-falls",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a campground and lodge permit, not a proposal permit"
+   ]
+  },
+  {
+   "id": "tucson-az-signal-hill-saguaro",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "sun-valley-id-redfish-lake-north-shore",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
+   ]
+  },
+  {
+   "id": "phoenix-az-papago-hole-in-the-rock",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "phoenix-az-camelback-echo-canyon",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "portland-me-portland-head-light",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "BAN: Town of Cape Elizabeth regulations, quoted on the cited page: \"Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park.\""
+   ]
+  },
+  {
+   "id": "portland-me-two-lights-state-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is a day-use fee"
+   ]
+  },
+  {
+   "id": "north-conway-nh-artists-bluff",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum"
+   ]
+  },
+  {
+   "id": "north-conway-nh-mount-washington-summit",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum"
+   ]
+  },
+  {
+   "id": "stowe-vt-sterling-pond",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the page's 'no fee for ordinary small-group recreational use' is not on the page; lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "killington-vt-quechee-gorge",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the day-use fee and no lead-time sentence; lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "boston-ma-public-garden",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "boston-ma-walden-pond",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "berkshires-ma-mount-greylock",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "newport-ri-cliff-walk",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "newport-ri-brenton-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the 'no fee for an unpaid photographer' clause is not on the cached pages; lead time: the page says both 30 BUSINESS days and 30 days for the same permit; the two conflict"
+   ]
+  },
+  {
+   "id": "mystic-ct-gillette-castle",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "BAN on this route: DEEP page: \"No weddings, private events, nor use of a drone by a member of the public are authorized through the Special Use application and process.\""
+   ]
+  },
+  {
+   "id": "provincetown-ma-herring-cove",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "gatlinburg-tn-kuwohi-observation-tower",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bozeman-mt-lake-butte-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bozeman-mt-artist-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "seattle-wa-hurricane-ridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-reflection-lakes",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bend-or-watchman-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-zabriskie-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-zion-canyon-junction-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-bryce-sunset-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "black-hills-sd-pinnacles-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "washington-dc-hawksbill-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "san-francisco-ca-tunnel-view",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "cleveland-oh-brandywine-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "key-west-fl-fort-jefferson",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "stateline-nv-sand-harbor-boulders",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the Class A fee is in a flattened table; the stored wording is not on the page; lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "stateline-nv-spooner-lake",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
+   ]
+  },
+  {
+   "id": "las-vegas-nv-valley-of-fire-white-domes",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
+   ]
+  },
+  {
+   "id": "las-vegas-nv-spring-mountain-ranch",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
+   ]
+  },
+  {
+   "id": "las-vegas-nv-cathedral-gorge-moon-caves",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
+   ]
+  },
+  {
+   "id": "las-vegas-nv-snow-canyon-overlook",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: the pass fees are on a PDF that refused (HTTP 403); lead time: no lead-time sentence on the page (source refused)"
+   ]
+  },
+  {
+   "id": "moab-ut-dead-horse-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "the stored special-use-permit sentence is not on the page today; fee: the page now says 'Permits cost $10 per day'; the stored application-fee wording is gone"
+   ]
+  },
+  {
+   "id": "moab-ut-goblin-valley",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
+   ]
+  },
+  {
+   "id": "salt-lake-city-ut-antelope-island-buffalo-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
+   ]
+  },
+  {
+   "id": "salt-lake-city-ut-bonneville-salt-flats",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "park-city-ut-jordanelle-hailstone",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
+   ]
+  },
+  {
+   "id": "niagara-falls-ny-prospect-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a parking fee, not a permit fee"
+   ]
+  },
+  {
+   "id": "finger-lakes-ny-watkins-glen-gorge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "finger-lakes-ny-letchworth-middle-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "hudson-valley-ny-lake-minnewaska-overlook",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the fee is a vehicle entry fee, not a permit fee"
+   ]
+  },
+  {
+   "id": "hudson-valley-ny-breakneck-ridge",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "CLOSED: NY State Parks page: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\""
+   ]
+  },
+  {
+   "id": "montauk-ny-montauk-point",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "new-york-ny-bbp-granite-prospect",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-bbp-pebble-beach",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-central-park-bow-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-central-park-bethesda-terrace",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-fort-tryon-heather-garden",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-gantry-plaza",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "charleston-sc-waterfront-park-pineapple-fountain",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity"
+   ]
+  },
+  {
+   "id": "charleston-sc-white-point-garden-battery",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity"
+   ]
+  },
+  {
+   "id": "charleston-sc-magnolia-plantation-long-white-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "savannah-ga-jones-street-squares",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "savannah-ga-bonaventure-cemetery",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-orleans-la-city-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "the stored permit sentences are not on the page today"
+   ]
+  },
+  {
+   "id": "new-orleans-la-jackson-square",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "st-augustine-fl-castillo-de-san-marcos",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "key-west-fl-mallory-square",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "hilton-head-sc-coligny-beach-park",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "fee: the 'free of charge' sentence is a wedding-ceremony permit, not a proposal; lead time: the page's 30 days is for wedding ceremonies, not proposals"
+   ]
+  },
+  {
+   "id": "amelia-island-fl-fort-clinch",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
+   ]
+  },
+  {
+   "id": "gatlinburg-tn-cades-cove-wildlife-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "chattanooga-tn-point-park-lookout-mountain",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-deception-pass-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-kerry-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "leavenworth-wa-peshastin-pinnacles",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "walla-walla-wa-palouse-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "spokane-wa-steptoe-butte",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "cannon-beach-or-ecola-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "cannon-beach-or-north-head-lighthouse",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bend-or-smith-rock",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "lead time: no lead-time sentence on the page"
+   ]
+  },
+  {
+   "id": "willamette-valley-or-silver-falls-south-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "portland-or-international-rose-test-garden",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "hood-river-or-crown-point-vista-house",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "eugene-or-heceta-head-lighthouse",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "lake-placid-ny-whiteface-summit",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "lake-placid-ny-heart-lake",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  },
+  {
+   "id": "lake-placid-ny-john-brown-farm",
+   "verdict": "UNCONFIRMED",
+   "reasons": [
+    "no official sentence states a permit rule for this spot (tier red)"
+   ]
+  }
+ ]
+}
