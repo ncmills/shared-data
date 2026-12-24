@@ -71,9 +71,13 @@ test("a row with no verifiedOn is accepted and gets no date invented", () => {
   assert.equal("verifiedOn" in r.written![0], false);
 });
 
-test("a valid past or same-day verifiedOn passes through unchanged", () => {
+test("a batch's own verifiedOn does not date the row: only the source record does", () => {
+  // The record (src/proposal-spot-sources-2026-12-24.json) is the one place a date
+  // comes from. A row with no record is written unconfirmed, whatever its batch says.
   const r = runIngest([{ ...baseRow(), verifiedOn: TODAY }]);
-  assert.equal(r.written![0].verifiedOn, TODAY);
+  assert.equal(r.written![0].verifiedOn, undefined);
+  assert.equal(r.written![0].unconfirmed, true);
+  assert.match(String(r.written![0].unconfirmedReason), /no source record/);
 });
 
 test("a verifiedOn in the future is rejected, not written", () => {

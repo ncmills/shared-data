@@ -36,6 +36,10 @@ import {
   type SourceTier,
   type SourcedFact,
 } from "../src/proposal-spots";
+import {
+  applySourceFile,
+  type SourceFile,
+} from "../src/proposal-spot-sources";
 
 interface RawSpot extends Record<string, unknown> {
   name?: string;
@@ -74,6 +78,13 @@ if (files.length === 0) {
  */
 interface Exclusion { id: string; reason: string; recheck?: string }
 const EXCLUSIONS = new Map<string, Exclusion>();
+
+// The per-claim source record (src/proposal-spot-sources.ts). Applied to every
+// accepted row at write time, so a regenerated file carries the same verification
+// as the committed one. A row with no record, or a record that breaks the rule,
+// is written as unconfirmed or refused; it is never written as dated by default.
+const SOURCE_FILE_PATH = "src/proposal-spot-sources-2026-12-24.json";
+const sourceFile = JSON.parse(readFileSync(SOURCE_FILE_PATH, "utf8")) as SourceFile;
 {
   const path = "data/proposal-spot-research/capstone-exclusions.json";
   const parsed = JSON.parse(readFileSync(path, "utf8")) as { exclusions: Exclusion[] };
@@ -440,9 +451,16 @@ if (canonical.size) {
   }
 }
 
+// Apply the source record and check the rule on every row. A broken row stops
+// the write: a file that says "verified" on a row without a sentence is the
+// one thing this gate exists to prevent.
+const verified = applySourceFile(accepted, sourceFile);
+const dated = verified.filter((s) => s.verifiedOn !== undefined).length;
+console.log(`\nsource record ${sourceFile.checkedOn}: ${dated} dated, ${verified.length - dated} unconfirmed`);
+
 if (write) {
-  writeFileSync(outPath, JSON.stringify(accepted, null, 2) + "\n");
-  console.log(`\nwrote ${accepted.length} spots -> ${outPath}`);
+  writeFileSync(outPath, JSON.stringify(verified, null, 2) + "\n");
+  console.log(`\nwrote ${verified.length} spots -> ${outPath}`);
 } else {
   console.log("\nDRY RUN — nothing written. Pass --write to persist.");
 }

@@ -1,0 +1,144 @@
+// proposal-spot-sources.test.ts — the per-claim source record: what it may say, and
+// what the live data says once it is applied. Run: node_modules/.bin/tsx --test src/proposal-spot-sources.test.ts
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import {
+  applySourceRecord,
+  applySourceFile,
+  verificationProblem,
+  type SourceFile,
+} from "./proposal-spot-sources";
+import type { ProposalSpot } from "./proposal-spots";
+import { PROPOSAL_SPOTS_DATA } from "./proposal-spots-data";
+import SOURCE_FILE from "./proposal-spot-sources-2026-12-24.json" with { type: "json" };
+
+const CHECKED = "2026-12-24";
+
+function spot(over: Partial<ProposalSpot> = {}): ProposalSpot {
+  return {
+    id: "test-spot",
+    destinationId: "test-dest",
+    name: "Test spot",
+    type: "scenic-overlook",
+    highlight: "x",
+    tier: "amber",
+    permit: {
+      required: true,
+      appliesToProposal: false,
+      fact: { verbatim: "A permit is required.", sourceUrl: "https://example.gov/p" },
+      authority: "Example",
+    },
+    crowdWindow: null,
+    privacy: null,
+    backup: null,
+    sourceUrl: "https://example.gov/p",
+    citations: ["https://example.gov/p"],
+    ...over,
+  } as ProposalSpot;
+}
+
+const CONFIRMED = {
+  status: "confirmed" as const,
+  claims: [
+    { claim: "permit:solo", url: "https://example.gov/p", sentence: "A permit is required." },
+  ],
+};
+
+test("a confirmed record dates the row and keeps each claim's source", () => {
+  const out = applySourceRecord(spot(), CONFIRMED, CHECKED);
+  assert.equal(out.verifiedOn, CHECKED);
+  assert.deepEqual(out.verifiedSources, CONFIRMED.claims);
+  assert.equal(out.unconfirmed, undefined);
+  assert.equal(verificationProblem(out), null);
+});
+
+test("an unconfirmed record clears any stale date and says why", () => {
+  const stale = spot({ verifiedOn: "2026-08-06" });
+  const out = applySourceRecord(stale, { status: "unconfirmed", unconfirmedReason: "source refused" }, CHECKED);
+  assert.equal(out.verifiedOn, undefined);
+  assert.equal(out.unconfirmed, true);
+  assert.equal(out.unconfirmedReason, "source refused");
+  assert.equal(verificationProblem(out), null);
+});
+
+test("a row with no record is unconfirmed, never dated by default", () => {
+  const out = applySourceRecord(spot({ verifiedOn: "2026-08-06" }), undefined, CHECKED);
+  assert.equal(out.verifiedOn, undefined);
+  assert.equal(out.unconfirmed, true);
+  assert.match(out.unconfirmedReason ?? "", /no source record/);
+});
+
+test("a confirmed record with no claims is refused", () => {
+  assert.throws(() => applySourceRecord(spot(), { status: "confirmed", claims: [] }, CHECKED), /at least one sourced claim/);
+});
+
+test("a claim without an http(s) address or a sentence is refused", () => {
+  const badUrl = { status: "confirmed" as const, claims: [{ claim: "fee", url: "page", sentence: "$5" }] };
+  assert.throws(() => applySourceRecord(spot(), badUrl, CHECKED), /needs a claim name, an http/);
+  const noSentence = { status: "confirmed" as const, claims: [{ claim: "fee", url: "https://a.gov", sentence: " " }] };
+  assert.throws(() => applySourceRecord(spot(), noSentence, CHECKED), /needs a claim name, an http/);
+});
+
+test("an unconfirmed record without a reason is refused", () => {
+  assert.throws(() => applySourceRecord(spot(), { status: "unconfirmed" }, CHECKED), /needs an unconfirmedReason/);
+});
+
+test("the rule: both, neither, dated without sources, and unconfirmed with sources are each a problem", () => {
+  assert.match(verificationProblem(spot({ verifiedOn: CHECKED, unconfirmed: true, unconfirmedReason: "x" })) ?? "", /must have one/);
+  assert.match(verificationProblem(spot()) ?? "", /neither/);
+  assert.match(verificationProblem(spot({ verifiedOn: CHECKED })) ?? "", /without any verifiedSources/);
+  assert.match(
+    verificationProblem(spot({ unconfirmed: true, unconfirmedReason: "x", verifiedSources: CONFIRMED.claims })) ?? "",
+    /carries verifiedSources/,
+  );
+});
+
+test("a fee and a corrected permit quote are applied when the record carries them", () => {
+  const rec = { ...CONFIRMED, fee: "$50 per permit", permitVerbatim: "Corrected quote." };
+  const out = applySourceRecord(spot({ fee: "$5" }), rec, CHECKED);
+  assert.equal(out.fee, "$50 per permit");
+  assert.equal(out.permit.fact?.verbatim, "Corrected quote.");
+});
+
+test("applySourceFile refuses to return a file in which any row breaks the rule", () => {
+  const file: SourceFile = { checkedOn: CHECKED, rows: { "test-spot": CONFIRMED } };
+  assert.equal(applySourceFile([spot()], file)[0].verifiedOn, CHECKED);
+  const bad: SourceFile = { checkedOn: CHECKED, rows: {} };
+  const out = applySourceFile([spot()], bad);
+  assert.equal(out[0].unconfirmed, true);
+});
+
+test("live data: every row is either dated with sources or unconfirmed with a reason", () => {
+  const problems = PROPOSAL_SPOTS_DATA.map(verificationProblem).filter((p) => p !== null);
+  assert.deepEqual(problems, []);
+  assert.equal(PROPOSAL_SPOTS_DATA.length, 156);
+});
+
+test("live data: the counts match the stored record (76 dated, 80 unconfirmed)", () => {
+  const dated = PROPOSAL_SPOTS_DATA.filter((s) => s.verifiedOn !== undefined);
+  assert.equal(dated.length, 76);
+  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 80);
+  for (const s of dated) assert.equal(s.verifiedOn, SOURCE_FILE.checkedOn);
+});
+
+test("live data: a dated spot's claims each carry an official address and a sentence", () => {
+  for (const s of PROPOSAL_SPOTS_DATA.filter((x) => x.verifiedOn !== undefined)) {
+    assert.ok((s.verifiedSources ?? []).length >= 1, s.id);
+    for (const c of s.verifiedSources ?? []) {
+      assert.match(c.url, /^https?:\/\//, s.id);
+      assert.ok(c.sentence.trim().length > 0, s.id);
+    }
+  }
+});
+
+test("live data: a page that bans or closes a spot leaves it unconfirmed", () => {
+  const mcway = PROPOSAL_SPOTS_DATA.find((s) => s.id === "carmel-ca-mcway-falls-overlook")!;
+  assert.equal(mcway.unconfirmed, true);
+  assert.equal(mcway.verifiedOn, undefined);
+  assert.match(mcway.unconfirmedReason ?? "", /BAN/);
+});
+
+test("live data: the Jackson Hole permit quote is in the page's own order", () => {
+  const s = PROPOSAL_SPOTS_DATA.find((x) => x.id === "jackson-hole-wy-schwabacher-landing")!;
+  assert.match(s.permit.fact?.verbatim ?? "", /^In most cases, permits and fees are not required/);
+});

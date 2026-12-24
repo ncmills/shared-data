@@ -1,0 +1,2300 @@
+{
+ "checkedOn": "2026-12-24",
+ "method": "Each claim's sentence was matched word for word (case and spacing ignored) against the official page as fetched on checkedOn. Pages that refused or failed are not used.",
+ "pages": {
+  "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "d26463d6d4eafecfea0b3a737e3a6d8e0497e0ee728326bcb7bcc31e06a1cc51"
+  },
+  "https://www.parks.ca.gov/?page_id=25997": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "3ca9df155463b49722905a2f2202a06980ffc669796d78b71c132246cef3991d"
+  },
+  "https://www.centralparknyc.org/wedding-faqs": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "769404247094f5f47e36c9a964fc70928d47d50af88cd8a634d4adfd97c51004"
+  },
+  "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "37ec19af71b4f3142619998f8ffeeaf078ab8037215d3de11a69d7233fb79dca"
+  },
+  "https://sfrecpark.org/428/Film-Video-and-Photo": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "e91b5708ccdee375c5081a3d369cab15b26568664b9a9c1ae6a6fab12b34f0ae"
+  },
+  "https://griffithobservatory.lacity.gov/about/filming/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "b734f094fefb7cefc0ae72d1ff5cc8e8e504aac0d1a1686b6213152579f55ccd"
+  },
+  "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "9d07ed78e101a897897a5e9f4c3941f660b6aaf9a107b00e3c4410b14aee9d7b"
+  },
+  "https://www.sonomacity.org/park-rules/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "a7d0c1d355a0d080b65b09c2d3043ab3a58e415fd735e30f960ae31f496faafe"
+  },
+  "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "5153f4fb26a2ea2888ffbc0982a90f2fd5c1a0d83451a9008f38484a594790a6"
+  },
+  "https://filmoffice.hawaii.gov/permit-procedures/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4"
+  },
+  "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "03056551d4ab6cecbec915f55e207910b29592638b29cab9fe3a184a9b98c90a"
+  },
+  "https://byodo-in.com/visit/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4ea63fdabaeb12913d11595cabbe539ac38c1cacebfa72a0408308d99036c49a"
+  },
+  "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "e43a564927d0f342f42c47bf902c67fb3992f79708670b9a6721ee6fd204804d"
+  },
+  "https://www.co.door.wi.gov/766/Door-County-Park-Rentals": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "b96f93fd6cb0e8acbc157c31f63620b72d0503528389775297cff1400413cd55"
+  },
+  "https://dnr.wisconsin.gov/topic/parks/rules/weddings": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "f9a2b9c0303b312bbb2cb118de231ca7375ecc3354401c2a65b06269e61412f6"
+  },
+  "https://www.chicagoparkdistrict.com/filming-photography-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4def653ebf42567c9e508c70b368f2f709229f44b4043ad2c9a5dd8eecdc539c"
+  },
+  "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "aaa8569e43fc8e1f294dad3430d2488661c26b85d2014b6aad470fdcfc23ee74"
+  },
+  "https://www.dnr.state.mn.us/state_parks/rules.html": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4e5ef683b6d2d9dadf352524368afb451275bb27b64a633f80adf5867795c2f2"
+  },
+  "https://www.minneapolisparks.org/permits/photography__filming_permits/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "bfb3d915cb8ec4cb14f47a5f2ed55527853a62539eb4fa1ac632bdd7d6835607"
+  },
+  "https://tpwd.texas.gov/state-parks/park-information/park-requests-application": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "b8c271610b1115b8e3d931cac50376714b3cd8527c1378338286204459c52ba2"
+  },
+  "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "7df7a7b4a34586eda287ac7bf712262b48132185ac5bf23f096bfa8a1d57c3b8"
+  },
+  "https://www.austintexas.gov/parks/special-events-policies-and-procedures": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "ba45b1732aea7dac131a93b29e3ff19e79e5f9a067127ff37cd00142c841c53b"
+  },
+  "https://coloradosprings.gov/parks/page/weddings-parks": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4bc395e140f2b9c0cec931e272986dbc33cee3a660a47f84c5797fbce352b8a4"
+  },
+  "https://www.sanmiguelcountyco.gov/293/Trails": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "1f4c08ffcb83779c6068c97af7785cc19a0c771fb8f509f8c3f5891bb86e1de3"
+  },
+  "https://www.blm.gov/visit/kktr": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "cf2c1cc3d5aae4ae1f31347f235cc1b926517e5669286e4333362fd7d148e7fe"
+  },
+  "https://www.havasupaireservations.com/faq": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "c544bdd7ec7c56af0e93533f07d896cd05cd484a52cb029107eb64a3ef1cb1d5"
+  },
+  "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "11bef4cea845405fd5286e5fefe4c8eb9e223ac5c32a71e5bb1f979312b1582d"
+  },
+  "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "539314648f404d382990fad86f84346af0683197fa8ee369a1c0eedcd082f875"
+  },
+  "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "7885fb9567efd92fb3cb2226e362c786e1bf7999d12f6ccc2733aeb7d2cbfe2e"
+  },
+  "https://www.mass.gov/info-details/weddings-at-state-parks": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "d25f09abe52331aeb9e5b4a822c6327fc3c8d398895ae94297fdece9788d037d"
+  },
+  "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "fda1e2e058c0770b757571c1fc85fa85d1224a6d74054a37c37e293590356a6f"
+  },
+  "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "c7e9c6e712ca90e278e9097c79276a1c80c48231acd0ec5eefb6f45c8830afaf"
+  },
+  "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "0116e0fbfce3678ce91c6fd120b7d5cc4eb5a85d493ef20fca57e7defea69ecd"
+  },
+  "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "fa375dc327b68a2ec6bfaccb1a6e574defe13b4853ff0e4f854fc0658fc65924"
+  },
+  "https://parks.nv.gov/fees/photography-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "74613e93909dbec27aa7a88eea93f8040cc41f715f03b4d9fc198a35e4dbc71a"
+  },
+  "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "929bbb087759395b89308852f07fc6b6def42c784b45173e0623f53a9b4f439d"
+  },
+  "https://stateparks.utah.gov/parks/dead-horse/special-use-permits/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "6e8f474adf76766e464efa7b14e2816a835b33e179c6f60c9a8fea473ea64b3f"
+  },
+  "https://www.blm.gov/visit/bonneville-salt-flats": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "1fb79f2b4d3290fb579710c742fd402ea934fb053b5353fc10c5b5bbee5f1838"
+  },
+  "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "ffaaf013e0ba56fce3ee8ce75cff3af07a9c250a62c87bc01159da6caabe1051"
+  },
+  "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "3d69a6c3f6f050cdde81d407d19a7ffbe6feca3c9b2e0115a05ca9a40a8f99ab"
+  },
+  "https://nyceventpermits.nyc.gov/parks/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "7c5b8c37d1c555f9d5ca48707e62f2ce926be650470867145926bbeb8abbcdc3"
+  },
+  "https://parks.ny.gov/documents/parks/GantryPlazaFilmPhotoPermits.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "9ba71cea3a078f074466b61ae3f358712881a03944681e7402da3ef8b363614d"
+  },
+  "https://www.magnoliaplantation.com/photoshoots-and-proposals": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "fb9ec28298e34ccd8cd2ccb916b0b36a4ea894712cfcb149f95636f8f80c5816"
+  },
+  "https://www.savannahga.gov/739/Tours-Events": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "fe3216d3fd0606696dc80736d9cccffda49ff80557491122c9fd75e46c86ad28"
+  },
+  "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "5988645c735a21f59af0e85d942b5da056a40c6f59cc33bab2034b6739c20ffe"
+  },
+  "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4d9dfc85b6c031c4e54a76a438f3ddb34995609e4849413978cc8087f2f57643"
+  },
+  "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "7db02ab9e4a9ae8f143c694de90e32fe552a81cf05bf32370dd026074afce7fb"
+  },
+  "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "ae74bfbd48b10cf7e1dd71a76c7259afc9fad56a554af0458be5d1df39c38591"
+  },
+  "https://www.seattle.gov/parks/reserve/photography-permits": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "dcc8bb13057c60ca8b6ade3942f6dd9ead73ec3bac2c73b0850fb6353e0b02e0"
+  },
+  "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Permits/2026%20Photo%20Film%20Application%20_ADA.pdf": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "8fd9de7745f1f0882523616516bd7b555978c75d78e48caae1a698a286e68e4b"
+  },
+  "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "4fe2fed89a1e4be034e6add52ca86961b4e6605b96c46b4f0b83d2c95bdbec6e"
+  },
+  "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "c958c504ce13d887f8cd108e3c78522d0236e862562095db463c7df22fbbd6c0"
+  },
+  "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=36": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "db5671f1c08d9f55ddf5ede83b6d025f895ccd069e9e72b599016ce401281748"
+  },
+  "https://www.portland.gov/parks/customer-service-center": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "2738899578ea88a58ea60b7a176845fe79f61801ea8a15cac335804d181e65f6"
+  },
+  "https://www.portland.gov/parks/film-video-and-photography-permit": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "d81dfccd4e93bd48cc512274350457441ba86a0a75a07d1ad4ee7b8fd5eddb06"
+  },
+  "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86": {
+   "status": 200,
+   "fetched_on": "2026-12-24",
+   "text_sha256": "fd1694d42de87aab1ab9dcf3ebdca197aa35b42c376c7c22ca5e0b16ceeca2e1"
+  }
+ },
+ "rows": {
+  "jackson-hole-wy-schwabacher-landing": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "jackson-hole-wy-oxbow-bend": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "asheville-nc-craggy-gardens": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "bar-harbor-me-cadillac-summit": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "bar-harbor-me-jordan-pond": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "outer-banks-nc-cape-hatteras": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "washington-dc-tidal-basin": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "san-francisco-ca-battery-spencer": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "maui-hi-haleakala-summit": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "moab-ut-delicate-arch": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "moab-ut-mesa-arch": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "whitefish-mt-wild-goose-island": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "flagstaff-az-hopi-point": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ],
+   "permitVerbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+  },
+  "aspen-co-maroon-bells": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)",
+   "claims": []
+  },
+  "hood-river-or-multnomah-falls": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)",
+   "claims": []
+  },
+  "carmel-ca-point-lobos": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+    }
+   ]
+  },
+  "lake-tahoe-ca-emerald-bay": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "anyone engaged in commercial (profit and sale) photography on state property"
+    }
+   ]
+  },
+  "carmel-ca-carmel-beach": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "cannon-beach-or-haystack-rock": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "the stored permit sentence is not on the page today",
+   "claims": []
+  },
+  "new-york-ny-conservatory-garden": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.centralparknyc.org/wedding-faqs",
+     "sentence": "Marriage proposals are welcome but are subject to the same policies as weddings and require a wedding permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.centralparknyc.org/wedding-faqs",
+     "sentence": "Marriage proposals are welcome but are subject to the same policies as weddings and require a wedding permit."
+    }
+   ]
+  },
+  "savannah-ga-forsyth-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "carmel-ca-mcway-falls-overlook": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "BAN: California State Parks page: \"Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice.\"",
+   "claims": [],
+   "ban": true
+  },
+  "carmel-ca-garrapata-soberanes-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    }
+   ]
+  },
+  "san-diego-ca-torrey-pines-razor-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page's 45 days is a reservation booking rule, not a stated permit notice",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    }
+   ]
+  },
+  "san-diego-ca-sunset-cliffs-luscomb-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says three BUSINESS days; the row stores 3 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf",
+     "sentence": "Casual, amateur photographers, tourists, credentialed members of the media, or other members of the public who do not use vehicles or equipment or assert exclusive use of City property are not required to submit a Filming Registration Form."
+    }
+   ]
+  },
+  "san-francisco-ca-palace-of-fine-arts": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://sfrecpark.org/428/Film-Video-and-Photo",
+     "sentence": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://sfrecpark.org/428/Film-Video-and-Photo",
+     "sentence": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas."
+    }
+   ]
+  },
+  "san-francisco-ca-shakespeare-garden": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://sfrecpark.org/428/Film-Video-and-Photo",
+     "sentence": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://sfrecpark.org/428/Film-Video-and-Photo",
+     "sentence": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas."
+    }
+   ]
+  },
+  "los-angeles-ca-griffith-observatory": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://griffithobservatory.lacity.gov/about/filming/",
+     "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://griffithobservatory.lacity.gov/about/filming/",
+     "sentence": "Major commercial film and photography shoots can only take place on days the Observatory building is closed to the public (though the grounds are open). The Observatory has virtually no “back of house” areas where filming or photography can occur away from the public. Filming and photography in non-public areas of the building is prohibited."
+    }
+   ]
+  },
+  "santa-barbara-ca-shoreline-park-bluff": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
+     "sentence": "The City of Santa Barbara offers a one-stop permitting process with the Parks and Recreation Department acting as the lead in issuing photo and film permits for any location on City property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
+     "sentence": "The City of Santa Barbara offers a one-stop permitting process with the Parks and Recreation Department acting as the lead in issuing photo and film permits for any location on City property."
+    }
+   ]
+  },
+  "mendocino-ca-mendocino-headlands": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    }
+   ]
+  },
+  "mendocino-ca-point-cabrillo-light": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.parks.ca.gov/?page_id=25997",
+     "sentence": "Everything beyond what is listed above requires a permit from the California Film Commission and anyone engaged in commercial (profit and sale) photography on state property."
+    }
+   ]
+  },
+  "sonoma-ca-sonoma-overlook-trail": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.sonomacity.org/park-rules/",
+     "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.sonomacity.org/park-rules/",
+     "sentence": "A film permit is required for filming activity (the filming, video taping, photographing, or other similar process conducted for the making of motion pictures, television programs, commercial and nontheatrical productions) on location within the City. Certain exemptions apply."
+    }
+   ]
+  },
+  "palm-springs-ca-tramway-mountain-station": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
+     "sentence": "Unauthorized photography, recording, or activities for commercial purposes."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
+     "sentence": "Unauthorized photography, recording, or activities for commercial purposes."
+    }
+   ]
+  },
+  "honolulu-hi-diamond-head-summit": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee, and is shown as a table; lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "honolulu-hi-nuuanu-pali-lookout": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "honolulu-hi-manoa-falls-trail": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "oahu-hi-makapuu-point-lighthouse-trail": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the 'No entrance fee' and the quoted location-fee sentence are not verbatim on the page; lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "oahu-hi-lanikai-pillbox-kaiwa-ridge": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "oahu-hi-kualoa-regional-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf",
+     "sentence": "Section 34. Permits. (a) Applicants desiring to use City parks properties for commercial filming purposes shall first secure a permit from the Department. (b) Permits shall be issued in the name of the commercial film company designated on the Certificate of Insurance. (c) Permits shall be non-transferable. (d) Daily, monthly, annual permits may be issued to still photographers shooting wedding ceremonies, portraits, scenics, etc., or if shooting does not involve any commercial product or the use of props such as birds, animals, etc."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf",
+     "sentence": "Section 34. Permits. (a) Applicants desiring to use City parks properties for commercial filming purposes shall first secure a permit from the Department. (b) Permits shall be issued in the name of the commercial film company designated on the Certificate of Insurance. (c) Permits shall be non-transferable. (d) Daily, monthly, annual permits may be issued to still photographers shooting wedding ceremonies, portraits, scenics, etc., or if shooting does not involve any commercial product or the use of props such as birds, animals, etc."
+    }
+   ]
+  },
+  "oahu-hi-byodo-in-temple": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is an admission fee, not a permit fee",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://byodo-in.com/visit/",
+     "sentence": "Permits are required for all planned individual or group photo shoots, whether personal or professional, such as graduation, family portraits, special events, etc."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://byodo-in.com/visit/",
+     "sentence": "Permits are required for all planned individual or group photo shoots, whether personal or professional, such as graduation, family portraits, special events, etc."
+    }
+   ]
+  },
+  "maui-hi-waianapanapa-black-sand-beach": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "maui-hi-iao-valley-needle-lookout": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://filmoffice.hawaii.gov/permit-procedures/",
+     "sentence": "Film permits and insurance are required for all filming activity, commercial, educational or non-profit projects which take place within the State’s jurisdiction.  Film permits are not required for photography or video that is only for personal use or which takes place on private property."
+    }
+   ]
+  },
+  "maui-hi-hookipa-lookout": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)",
+   "claims": []
+  },
+  "mackinac-island-mi-fort-holmes": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
+    }
+   ]
+  },
+  "mackinac-island-mi-british-landing": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
+    }
+   ]
+  },
+  "mackinac-island-mi-sugarloaf-rock": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
+    }
+   ]
+  },
+  "door-county-wi-ellison-bluff-county-park": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
+    }
+   ]
+  },
+  "door-county-wi-door-bluff-headlands-county-park": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
+    }
+   ]
+  },
+  "door-county-wi-eagle-tower-peninsula-state-park": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://dnr.wisconsin.gov/topic/parks/rules/weddings",
+     "sentence": "If you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property."
+    }
+   ]
+  },
+  "traverse-city-mi-pyramid-point-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "traverse-city-mi-mission-point-lighthouse-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "traverse-city-mi-clinch-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "chicago-il-promontory-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots, and lists wedding photos as 'no fee'; it does not settle the figure",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    }
+   ]
+  },
+  "chicago-il-lincoln-park-conservatory": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    }
+   ]
+  },
+  "chicago-il-museum-campus-skyline-view": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+     "sentence": "A permit is required for the following types of filming and photography: Non-commercial use, such as engagement, wedding, and other special occasions"
+    }
+   ]
+  },
+  "chicago-il-chicago-riverwalk": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
+     "sentence": "Can I take photos for a special event on the Riverwalk? The Riverwalk is free and open to the public. Please be respectful, courteous and mindful of everyone who is also enjoying the Riverwalk. Vendor areas may have a separate policy please inquire with a vendor or contact us."
+    }
+   ]
+  },
+  "mackinac-island-mi-arch-rock": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
+    }
+   ]
+  },
+  "traverse-city-mi-sleeping-bear-lake-michigan-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "door-county-wi-cave-point-county-park": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
+    }
+   ]
+  },
+  "duluth-mn-split-rock-lighthouse-overlook": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a vehicle permit, not a photography permit",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.dnr.state.mn.us/state_parks/rules.html",
+     "sentence": "Film and photography permits ARE NOT required for the following activities, unless the filming/photography meets any criteria on the list above: Coverage of news, by news media. Visitors taking photos or videos for their own personal use."
+    }
+   ]
+  },
+  "minneapolis-mn-minnehaha-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+     "sentence": "Still Photography: It applies to low impact (minimal props and equipment) photo session for personal use by a private individual, these are typically to document a time in your life – not for high-traffic viewing or advertising."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+     "sentence": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual"
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+     "sentence": "Commercial Fees $315 per day and location"
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+     "sentence": "We must receive your application at least 10 days before the intended photo shoot."
+    }
+   ],
+   "fee": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual Commercial Fees $315 per day and location"
+  },
+  "fredericksburg-tx-enchanted-rock-summit": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page says passes can be bought up to 30 days ahead; that is a booking window, not a minimum notice",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application",
+     "sentence": "Media production is any audio, video, photo­graphic or digital recording including still photography, digital imaging, filming or video recording. Examples include docu­men­taries, independent or student films, scenic photography, motion picture pro­duc­tions, commercials, marketing videos or photos, drone video or photos, or any other commercial filming activity."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application",
+     "sentence": "Media production is any audio, video, photo­graphic or digital recording including still photography, digital imaging, filming or video recording. Examples include docu­men­taries, independent or student films, scenic photography, motion picture pro­duc­tions, commercials, marketing videos or photos, drone video or photos, or any other commercial filming activity."
+    }
+   ]
+  },
+  "austin-tx-hamilton-pool-preserve": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a reservation and entrance fee, not a permit fee",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+     "sentence": "Reservations are not valid for commercial use or for shuttle."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+     "sentence": "Reservations are not valid for commercial use or for shuttle."
+    }
+   ]
+  },
+  "austin-tx-mount-bonnell": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "the stored list naming Mount Bonnell is not on the page today; lead time: the page's '4 days or up to 30 days prior' is ambiguous as a minimum",
+   "claims": [
+    {
+     "claim": "fee",
+     "url": "https://www.austintexas.gov/parks/special-events-policies-and-procedures",
+     "sentence": "Photo Session Permits $50 per 2-hour session"
+    }
+   ]
+  },
+  "st-louis-mo-garden-of-the-gods-observation-trail": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)",
+   "claims": []
+  },
+  "colorado-springs-co-garden-of-the-gods": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the stored wording is not on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://coloradosprings.gov/parks/page/weddings-parks",
+     "sentence": "There is no charge for the 6 areas listed below.  All are on a first come, first served basis. No reservations/permits available."
+    }
+   ]
+  },
+  "glenwood-springs-co-hanging-lake": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)",
+   "claims": []
+  },
+  "telluride-co-bridal-veil-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.sanmiguelcountyco.gov/293/Trails",
+     "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.sanmiguelcountyco.gov/293/Trails",
+     "sentence": "Maximum size for non-commercial groups is 20 and commercial / industrial use is not permitted."
+    }
+   ]
+  },
+  "denver-co-dream-lake-rmnp": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "whitefish-mt-hidden-lake-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "santa-fe-nm-kasha-katuwe-tent-rocks": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a ticket reservation fee for entry, not a permit fee",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.blm.gov/visit/kktr",
+     "sentence": "Entry into the monument is by reservation only, Thursdays through Mondays between 8:00 a.m. and 1:00 p.m."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.blm.gov/visit/kktr",
+     "sentence": "Entry into the monument is by reservation only, Thursdays through Mondays between 8:00 a.m. and 1:00 p.m."
+    }
+   ]
+  },
+  "taos-nm-rio-grande-gorge-bridge": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "sedona-az-bell-rock": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is the Red Rock Pass (entry and parking); lead time: no lead-time sentence on the page (source refused)",
+   "claims": []
+  },
+  "flagstaff-az-havasu-falls": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a campground and lodge permit, not a proposal permit",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.havasupaireservations.com/faq",
+     "sentence": "PERMITS ARE REQUIRED FOR ALL VISITORS"
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.havasupaireservations.com/faq",
+     "sentence": "PERMITS ARE REQUIRED FOR ALL VISITORS"
+    }
+   ]
+  },
+  "tucson-az-signal-hill-saguaro": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "sun-valley-id-redfish-lake-north-shore": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)",
+   "claims": []
+  },
+  "phoenix-az-papago-hole-in-the-rock": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "phoenix-az-camelback-echo-canyon": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "portland-me-portland-head-light": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "BAN: Town of Cape Elizabeth regulations, quoted on the cited page: \"Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park.\"",
+   "claims": [],
+   "ban": true
+  },
+  "portland-me-two-lights-state-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is a day-use fee",
+   "claims": []
+  },
+  "north-conway-nh-artists-bluff": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+     "sentence": "Anyone wanting to plan an event at a State Park should contact that park directly and organize with the park manager to ensure the date and space is available, as well as to discuss pricing.  A Special Use Permit may also be required for events."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+     "sentence": "All permits require submission of permit application and the administrative fee of $100."
+    }
+   ]
+  },
+  "north-conway-nh-mount-washington-summit": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+     "sentence": "Anyone wanting to plan an event at a State Park should contact that park directly and organize with the park manager to ensure the date and space is available, as well as to discuss pricing.  A Special Use Permit may also be required for events."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+     "sentence": "All permits require submission of permit application and the administrative fee of $100."
+    }
+   ]
+  },
+  "stowe-vt-sterling-pond": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the page's 'no fee for ordinary small-group recreational use' is not on the page; lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+     "sentence": "ANR lands are generally open to the public without fee or formal authorization for a wide variety of educational, recreational, and other outdoor activities for individuals or small groups."
+    }
+   ]
+  },
+  "killington-vt-quechee-gorge": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the day-use fee and no lead-time sentence; lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+     "sentence": "ANR lands are generally open to the public without fee or formal authorization for a wide variety of educational, recreational, and other outdoor activities for individuals or small groups."
+    }
+   ]
+  },
+  "boston-ma-public-garden": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
+     "sentence": "unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter"
+    }
+   ]
+  },
+  "boston-ma-walden-pond": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mass.gov/info-details/weddings-at-state-parks",
+     "sentence": "You don’t need a separate permit to take photos and videos during a permitted wedding ceremony at a state park. If you don’t have a permit for your wedding, you need a special use permit to take photos and videos in a state park."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.mass.gov/info-details/weddings-at-state-parks",
+     "sentence": "You don’t need a separate permit to take photos and videos during a permitted wedding ceremony at a state park. If you don’t have a permit for your wedding, you need a special use permit to take photos and videos in a state park."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "photography $45 per permit"
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "Applications must be submitted with at least a 7 day notice"
+    }
+   ],
+   "fee": "photography $45 per permit"
+  },
+  "berkshires-ma-mount-greylock": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "Interested in professional photography or a film/video production? The DCR maintains many facilities throughout the state that provides a perfect backdrop. You will need a permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "Interested in professional photography or a film/video production? The DCR maintains many facilities throughout the state that provides a perfect backdrop. You will need a permit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "photography $45 per permit"
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+     "sentence": "Applications must be submitted with at least a 7 day notice"
+    }
+   ],
+   "fee": "photography $45 per permit"
+  },
+  "newport-ri-cliff-walk": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "newport-ri-brenton-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the 'no fee for an unpaid photographer' clause is not on the cached pages; lead time: the page says both 30 BUSINESS days and 30 days for the same permit; the two conflict",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits",
+     "sentence": "Note: Photographers who are not charging for their services, do not need to become approved vendors for groups of 15 or less, as long as they remain in general use areas and do not infringe on the ability of other patrons to enjoy the park and recreate in general use areas."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits",
+     "sentence": "Note: Photographers who are not charging for their services, do not need to become approved vendors for groups of 15 or less, as long as they remain in general use areas and do not infringe on the ability of other patrons to enjoy the park and recreate in general use areas."
+    }
+   ]
+  },
+  "mystic-ct-gillette-castle": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "BAN on this route: DEEP page: \"No weddings, private events, nor use of a drone by a member of the public are authorized through the Special Use application and process.\"",
+   "claims": [],
+   "ban": true
+  },
+  "provincetown-ma-herring-cove": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
+     "sentence": "A Special Use Permit (SUP) is required for activities that take place on park land or waters and provides a benefit to an individual, group or organization, rather than the public at large, and requires some degree of management from the National Park Service to protect park resources and the public interest."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
+     "sentence": "A Special Use Permit (SUP) is required for activities that take place on park land or waters and provides a benefit to an individual, group or organization, rather than the public at large, and requires some degree of management from the National Park Service to protect park resources and the public interest."
+    }
+   ]
+  },
+  "gatlinburg-tn-kuwohi-observation-tower": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "bozeman-mt-lake-butte-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "bozeman-mt-artist-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "seattle-wa-hurricane-ridge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "seattle-wa-reflection-lakes": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "bend-or-watchman-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "las-vegas-nv-zabriskie-point": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "las-vegas-nv-zion-canyon-junction-bridge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "las-vegas-nv-bryce-sunset-point": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "black-hills-sd-pinnacles-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "washington-dc-hawksbill-summit": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "san-francisco-ca-tunnel-view": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "cleveland-oh-brandywine-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+    }
+   ]
+  },
+  "key-west-fl-fort-jefferson": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "stateline-nv-sand-harbor-boulders": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page; lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+     "sentence": "Photographers/videographers utilizing the park for commercial use (including but not limited to: social media influencing or promotion, print ads, movies, wedding, engagement, family, or senior photos, or any service that would normally be expected to be paid for under regular client/vendor circumstances) are required to get a photography permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+     "sentence": "Photographers/videographers utilizing the park for commercial use (including but not limited to: social media influencing or promotion, print ads, movies, wedding, engagement, family, or senior photos, or any service that would normally be expected to be paid for under regular client/vendor circumstances) are required to get a photography permit."
+    }
+   ]
+  },
+  "stateline-nv-spooner-lake": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Apply at least 30 days before your scheduled shoot."
+    }
+   ]
+  },
+  "las-vegas-nv-valley-of-fire-white-domes": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Apply at least 30 days before your scheduled shoot."
+    }
+   ]
+  },
+  "las-vegas-nv-spring-mountain-ranch": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+     "sentence": "A photo application is required for all staged photos at Spring Mountain Ranch State Park."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+     "sentence": "A photo application is required for all staged photos at Spring Mountain Ranch State Park."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Apply at least 30 days before your scheduled shoot."
+    }
+   ]
+  },
+  "las-vegas-nv-cathedral-gorge-moon-caves": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Commercial Photography: Photography engaged in for financial gain, including, without limitation, the sale of a photographic image as a product or for use in advertising, motion pictures, portraits, television productions, portfolios, or the archiving of an image by a person who uses photographic skills, equipment, or resources to provide a photographic product for sale."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.nv.gov/fees/photography-permits",
+     "sentence": "Apply at least 30 days before your scheduled shoot."
+    }
+   ]
+  },
+  "las-vegas-nv-snow-canyon-overlook": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: the pass fees are on a PDF that refused (HTTP 403); lead time: no lead-time sentence on the page (source refused)",
+   "claims": []
+  },
+  "moab-ut-dead-horse-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "the stored special-use-permit sentence is not on the page today; fee: the page now says 'Permits cost $10 per day'; the stored application-fee wording is gone",
+   "claims": [
+    {
+     "claim": "lead-time",
+     "url": "https://stateparks.utah.gov/parks/dead-horse/special-use-permits/",
+     "sentence": "Complete the application at least 30 days prior to the event."
+    }
+   ]
+  },
+  "moab-ut-goblin-valley": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)",
+   "claims": []
+  },
+  "salt-lake-city-ut-antelope-island-buffalo-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)",
+   "claims": []
+  },
+  "salt-lake-city-ut-bonneville-salt-flats": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.blm.gov/visit/bonneville-salt-flats",
+     "sentence": "The salt flats are used for land speed racing, archery competitions, running races, photography, videography, and scientific research projects. Public wishing to utilize the salt flats for these purposes need a special recreation or film permit from the BLM Salt Lake Field Office."
+    }
+   ]
+  },
+  "park-city-ut-jordanelle-hailstone": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)",
+   "claims": []
+  },
+  "niagara-falls-ny-prospect-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a parking fee, not a permit fee",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
+    }
+   ]
+  },
+  "finger-lakes-ny-watkins-glen-gorge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
+    }
+   ]
+  },
+  "finger-lakes-ny-letchworth-middle-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
+    }
+   ]
+  },
+  "hudson-valley-ny-lake-minnewaska-overlook": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the fee is a vehicle entry fee, not a permit fee",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
+    }
+   ]
+  },
+  "hudson-valley-ny-breakneck-ridge": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "CLOSED: NY State Parks page: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\"",
+   "claims": [],
+   "ban": true
+  },
+  "montauk-ny-montauk-point": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "new-york-ny-bbp-granite-prospect": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+     "sentence": "Permits for wedding or engagement photography are not required unless your group is larger than 20 people or you plan to use more than handheld photography equipment. This is applicable to non-commercial wedding or engagement photos only."
+    }
+   ]
+  },
+  "new-york-ny-bbp-pebble-beach": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+     "sentence": "Permits for wedding or engagement photography are not required unless your group is larger than 20 people or you plan to use more than handheld photography equipment. This is applicable to non-commercial wedding or engagement photos only."
+    }
+   ]
+  },
+  "new-york-ny-central-park-bow-bridge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://nyceventpermits.nyc.gov/parks/",
+     "sentence": "We require a permit for any event with more than 20 attendees."
+    }
+   ]
+  },
+  "new-york-ny-central-park-bethesda-terrace": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://nyceventpermits.nyc.gov/parks/",
+     "sentence": "We require a permit for any event with more than 20 attendees."
+    }
+   ]
+  },
+  "new-york-ny-fort-tryon-heather-garden": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://nyceventpermits.nyc.gov/parks/",
+     "sentence": "We require a permit for any event with more than 20 attendees."
+    }
+   ]
+  },
+  "new-york-ny-gantry-plaza": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.ny.gov/documents/parks/GantryPlazaFilmPhotoPermits.pdf",
+     "sentence": "Permits may be required to film or photograph in state parks in the five boroughs of New York City. This includes student shoots, still photography, video, internet, television and films (shorts, independent, features, etc.)."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.ny.gov/documents/parks/GantryPlazaFilmPhotoPermits.pdf",
+     "sentence": "there is a $30 nonrefundable permit application fee, which will be required to accompany the permit application to continue the permitting process."
+    }
+   ],
+   "fee": "$30 nonrefundable permit application fee"
+  },
+  "charleston-sc-waterfront-park-pineapple-fountain": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity",
+   "claims": []
+  },
+  "charleston-sc-white-point-garden-battery": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity",
+   "claims": []
+  },
+  "charleston-sc-magnolia-plantation-long-white-bridge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+     "sentence": "Contact our sales team at weddings@magnoliaplantation.com to book your proposal or photo shoot today."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+     "sentence": "Contact our sales team at weddings@magnoliaplantation.com to book your proposal or photo shoot today."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+     "sentence": "proposal fee - $315"
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+     "sentence": "proposal fee - $250 historic walking tour"
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+     "sentence": "Photo shoot Package - $250"
+    }
+   ],
+   "fee": "Proposal fee - $315; Historic Walking Tour proposal fee - $250; Photo shoot Package - $250"
+  },
+  "savannah-ga-jones-street-squares": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "savannah-ga-bonaventure-cemetery": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.savannahga.gov/739/Tours-Events",
+     "sentence": "Weddings are allowed in public areas of the cemetery, provided you register with the Cemeteries Event Coordinator. The use of private lots for weddings/photography is allowed only with the written permission of the lot owner."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.savannahga.gov/739/Tours-Events",
+     "sentence": "Weddings are allowed in public areas of the cemetery, provided you register with the Cemeteries Event Coordinator. The use of private lots for weddings/photography is allowed only with the written permission of the lot owner."
+    }
+   ]
+  },
+  "new-orleans-la-city-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "the stored permit sentences are not on the page today",
+   "claims": []
+  },
+  "new-orleans-la-jackson-square": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+     "sentence": "All commercial, professional, staged, planned, or formal photography must be scheduled and permitted."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+     "sentence": "All commercial, professional, staged, planned, or formal photography must be scheduled and permitted."
+    },
+    {
+     "claim": "fee",
+     "url": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+     "sentence": "A non-refundable $50 processing fee must be received before reservations are scheduled."
+    }
+   ]
+  },
+  "st-augustine-fl-castillo-de-san-marcos": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
+    }
+   ]
+  },
+  "key-west-fl-mallory-square": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "hilton-head-sc-coligny-beach-park": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "fee: the 'free of charge' sentence is a wedding-ceremony permit, not a proposal; lead time: the page's 30 days is for wedding ceremonies, not proposals",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+     "sentence": "Wedding ceremonies performed on the beach require a permit (free of charge) from the Town of Hilton Head Island."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+     "sentence": "Wedding ceremonies performed on the beach require a permit (free of charge) from the Town of Hilton Head Island."
+    }
+   ]
+  },
+  "amelia-island-fl-fort-clinch": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)",
+   "claims": []
+  },
+  "gatlinburg-tn-cades-cove-wildlife-overlook": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
+    }
+   ]
+  },
+  "chattanooga-tn-point-park-lookout-mountain": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+     "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
+    }
+   ]
+  },
+  "seattle-wa-deception-pass-bridge": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "The application fee for Commercial Film/Still Photography is $100."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+    }
+   ]
+  },
+  "seattle-wa-kerry-park": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+     "sentence": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+     "sentence": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Permits/2026%20Photo%20Film%20Application%20_ADA.pdf",
+     "sentence": "$32 permit fee per, minimum, 4-hour block of time per park"
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+     "sentence": "Photography applications must be submitted between 3 to 14 days in advance."
+    }
+   ],
+   "fee": "$32 permit fee per, minimum, 4-hour block of time per park"
+  },
+  "leavenworth-wa-peshastin-pinnacles": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "The application fee for Commercial Film/Still Photography is $100."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+    }
+   ]
+  },
+  "walla-walla-wa-palouse-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "The application fee for Commercial Film/Still Photography is $100."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+    }
+   ]
+  },
+  "spokane-wa-steptoe-butte": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "The application fee for Commercial Film/Still Photography is $100."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+     "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+    }
+   ]
+  },
+  "cannon-beach-or-ecola-point": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    }
+   ]
+  },
+  "cannon-beach-or-north-head-lighthouse": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
+    },
+    {
+     "claim": "fee",
+     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
+    }
+   ]
+  },
+  "bend-or-smith-rock": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "lead time: no lead-time sentence on the page",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=36",
+     "sentence": "Smith Rock State Park is a popular location for wedding, engagement, senior and family photoshoots. Please call the park office before conducting a photoshoot so we can help you better plan for your shoot. You may need a permit, and certain areas are off limits due to endangered sensitive plant and animal species."
+    }
+   ]
+  },
+  "willamette-valley-or-silver-falls-south-falls": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    }
+   ]
+  },
+  "portland-or-international-rose-test-garden": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://www.portland.gov/parks/customer-service-center",
+     "sentence": "You will conduct any commercial activity - a service/product for which customers pay, including photography, film/video, classes (including personal training), approved concession of food products and sundries, docking, pedicabs, etc."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://www.portland.gov/parks/customer-service-center",
+     "sentence": "You will conduct any commercial activity - a service/product for which customers pay, including photography, film/video, classes (including personal training), approved concession of food products and sundries, docking, pedicabs, etc."
+    },
+    {
+     "claim": "fee",
+     "url": "https://www.portland.gov/parks/film-video-and-photography-permit",
+     "sentence": "Photo Pass permits cost $85.50 per year."
+    },
+    {
+     "claim": "lead-time",
+     "url": "https://www.portland.gov/parks/film-video-and-photography-permit",
+     "sentence": "Please submit your application at least 5 days prior to the requested date of use."
+    }
+   ],
+   "fee": "Photo Pass permits cost $85.50 per year"
+  },
+  "hood-river-or-crown-point-vista-house": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    },
+    {
+     "claim": "permit:with-photographer",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
+    }
+   ]
+  },
+  "eugene-or-heceta-head-lighthouse": {
+   "status": "confirmed",
+   "claims": [
+    {
+     "claim": "permit:solo",
+     "url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
+     "sentence": "No, but you can get married outside of the lighthouse. Please contact the park for further information."
+    }
+   ]
+  },
+  "lake-placid-ny-whiteface-summit": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "lake-placid-ny-heart-lake": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  },
+  "lake-placid-ny-john-brown-farm": {
+   "status": "unconfirmed",
+   "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)",
+   "claims": []
+  }
+ }
+}
