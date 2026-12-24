@@ -1,0 +1,55 @@
+{
+ "date": "2026-12-24",
+ "verdicts": [
+  {
+   "id": "berkshires-ma-mount-greylock",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "boston-ma-walden-pond",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "chattanooga-tn-point-park-lookout-mountain",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "leavenworth-wa-peshastin-pinnacles",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-bbp-granite-prospect",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-bbp-pebble-beach",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-deception-pass-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-kerry-park",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "spokane-wa-steptoe-butte",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "walla-walla-wa-palouse-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  }
+ ]
+}

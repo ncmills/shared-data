@@ -114,10 +114,10 @@ test("live data: every row is either dated with sources or unconfirmed with a re
   assert.equal(PROPOSAL_SPOTS_DATA.length, 156);
 });
 
-test("live data: the counts match the stored record (71 dated, 85 unconfirmed)", () => {
+test("live data: the counts match the stored record (45 dated, 111 unconfirmed)", () => {
   const dated = PROPOSAL_SPOTS_DATA.filter((s) => s.verifiedOn !== undefined);
-  assert.equal(dated.length, 71);
-  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 85);
+  assert.equal(dated.length, 45);
+  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 111);
   for (const s of dated) assert.equal(s.verifiedOn, SOURCE_FILE.checkedOn);
 });
 
@@ -173,4 +173,52 @@ test("live data: a page that bans or closes a spot leaves it unconfirmed", () =>
 test("live data: the Jackson Hole permit quote is in the page's own order", () => {
   const s = PROPOSAL_SPOTS_DATA.find((x) => x.id === "jackson-hole-wy-schwabacher-landing")!;
   assert.match(s.permit.fact?.verbatim ?? "", /^In most cases, permits and fees are not required/);
+});
+
+// SPOTS4, 2026-12-24: the 36 non-NPS-batch dated rows were read in context for a couple
+// proposing with a hired photographer. 26 pages did not state what the row claims.
+const byId = (id: string) => PROPOSAL_SPOTS_DATA.find((x) => x.id === id)!;
+
+test("live data: the 26 rows SPOTS4 could not support are unconfirmed with a reason", () => {
+  for (const id of [
+    "boston-ma-public-garden", "cannon-beach-or-ecola-point", "cannon-beach-or-north-head-lighthouse",
+    "charleston-sc-magnolia-plantation-long-white-bridge", "door-county-wi-cave-point-county-park",
+    "door-county-wi-door-bluff-headlands-county-park", "door-county-wi-eagle-tower-peninsula-state-park",
+    "door-county-wi-ellison-bluff-county-park", "finger-lakes-ny-letchworth-middle-falls",
+    "finger-lakes-ny-watkins-glen-gorge", "hood-river-or-crown-point-vista-house",
+    "mackinac-island-mi-arch-rock", "mackinac-island-mi-british-landing", "mackinac-island-mi-fort-holmes",
+    "mackinac-island-mi-sugarloaf-rock", "minneapolis-mn-minnehaha-falls",
+    "new-york-ny-central-park-bethesda-terrace", "new-york-ny-central-park-bow-bridge",
+    "new-york-ny-fort-tryon-heather-garden", "palm-springs-ca-tramway-mountain-station",
+    "portland-or-international-rose-test-garden", "provincetown-ma-herring-cove",
+    "salt-lake-city-ut-bonneville-salt-flats", "santa-barbara-ca-shoreline-park-bluff",
+    "savannah-ga-bonaventure-cemetery", "willamette-valley-or-silver-falls-south-falls",
+  ]) {
+    assert.equal(byId(id).unconfirmed, true, id);
+    assert.equal(byId(id).verifiedOn, undefined, id);
+    assert.match(byId(id).unconfirmedReason ?? "", /^SPOTS4: /, id);
+  }
+});
+
+test("live data: the 10 rows SPOTS4 read and kept stay dated", () => {
+  for (const id of [
+    "berkshires-ma-mount-greylock", "boston-ma-walden-pond", "chattanooga-tn-point-park-lookout-mountain",
+    "new-york-ny-bbp-granite-prospect", "new-york-ny-bbp-pebble-beach", "seattle-wa-kerry-park",
+    "leavenworth-wa-peshastin-pinnacles", "seattle-wa-deception-pass-bridge",
+    "spokane-wa-steptoe-butte", "walla-walla-wa-palouse-falls",
+  ]) {
+    assert.equal(byId(id).verifiedOn, SOURCE_FILE.checkedOn, id);
+  }
+});
+
+// The commercial-use definition does not say a couple's hired photographer needs a permit;
+// the page's paid-staff sentence does.
+test("live data: Washington parks cite the paid-staff sentence for a hired photographer", () => {
+  for (const id of [
+    "leavenworth-wa-peshastin-pinnacles", "seattle-wa-deception-pass-bridge",
+    "spokane-wa-steptoe-butte", "walla-walla-wa-palouse-falls",
+  ]) {
+    const c = byId(id).verifiedSources?.find((x) => x.claim === "permit:with-photographer");
+    assert.match(c?.sentence ?? "", /no more than two paid staff require a permit/i, id);
+  }
 });

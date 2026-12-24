@@ -649,19 +649,9 @@
    "claims": []
   },
   "santa-barbara-ca-shoreline-park-bluff": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
-     "sentence": "The City of Santa Barbara offers a one-stop permitting process with the Parks and Recreation Department acting as the lead in issuing photo and film permits for any location on City property."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
-     "sentence": "The City of Santa Barbara offers a one-stop permitting process with the Parks and Recreation Department acting as the lead in issuing photo and film permits for any location on City property."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page says where photo permits are issued; it does not say a couple with a hired photographer needs one"
   },
   "mendocino-ca-mendocino-headlands": {
    "status": "unconfirmed",
@@ -701,19 +691,9 @@
    "claims": []
   },
   "palm-springs-ca-tramway-mountain-station": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
-     "sentence": "Unauthorized photography, recording, or activities for commercial purposes."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
-     "sentence": "Unauthorized photography, recording, or activities for commercial purposes."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the rules bar unauthorized photography for commercial purposes; they state no rule for a couple with a hired photographer"
   },
   "honolulu-hi-diamond-head-summit": {
    "status": "unconfirmed",
@@ -865,64 +845,34 @@
    "claims": []
   },
   "mackinac-island-mi-fort-holmes": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
-     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   "mackinac-island-mi-british-landing": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
-     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   "mackinac-island-mi-sugarloaf-rock": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
-     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   "door-county-wi-ellison-bluff-county-park": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
-     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   "door-county-wi-door-bluff-headlands-county-park": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
-     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   "door-county-wi-eagle-tower-peninsula-state-park": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://dnr.wisconsin.gov/topic/parks/rules/weddings",
-     "sentence": "If you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the sentence is about small weddings; the same page says a wedding photographer must first get a commercial use permit, which the row does not state"
   },
   "traverse-city-mi-pyramid-point-overlook": {
    "status": "confirmed",
@@ -1003,14 +953,9 @@
    "claims": []
   },
   "mackinac-island-mi-arch-rock": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
-     "sentence": "Arrangements for filming, taping, recording, interviewing or photographing at MSHP must be made several days in advance through the Chief of Marketing."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   "traverse-city-mi-sleeping-bear-lake-michigan-overlook": {
    "status": "confirmed",
@@ -1028,14 +973,9 @@
    ]
   },
   "door-county-wi-cave-point-county-park": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
-     "sentence": "Various parks may be reserved, (but not closed to the public), for weddings, reunions, birthdays, private and company picnics and other events."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   "duluth-mn-split-rock-lighthouse-overlook": {
    "status": "unconfirmed",
@@ -1049,30 +989,10 @@
    ]
   },
   "minneapolis-mn-minnehaha-falls": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
-     "sentence": "Still Photography: It applies to low impact (minimal props and equipment) photo session for personal use by a private individual, these are typically to document a time in your life – not for high-traffic viewing or advertising."
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
-     "sentence": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual"
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
-     "sentence": "Commercial Fees $315 per day and location"
-    },
-    {
-     "claim": "lead-time",
-     "url": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
-     "sentence": "We must receive your application at least 10 days before the intended photo shoot."
-    }
-   ],
-   "fee": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual Commercial Fees $315 per day and location"
+   "status": "unconfirmed",
+   "claims": [],
+   "fee": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual Commercial Fees $315 per day and location",
+   "unconfirmedReason": "SPOTS4: the page says a permit is required for still photo shoots, but the row records the requirement as unknown and cites a definition that states no requirement"
   },
   "fredericksburg-tx-enchanted-rock-summit": {
    "status": "unconfirmed",
@@ -1311,14 +1231,9 @@
    ]
   },
   "boston-ma-public-garden": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
-     "sentence": "unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter"
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the sentence bars unpermitted commercial enterprise; it does not say a couple's proposal with a photographer needs no permit, which the row claims"
   },
   "boston-ma-walden-pond": {
    "status": "confirmed",
@@ -1400,19 +1315,9 @@
    "ban": true
   },
   "provincetown-ma-herring-cove": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
-     "sentence": "A Special Use Permit (SUP) is required for activities that take place on park land or waters and provides a benefit to an individual, group or organization, rather than the public at large, and requires some degree of management from the National Park Service to protect park resources and the public interest."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
-     "sentence": "A Special Use Permit (SUP) is required for activities that take place on park land or waters and provides a benefit to an individual, group or organization, rather than the public at large, and requires some degree of management from the National Park Service to protect park resources and the public interest."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the sentence is the general special-use definition on a page last updated in 2021; it does not clearly state that a proposal with a photographer needs a permit"
   },
   "gatlinburg-tn-kuwohi-observation-tower": {
    "status": "confirmed",
@@ -1731,14 +1636,9 @@
    "claims": []
   },
   "salt-lake-city-ut-bonneville-salt-flats": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.blm.gov/visit/bonneville-salt-flats",
-     "sentence": "The salt flats are used for land speed racing, archery competitions, running races, photography, videography, and scientific research projects. Public wishing to utilize the salt flats for these purposes need a special recreation or film permit from the BLM Salt Lake Field Office."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the sentence says the public using the flats for photography needs a permit, but it does not say whether that covers a couple's proposal, and the row records the requirement as unknown"
   },
   "park-city-ut-jordanelle-hailstone": {
    "status": "unconfirmed",
@@ -1757,24 +1657,14 @@
    ]
   },
   "finger-lakes-ny-watkins-glen-gorge": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
-     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page exempts visitors using cameras for their own personal use; it does not say a hired photographer is exempt"
   },
   "finger-lakes-ny-letchworth-middle-falls": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
-     "sentence": "Generally, Permits are not required for the following: • Visitors using cameras and/or recording devices for their own personal use."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page exempts visitors using cameras for their own personal use; it does not say a hired photographer is exempt"
   },
   "hudson-valley-ny-lake-minnewaska-overlook": {
    "status": "unconfirmed",
@@ -1819,34 +1709,19 @@
    ]
   },
   "new-york-ny-central-park-bow-bridge": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://nyceventpermits.nyc.gov/parks/",
-     "sentence": "We require a permit for any event with more than 20 attendees."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   "new-york-ny-central-park-bethesda-terrace": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://nyceventpermits.nyc.gov/parks/",
-     "sentence": "We require a permit for any event with more than 20 attendees."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   "new-york-ny-fort-tryon-heather-garden": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://nyceventpermits.nyc.gov/parks/",
-     "sentence": "We require a permit for any event with more than 20 attendees."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   "new-york-ny-gantry-plaza": {
    "status": "unconfirmed",
@@ -1876,35 +1751,10 @@
    "claims": []
   },
   "charleston-sc-magnolia-plantation-long-white-bridge": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
-     "sentence": "Contact our sales team at weddings@magnoliaplantation.com to book your proposal or photo shoot today."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
-     "sentence": "Contact our sales team at weddings@magnoliaplantation.com to book your proposal or photo shoot today."
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
-     "sentence": "proposal fee - $315"
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
-     "sentence": "proposal fee - $250 historic walking tour"
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
-     "sentence": "Photo shoot Package - $250"
-    }
-   ],
-   "fee": "Proposal fee - $315; Historic Walking Tour proposal fee - $250; Photo shoot Package - $250"
+   "status": "unconfirmed",
+   "claims": [],
+   "fee": "Proposal fee - $315; Historic Walking Tour proposal fee - $250; Photo shoot Package - $250",
+   "unconfirmedReason": "SPOTS4: the row's fee labels are swapped against the page: the page's plain proposal fee is $250, and $315 is the historic walking tour proposal"
   },
   "savannah-ga-jones-street-squares": {
    "status": "unconfirmed",
@@ -1912,19 +1762,9 @@
    "claims": []
   },
   "savannah-ga-bonaventure-cemetery": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.savannahga.gov/739/Tours-Events",
-     "sentence": "Weddings are allowed in public areas of the cemetery, provided you register with the Cemeteries Event Coordinator. The use of private lots for weddings/photography is allowed only with the written permission of the lot owner."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.savannahga.gov/739/Tours-Events",
-     "sentence": "Weddings are allowed in public areas of the cemetery, provided you register with the Cemeteries Event Coordinator. The use of private lots for weddings/photography is allowed only with the written permission of the lot owner."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the sentence is about weddings; it states no rule for proposals or photographers in public areas"
   },
   "new-orleans-la-city-park": {
    "status": "unconfirmed",
@@ -2019,7 +1859,7 @@
     {
      "claim": "permit:with-photographer",
      "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
-     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+     "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
     },
     {
      "claim": "fee",
@@ -2070,7 +1910,7 @@
     {
      "claim": "permit:with-photographer",
      "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
-     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+     "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
     },
     {
      "claim": "fee",
@@ -2095,7 +1935,7 @@
     {
      "claim": "permit:with-photographer",
      "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
-     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+     "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
     },
     {
      "claim": "fee",
@@ -2120,7 +1960,7 @@
     {
      "claim": "permit:with-photographer",
      "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
-     "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+     "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
     },
     {
      "claim": "fee",
@@ -2135,39 +1975,14 @@
    ]
   },
   "cannon-beach-or-ecola-point": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   "cannon-beach-or-north-head-lighthouse": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
-     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
-     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
-    },
-    {
-     "claim": "fee",
-     "url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
-     "sentence": "The lighthouse overlook is available at a rate of $1,000 per ceremony plus tax, with a one hour limit."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page gives a $1,000 rate per wedding ceremony; it states no permit rule or fee for a proposal or for photos"
   },
   "bend-or-smith-rock": {
    "status": "unconfirmed",
@@ -2181,60 +1996,20 @@
    ]
   },
   "willamette-valley-or-silver-falls-south-falls": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   "portland-or-international-rose-test-garden": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://www.portland.gov/parks/customer-service-center",
-     "sentence": "You will conduct any commercial activity - a service/product for which customers pay, including photography, film/video, classes (including personal training), approved concession of food products and sundries, docking, pedicabs, etc."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://www.portland.gov/parks/customer-service-center",
-     "sentence": "You will conduct any commercial activity - a service/product for which customers pay, including photography, film/video, classes (including personal training), approved concession of food products and sundries, docking, pedicabs, etc."
-    },
-    {
-     "claim": "fee",
-     "url": "https://www.portland.gov/parks/film-video-and-photography-permit",
-     "sentence": "Photo Pass permits cost $85.50 per year."
-    },
-    {
-     "claim": "lead-time",
-     "url": "https://www.portland.gov/parks/film-video-and-photography-permit",
-     "sentence": "Please submit your application at least 5 days prior to the requested date of use."
-    }
-   ],
-   "fee": "Photo Pass permits cost $85.50 per year"
+   "status": "unconfirmed",
+   "claims": [],
+   "fee": "Photo Pass permits cost $85.50 per year",
+   "unconfirmedReason": "SPOTS4: the 5-day notice is in the page's general application section, not the Photo Pass section the fee comes from, and a non-resident surcharge is omitted"
   },
   "hood-river-or-crown-point-vista-house": {
-   "status": "confirmed",
-   "claims": [
-    {
-     "claim": "permit:solo",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    },
-    {
-     "claim": "permit:with-photographer",
-     "url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
-     "sentence": "Different parks may have unique rules, require special use permits, or guidelines—particularly for commercial photography. Please check the information provided by individual parks before you arrive."
-    }
-   ]
+   "status": "unconfirmed",
+   "claims": [],
+   "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   "eugene-or-heceta-head-lighthouse": {
    "status": "unconfirmed",
