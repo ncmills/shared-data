@@ -68,6 +68,14 @@ export interface SourcedFact {
   sourceUrl: string;
 }
 
+/** One claim a spot makes, and the official sentence that states it (verifiedSources). */
+export interface VerifiedSource {
+  /** e.g. "permit:solo", "permit:with-photographer", "fee", "lead-time", "not-proposable". */
+  claim: string;
+  url: string;
+  sentence: string;
+}
+
 export interface ProposalPermit {
   /** "unknown" is a real, expected answer and must stay distinguishable from false. */
   required: boolean | "unknown";
@@ -170,6 +178,27 @@ export interface ProposalSpot {
    */
   lat?: number;
   lng?: number;
+  /**
+   * YYYY-MM-DD. The day THIS row's quotes were last re-read on the source page
+   * (scripts/recheck-proposal-spots.py, then a hand re-read for any row that did
+   * not match). Optional: absent means "as of the batch date", never "today".
+   * Set only for a row that was actually re-read; never moved for one that was not.
+   */
+  verifiedOn?: string;
+  /**
+   * One entry per claim the spot makes, each the official page and the sentence on
+   * it that states the claim, as found on `verifiedOn`. Present with `verifiedOn`,
+   * never with `unconfirmed`. See src/proposal-spot-sources.ts.
+   */
+  verifiedSources?: VerifiedSource[];
+  /**
+   * True when the spot could not be confirmed on `verifiedOn`'s check (a claim not
+   * on the page, a refused page, or a ban). The app must show "ask the park" for
+   * the permit, fee and lead time. Never set together with `verifiedOn`.
+   */
+  unconfirmed?: boolean;
+  /** Why the spot is unconfirmed. Required with `unconfirmed: true`. */
+  unconfirmedReason?: string;
   /** Minimum advance notice in days, only where the authority publishes one. */
   leadTimeDays?: number;
   /** Published fee, verbatim from the authority. Never estimated. */

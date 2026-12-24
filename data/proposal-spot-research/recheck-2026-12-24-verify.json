@@ -1,0 +1,3169 @@
+{
+  "checked_on": "2026-12-24",
+  "rows_checked": 135,
+  "counts": {
+    "MATCH": 100,
+    "CHANGED": 6,
+    "UNREACHABLE": 19,
+    "NO-QUOTE": 10
+  },
+  "rows": [
+    {
+      "id": "carmel-ca-mcway-falls-overlook",
+      "tier": "amber",
+      "address": "https://www.parks.ca.gov/?page_id=29887",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "bc86c872466968afa5761bc647252aeb6ec82c3d1334a1ce2186f3f5c8fb3c31",
+      "final_url": "https://www.parks.ca.gov/?page_id=29887",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.parks.ca.gov/?page_id=29887",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "carmel-ca-garrapata-soberanes-point",
+      "tier": "amber",
+      "address": "https://www.parks.ca.gov/?page_id=25997",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "3ca9df155463b49722905a2f2202a06980ffc669796d78b71c132246cef3991d",
+      "final_url": "https://www.parks.ca.gov/?page_id=25997",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.parks.ca.gov/?page_id=25997",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "san-diego-ca-torrey-pines-razor-point",
+      "tier": "amber",
+      "address": "https://www.parks.ca.gov/?page_id=25997",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "3ca9df155463b49722905a2f2202a06980ffc669796d78b71c132246cef3991d",
+      "final_url": "https://www.parks.ca.gov/?page_id=25997",
+      "reason": "crowdWindow: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.parks.ca.gov/?page_id=25997",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.parks.ca.gov/torreypines",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        }
+      ]
+    },
+    {
+      "id": "san-diego-ca-sunset-cliffs-luscomb-point",
+      "tier": "amber",
+      "address": "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "132f7ddb94e5725ae640346d445c927b5bed8e448cf975dd02fea85ea88794f5",
+      "final_url": "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.sandiego.gov/park-and-recreation/parks/regional/shoreline/sunset",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "san-francisco-ca-palace-of-fine-arts",
+      "tier": "amber",
+      "address": "https://sfrecpark.org/428/Film-Video-and-Photo",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e91b5708ccdee375c5081a3d369cab15b26568664b9a9c1ae6a6fab12b34f0ae",
+      "final_url": "https://recpark.sf.gov/428/Film-Video-and-Photo",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://sfrecpark.org/428/Film-Video-and-Photo",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://sfrecpark.org/facilities/facility/details/Palace-of-Fine-Arts-256",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "san-francisco-ca-shakespeare-garden",
+      "tier": "amber",
+      "address": "https://sfrecpark.org/428/Film-Video-and-Photo",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e91b5708ccdee375c5081a3d369cab15b26568664b9a9c1ae6a6fab12b34f0ae",
+      "final_url": "https://recpark.sf.gov/428/Film-Video-and-Photo",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://sfrecpark.org/428/Film-Video-and-Photo",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://sfrecpark.org/DocumentCenter/View/3966/Rules-and-Regulations-PDF",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "los-angeles-ca-griffith-observatory",
+      "tier": "amber",
+      "address": "https://griffithobservatory.lacity.gov/about/filming/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b734f094fefb7cefc0ae72d1ff5cc8e8e504aac0d1a1686b6213152579f55ccd",
+      "final_url": "https://griffithobservatory.lacity.gov/about/filming/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://griffithobservatory.lacity.gov/about/filming/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://griffithobservatory.lacity.gov/about/filming/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://griffithobservatory.lacity.gov/about/filming/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "santa-barbara-ca-shoreline-park-bluff",
+      "tier": "amber",
+      "address": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "9d07ed78e101a897897a5e9f4c3941f660b6aaf9a107b00e3c4410b14aee9d7b",
+      "final_url": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://sbparksandrec.santabarbaraca.gov/photo-and-film-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://sbparksandrec.santabarbaraca.gov/parks/shoreline-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mendocino-ca-mendocino-headlands",
+      "tier": "amber",
+      "address": "https://www.parks.ca.gov/?page_id=25997",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "3ca9df155463b49722905a2f2202a06980ffc669796d78b71c132246cef3991d",
+      "final_url": "https://www.parks.ca.gov/?page_id=25997",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.parks.ca.gov/?page_id=25997",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.parks.ca.gov/?page_id=442",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mendocino-ca-point-cabrillo-light",
+      "tier": "amber",
+      "address": "https://www.parks.ca.gov/?page_id=25997",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "3ca9df155463b49722905a2f2202a06980ffc669796d78b71c132246cef3991d",
+      "final_url": "https://www.parks.ca.gov/?page_id=25997",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.parks.ca.gov/?page_id=25997",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.parks.ca.gov/?page_id=22276",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.parks.ca.gov/?page_id=22276",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "sonoma-ca-sonoma-overlook-trail",
+      "tier": "amber",
+      "address": "https://www.sonomacity.org/park-rules/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "c4a80844b844219091d404dba398fdc0acb6b00c69138a7445faf1031f54253c",
+      "final_url": "https://www.sonomacity.org/park-rules/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.sonomacity.org/park-rules/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.sonomacity.org/contacts/sonoma-overlook-trail/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.sonomacity.org/contacts/sonoma-overlook-trail/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "palm-springs-ca-tramway-mountain-station",
+      "tier": "amber",
+      "address": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
+      "http_status": 520,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 520",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://pstramway.com/wp-content/uploads/2025/04/2025.03.23-Palm-Springs-Aerial-Tramway-Rules-Regulations-and-Policies.pdf",
+          "http_status": 520,
+          "result": "UNREACHABLE",
+          "reason": "http 520"
+        }
+      ]
+    },
+    {
+      "id": "honolulu-hi-diamond-head-summit",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "honolulu-hi-nuuanu-pali-lookout",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://dlnr.hawaii.gov/dsp/parks/oahu/nuuanu-pali-state-wayside/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "honolulu-hi-manoa-falls-trail",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "oahu-hi-makapuu-point-lighthouse-trail",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "oahu-hi-lanikai-pillbox-kaiwa-ridge",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://dlnr.hawaii.gov/blog/2018/03/16/nr18-036/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "oahu-hi-kualoa-regional-park",
+      "tier": "amber",
+      "address": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "bb0a15c71ff4ce91a86574779df56fab54e18dca3d43c7ed7be4a8cde1763bc4",
+      "final_url": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.honolulu.gov/dpr/wp-content/uploads/sites/34/2024/04/COMMERCIAL-FILMING-PART-VI.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "oahu-hi-byodo-in-temple",
+      "tier": "amber",
+      "address": "https://byodo-in.com/visit/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "6d2f1d16bb3638e4dec80058547c147c61eb69a7ea9bbe2cffef6ee03f7ca31d",
+      "final_url": "https://byodo-in.com/visit/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://byodo-in.com/visit/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://byodo-in.com/visit/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "maui-hi-waianapanapa-black-sand-beach",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "maui-hi-iao-valley-needle-lookout",
+      "tier": "amber",
+      "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e0b3c0fb09908206330b18bb20e30f2d4b02773eceecfe7c4e083d343fc949c4",
+      "final_url": "https://filmoffice.hawaii.gov/permit-procedures/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://filmoffice.hawaii.gov/permit-procedures/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "maui-hi-hookipa-lookout",
+      "tier": "amber",
+      "address": "https://www.mauicounty.gov/DocumentCenter/View/12482/Maui-County-Film-Permit-Application-Handbook",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mauicounty.gov/DocumentCenter/View/12482/Maui-County-Film-Permit-Application-Handbook",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "mackinac-island-mi-fort-holmes",
+      "tier": "amber",
+      "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e43a564927d0f342f42c47bf902c67fb3992f79708670b9a6721ee6fd204804d",
+      "final_url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mackinac-island-mi-british-landing",
+      "tier": "amber",
+      "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e43a564927d0f342f42c47bf902c67fb3992f79708670b9a6721ee6fd204804d",
+      "final_url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mackinac-island-mi-sugarloaf-rock",
+      "tier": "amber",
+      "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e43a564927d0f342f42c47bf902c67fb3992f79708670b9a6721ee6fd204804d",
+      "final_url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "door-county-wi-ellison-bluff-county-park",
+      "tier": "amber",
+      "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b96f93fd6cb0e8acbc157c31f63620b72d0503528389775297cff1400413cd55",
+      "final_url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "door-county-wi-door-bluff-headlands-county-park",
+      "tier": "amber",
+      "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b96f93fd6cb0e8acbc157c31f63620b72d0503528389775297cff1400413cd55",
+      "final_url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.co.door.wi.gov/551/Door-Bluff-Headlands-County-Park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "door-county-wi-eagle-tower-peninsula-state-park",
+      "tier": "amber",
+      "address": "https://dnr.wisconsin.gov/topic/parks/rules/weddings",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "f9a2b9c0303b312bbb2cb118de231ca7375ecc3354401c2a65b06269e61412f6",
+      "final_url": "https://dnr.wisconsin.gov/topic/parks/rules/weddings",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://dnr.wisconsin.gov/topic/parks/rules/weddings",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "traverse-city-mi-pyramid-point-overlook",
+      "tier": "amber",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "traverse-city-mi-mission-point-lighthouse-park",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "traverse-city-mi-clinch-park",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "chicago-il-promontory-point",
+      "tier": "green",
+      "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4def653ebf42567c9e508c70b368f2f709229f44b4043ad2c9a5dd8eecdc539c",
+      "final_url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "chicago-il-lincoln-park-conservatory",
+      "tier": "green",
+      "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4def653ebf42567c9e508c70b368f2f709229f44b4043ad2c9a5dd8eecdc539c",
+      "final_url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "chicago-il-museum-campus-skyline-view",
+      "tier": "green",
+      "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4def653ebf42567c9e508c70b368f2f709229f44b4043ad2c9a5dd8eecdc539c",
+      "final_url": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.chicagoparkdistrict.com/filming-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "chicago-il-chicago-riverwalk",
+      "tier": "amber",
+      "address": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "d7484b15b1fcada746bd184c7f13af6928014582cbb939ce3ce609f3b5cc5b19",
+      "final_url": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mackinac-island-mi-arch-rock",
+      "tier": "amber",
+      "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "e43a564927d0f342f42c47bf902c67fb3992f79708670b9a6721ee6fd204804d",
+      "final_url": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "traverse-city-mi-sleeping-bear-lake-michigan-overlook",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "door-county-wi-cave-point-county-park",
+      "tier": "amber",
+      "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b96f93fd6cb0e8acbc157c31f63620b72d0503528389775297cff1400413cd55",
+      "final_url": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.co.door.wi.gov/554/Cave-Point-County-Park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.co.door.wi.gov/766/Door-County-Park-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "duluth-mn-split-rock-lighthouse-overlook",
+      "tier": "amber",
+      "address": "https://www.dnr.state.mn.us/state_parks/rules.html",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4e5ef683b6d2d9dadf352524368afb451275bb27b64a633f80adf5867795c2f2",
+      "final_url": "https://www.dnr.state.mn.us/state-parks/rules.html",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.dnr.state.mn.us/state_parks/rules.html",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "minneapolis-mn-minnehaha-falls",
+      "tier": "amber",
+      "address": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "bfb3d915cb8ec4cb14f47a5f2ed55527853a62539eb4fa1ac632bdd7d6835607",
+      "final_url": "https://www.minneapolisparks.org/rentals-permits/photography__filming_permits/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.minneapolisparks.org/permits/photography__filming_permits/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "fredericksburg-tx-enchanted-rock-summit",
+      "tier": "amber",
+      "address": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b8c271610b1115b8e3d931cac50376714b3cd8527c1378338286204459c52ba2",
+      "final_url": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://tpwd.texas.gov/state-parks/park-information/park-requests-application",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://tpwd.texas.gov/state-parks/park-reservation-information/day-pass-faqs",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "austin-tx-hamilton-pool-preserve",
+      "tier": "amber",
+      "address": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "7df7a7b4a34586eda287ac7bf712262b48132185ac5bf23f096bfa8a1d57c3b8",
+      "final_url": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "austin-tx-mount-bonnell",
+      "tier": "amber",
+      "address": "https://www.austintexas.gov/parks/special-events-policies-and-procedures",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "ba45b1732aea7dac131a93b29e3ff19e79e5f9a067127ff37cd00142c841c53b",
+      "final_url": "https://www.austintexas.gov/parks/special-events-policies-and-procedures",
+      "reason": "permit.fact: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.austintexas.gov/parks/special-events-policies-and-procedures",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        }
+      ]
+    },
+    {
+      "id": "st-louis-mo-garden-of-the-gods-observation-trail",
+      "tier": "amber",
+      "address": "https://www.fs.usda.gov/working-with-us/contracts-commercial-permits/filming",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "57431becea54d2517ff0f17e44f44cacd5823bd10262a9c4736e8baf1e621ab5",
+      "final_url": "https://www.fs.usda.gov/working-with-us/contracts-commercial-permits/filming",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.fs.usda.gov/working-with-us/contracts-commercial-permits/filming",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "colorado-springs-co-garden-of-the-gods",
+      "tier": "amber",
+      "address": "https://coloradosprings.gov/parks/page/weddings-parks",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4bc395e140f2b9c0cec931e272986dbc33cee3a660a47f84c5797fbce352b8a4",
+      "final_url": "https://coloradosprings.gov/parks/page/weddings-parks",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://coloradosprings.gov/parks/page/weddings-parks",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://coloradosprings.gov/parks/page/weddings-parks",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "glenwood-springs-co-hanging-lake",
+      "tier": "amber",
+      "address": "https://www.fs.usda.gov/r02/whiteriver/recreation/hanging-lake",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "dcc24e4e4aafab74dcd38adff12086db0964730f5b1a9c1b169ecad166947e98",
+      "final_url": "https://www.fs.usda.gov/r02/whiteriver/recreation/hanging-lake",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.fs.usda.gov/r02/whiteriver/recreation/hanging-lake",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "telluride-co-bridal-veil-falls",
+      "tier": "amber",
+      "address": "https://www.sanmiguelcountyco.gov/293/Trails",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "1f4c08ffcb83779c6068c97af7785cc19a0c771fb8f509f8c3f5891bb86e1de3",
+      "final_url": "https://www.sanmiguelcountyco.gov/293/Trails",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.sanmiguelcountyco.gov/293/Trails",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "denver-co-dream-lake-rmnp",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.nps.gov/romo/planyourvisit/exploring-the-bear-lake-road-corridor.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "whitefish-mt-hidden-lake-overlook",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "santa-fe-nm-kasha-katuwe-tent-rocks",
+      "tier": "amber",
+      "address": "https://www.blm.gov/visit/kktr",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "5e224066b60cc4c59dcb7aecf11c438697a0cca3e41ed4a0468c898707dcc342",
+      "final_url": "https://www.blm.gov/visit/kktr",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.blm.gov/visit/kktr",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "taos-nm-rio-grande-gorge-bridge",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "sedona-az-bell-rock",
+      "tier": "amber",
+      "address": "https://www.fs.usda.gov/r03/coconino/permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "a22b5ae8d243f2165bea77c038be7cf1b9549f5c1f9680010e40d73d6cd1d09a",
+      "final_url": "https://www.fs.usda.gov/r03/coconino/permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.fs.usda.gov/r03/coconino/permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "flagstaff-az-havasu-falls",
+      "tier": "amber",
+      "address": "https://www.havasupaireservations.com/faq",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "d4b46ea4cf593d0a2ae07e8f64f56107145d704fa22714ed867ab10307bbae8f",
+      "final_url": "https://havasupaireservations.com/faqs/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.havasupaireservations.com/faq",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "tucson-az-signal-hill-saguaro",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "sun-valley-id-redfish-lake-north-shore",
+      "tier": "amber",
+      "address": "https://www.fs.usda.gov/r04/sawtooth/permits/special-and-commercial-uses",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "567aa94e1bbebb7152d19c33db5bcf3dd1169847946d8cf25fdb3d66678baa14",
+      "final_url": "https://www.fs.usda.gov/r04/sawtooth/permits/special-and-commercial-uses",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.fs.usda.gov/r04/sawtooth/permits/special-and-commercial-uses",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "phoenix-az-papago-hole-in-the-rock",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "phoenix-az-camelback-echo-canyon",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "portland-me-portland-head-light",
+      "tier": "amber",
+      "address": "https://www.capecommunityservices.org/wedding-ceremonies/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "37b8c1ea1bd0f96eb70f0c120298a8c48a1c011ff3269f4d9d39e04a400c71ed",
+      "final_url": "https://www.capecommunityservices.org/wedding-ceremonies/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.capecommunityservices.org/wedding-ceremonies/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.capecommunityservices.org/wp-content/uploads/2024/12/FWP-Policies-Proper-Use.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.capecommunityservices.org/wp-content/uploads/2021/07/Ceremony-Rules-and-Regulations.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "portland-me-two-lights-state-park",
+      "tier": "amber",
+      "address": "https://www.maine.gov/dacf/parks/camping/pdf/group_shelters_brochure.pdf",
+      "http_status": 202,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": "https://www.maine.gov/dacf/parks/camping/pdf/group_shelters_brochure.pdf",
+      "reason": "permit.fact: pdf: pdftotext exit 1; privacy: pdf: pdftotext exit 1",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.maine.gov/dacf/parks/camping/pdf/group_shelters_brochure.pdf",
+          "http_status": 202,
+          "result": "UNREACHABLE",
+          "reason": "pdf: pdftotext exit 1"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://apps.web.maine.gov/cgi-bin/online/doc/parksearch/details.pl?park_id=28",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.maine.gov/dacf/parks/camping/pdf/group_shelters_brochure.pdf",
+          "http_status": 202,
+          "result": "UNREACHABLE",
+          "reason": "pdf: pdftotext exit 1"
+        }
+      ]
+    },
+    {
+      "id": "north-conway-nh-artists-bluff",
+      "tier": "amber",
+      "address": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "11bef4cea845405fd5286e5fefe4c8eb9e223ac5c32a71e5bb1f979312b1582d",
+      "final_url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.nhstateparks.org/about-nh-parks/press-releases/new-hampshire-state-parks-announces-foliage-traffi",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "north-conway-nh-mount-washington-summit",
+      "tier": "amber",
+      "address": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "11bef4cea845405fd5286e5fefe4c8eb9e223ac5c32a71e5bb1f979312b1582d",
+      "final_url": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+      "reason": "crowdWindow: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nhstateparks.org/fees-reservations/rentals/special-use-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.nhstateparks.org/find-parks-trails/mt-washington-state-park",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        }
+      ]
+    },
+    {
+      "id": "stowe-vt-sterling-pond",
+      "tier": "amber",
+      "address": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "539314648f404d382990fad86f84346af0683197fa8ee369a1c0eedcd082f875",
+      "final_url": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "killington-vt-quechee-gorge",
+      "tier": "amber",
+      "address": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "539314648f404d382990fad86f84346af0683197fa8ee369a1c0eedcd082f875",
+      "final_url": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://fpr.vermont.gov/state_lands/leases-licenses-and-special-use-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://vtstateparks.com/quechee.html",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://vtstateparks.com/quechee.html",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "boston-ma-public-garden",
+      "tier": "amber",
+      "address": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "924bbbdd3792e23beebc05c79ae291251e71b52e7ed1d86101bd1816aef9acb7",
+      "final_url": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.boston.gov/parks/public-garden",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "boston-ma-walden-pond",
+      "tier": "amber",
+      "address": "https://www.mass.gov/info-details/weddings-at-state-parks",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mass.gov/info-details/weddings-at-state-parks",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.mass.gov/locations/walden-pond-state-reservation",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "berkshires-ma-mount-greylock",
+      "tier": "amber",
+      "address": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.mass.gov/locations/mount-greylock-state-reservation",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "newport-ri-cliff-walk",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "newport-ri-brenton-point",
+      "tier": "amber",
+      "address": "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "c7e9c6e712ca90e278e9097c79276a1c80c48231acd0ec5eefb6f45c8830afaf",
+      "final_url": "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://riparks.ri.gov/events-rentals/special-use-policy-and-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://riparks.ri.gov/parks/brenton-point-state-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "mystic-ct-gillette-castle",
+      "tier": "amber",
+      "address": "https://portal.ct.gov/deep/state-parks/parks/gillette-castle-state-park/weddings",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "a030f80f6a10cf223d400787b5c8b9f239ab4ec67c5212caaa728886eb959c56",
+      "final_url": "https://portal.ct.gov/deep/state-parks/parks/gillette-castle-state-park/weddings",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://portal.ct.gov/deep/state-parks/parks/gillette-castle-state-park/weddings",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://portal.ct.gov/deep/state-parks/parks/gillette-castle-state-park/weddings",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://portal.ct.gov/deep/state-parks/parks/gillette-castle-state-park/weddings",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "provincetown-ma-herring-cove",
+      "tier": "amber",
+      "address": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "7b1ccae0988271b8fa4cd099f50282ae456dd34ae2e7f174fa302d96c49cdab2",
+      "final_url": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/caco/planyourvisit/special-use-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "gatlinburg-tn-kuwohi-observation-tower",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "bozeman-mt-lake-butte-overlook",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "bozeman-mt-artist-point",
+      "tier": "red",
+      "address": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4ecf843a3de425c5fc0ae2331207769297964e16e46c0c35510f434ea9e3d5b8",
+      "final_url": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "crowdWindow",
+          "address": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "disputed[0]",
+          "address": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "seattle-wa-hurricane-ridge",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "seattle-wa-reflection-lakes",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "bend-or-watchman-overlook",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-zabriskie-point",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-zion-canyon-junction-bridge",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-bryce-sunset-point",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "black-hills-sd-pinnacles-overlook",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "washington-dc-hawksbill-summit",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "san-francisco-ca-tunnel-view",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "cleveland-oh-brandywine-falls",
+      "tier": "green",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "key-west-fl-fort-jefferson",
+      "tier": "red",
+      "address": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "77c3adb97df46eccbe6211ad56832d5065e0c2784d47ace995f35cd59ef84ad8",
+      "final_url": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "disputed[0]",
+          "address": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "stateline-nv-sand-harbor-boulders",
+      "tier": "green",
+      "address": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "fa375dc327b68a2ec6bfaccb1a6e574defe13b4853ff0e4f854fc0658fc65924",
+      "final_url": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "stateline-nv-spooner-lake",
+      "tier": "amber",
+      "address": "https://parks.nv.gov/fees/photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "74613e93909dbec27aa7a88eea93f8040cc41f715f03b4d9fc198a35e4dbc71a",
+      "final_url": "https://parks.nv.gov/fees/photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.nv.gov/fees/photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-valley-of-fire-white-domes",
+      "tier": "amber",
+      "address": "https://parks.nv.gov/fees/photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "74613e93909dbec27aa7a88eea93f8040cc41f715f03b4d9fc198a35e4dbc71a",
+      "final_url": "https://parks.nv.gov/fees/photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.nv.gov/fees/photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.nv.gov/parks/valley-of-fire",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-spring-mountain-ranch",
+      "tier": "amber",
+      "address": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "6df4878473a93265293dab90ae24351dd1437a73c9344a6f00fc7027d5580e1d",
+      "final_url": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.nv.gov/uploads/documents/2025_SMRSP_photo_application.pdf",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-cathedral-gorge-moon-caves",
+      "tier": "amber",
+      "address": "https://parks.nv.gov/fees/photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "74613e93909dbec27aa7a88eea93f8040cc41f715f03b4d9fc198a35e4dbc71a",
+      "final_url": "https://parks.nv.gov/fees/photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.nv.gov/fees/photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "las-vegas-nv-snow-canyon-overlook",
+      "tier": "green",
+      "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2026/02/Professional-Photography-in-Snow-Canyon-2026.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; privacy: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2026/02/Professional-Photography-in-Snow-Canyon-2026.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2026/02/Professional-Photography-in-Snow-Canyon-2026.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "moab-ut-dead-horse-point",
+      "tier": "amber",
+      "address": "https://stateparks.utah.gov/parks/dead-horse/special-use-permits/",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.utah.gov/parks/dead-horse/special-use-permits/",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "moab-ut-goblin-valley",
+      "tier": "amber",
+      "address": "https://stateparks.utah.gov/resources/special-event-policy-and-process/",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.utah.gov/resources/special-event-policy-and-process/",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "salt-lake-city-ut-antelope-island-buffalo-point",
+      "tier": "green",
+      "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2023/03/Photography-Pass-Terms-and-Conditions.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403; privacy: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2023/03/Photography-Pass-Terms-and-Conditions.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2023/03/Photography-Pass-Terms-and-Conditions.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.utah.gov/wp-content/uploads/sites/13/2023/03/Photography-Pass-Terms-and-Conditions.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "salt-lake-city-ut-bonneville-salt-flats",
+      "tier": "amber",
+      "address": "https://www.blm.gov/visit/bonneville-salt-flats",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "b38b158ef59595653257a3789e176f33d45fd827a3ceada143dbbb313fb1f6fb",
+      "final_url": "https://www.blm.gov/visit/bonneville-salt-flats",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.blm.gov/visit/bonneville-salt-flats",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.blm.gov/visit/bonneville-salt-flats",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "park-city-ut-jordanelle-hailstone",
+      "tier": "amber",
+      "address": "https://stateparks.utah.gov/resources/special-event-policy-and-process/",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.utah.gov/resources/special-event-policy-and-process/",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "niagara-falls-ny-prospect-point",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/niagara-falls-state-park",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "finger-lakes-ny-watkins-glen-gorge",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/watkins-glen-state-park",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "finger-lakes-ny-letchworth-middle-falls",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "hudson-valley-ny-lake-minnewaska-overlook",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/minnewaska-state-park-preserve",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "hudson-valley-ny-breakneck-ridge",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/hudson-highlands-state-park-preserve",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "montauk-ny-montauk-point",
+      "tier": "red",
+      "address": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "crowdWindow: http 403; disputed[0]: http 403; disputed[1]: http 403; disputed[2]: http 403",
+      "facts": [
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/montauk-point-state-park",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "disputed[0]",
+          "address": "https://parks.ny.gov/sites/default/files/2025-11/Long%20Island%20Permits%20Guide%20-%202026.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "disputed[1]",
+          "address": "https://parks.ny.gov/sites/default/files/2025-11/2026%20PARK%20USE%20APPLICATION%20-%20Fillable%20pdf.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "disputed[2]",
+          "address": "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-bbp-granite-prospect",
+      "tier": "green",
+      "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "3d69a6c3f6f050cdde81d407d19a7ffbe6feca3c9b2e0115a05ca9a40a8f99ab",
+      "final_url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-bbp-pebble-beach",
+      "tier": "green",
+      "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "3d69a6c3f6f050cdde81d407d19a7ffbe6feca3c9b2e0115a05ca9a40a8f99ab",
+      "final_url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-central-park-bow-bridge",
+      "tier": "amber",
+      "address": "https://nyceventpermits.nyc.gov/parks/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "be795ea653552c8ec76acead15edefee9af398954c1652a108e88524d56f6a75",
+      "final_url": "https://nyceventpermits.nyc.gov/parks/Login.aspx?ReturnUrl=%2fparks%2f",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://nyceventpermits.nyc.gov/parks/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nyc.gov/site/mome/permits/when-permit-required.page",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-central-park-bethesda-terrace",
+      "tier": "amber",
+      "address": "https://nyceventpermits.nyc.gov/parks/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "be795ea653552c8ec76acead15edefee9af398954c1652a108e88524d56f6a75",
+      "final_url": "https://nyceventpermits.nyc.gov/parks/Login.aspx?ReturnUrl=%2fparks%2f",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://nyceventpermits.nyc.gov/parks/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nyc.gov/site/mome/permits/when-permit-required.page",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-fort-tryon-heather-garden",
+      "tier": "amber",
+      "address": "https://nyceventpermits.nyc.gov/parks/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "be795ea653552c8ec76acead15edefee9af398954c1652a108e88524d56f6a75",
+      "final_url": "https://nyceventpermits.nyc.gov/parks/Login.aspx?ReturnUrl=%2fparks%2f",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://nyceventpermits.nyc.gov/parks/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nycgovparks.org/parks/fort-tryon-park",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-york-ny-gantry-plaza",
+      "tier": "amber",
+      "address": "https://parks.ny.gov/documents/parks/GantryPlazaFilmPhotoPermits.pdf",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; crowdWindow: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.ny.gov/documents/parks/GantryPlazaFilmPhotoPermits.pdf",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.ny.gov/visit/state-parks/gantry-plaza-state-park",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "charleston-sc-waterfront-park-pineapple-fountain",
+      "tier": "amber",
+      "address": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "ba926df4c8edc449d2e62dc0b69a69f3a6df85241e55ce2249d6775b2afbb221",
+      "final_url": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+      "reason": "permit.fact: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.charleston-sc.gov/362/Reservations-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "charleston-sc-white-point-garden-battery",
+      "tier": "amber",
+      "address": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "ba926df4c8edc449d2e62dc0b69a69f3a6df85241e55ce2249d6775b2afbb221",
+      "final_url": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+      "reason": "permit.fact: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://charleston-sc.gov/3368/Film-and-Photography-Permits",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.charleston-sc.gov/362/Reservations-Rentals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "charleston-sc-magnolia-plantation-long-white-bridge",
+      "tier": "green",
+      "address": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "fb9ec28298e34ccd8cd2ccb916b0b36a4ea894712cfcb149f95636f8f80c5816",
+      "final_url": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.magnoliaplantation.com/photoshoots-and-proposals",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "savannah-ga-jones-street-squares",
+      "tier": "red",
+      "address": "https://www.savannahga.gov/672/Reserve-City-Parks-Squares",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "6080370cf66b4e303f8e27c325d40e7b50b978375837f00e71700f73dc41a510",
+      "final_url": "https://www.savannahga.gov/672/Reserve-City-Parks-Squares",
+      "reason": null,
+      "facts": [
+        {
+          "field": "privacy",
+          "address": "https://www.savannahga.gov/672/Reserve-City-Parks-Squares",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "disputed[0]",
+          "address": "https://www.savannahga.gov/3607/Weddings",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "disputed[1]",
+          "address": "https://www.savannahga.gov/672/Reserve-City-Parks-Squares",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "savannah-ga-bonaventure-cemetery",
+      "tier": "amber",
+      "address": "https://www.savannahga.gov/739/Tours-Events",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "fe3216d3fd0606696dc80736d9cccffda49ff80557491122c9fd75e46c86ad28",
+      "final_url": "https://www.savannahga.gov/739/Tours-Events",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.savannahga.gov/739/Tours-Events",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://www.savannahga.gov/739/Tours-Events",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "new-orleans-la-city-park",
+      "tier": "amber",
+      "address": "https://neworleanscitypark.org/events-permitting/park-permits/",
+      "http_status": 200,
+      "result": "CHANGED",
+      "page_sha256": "08f53a780e493a252c10c0b4db65468799cdfc3d4c798017135b4c17afb7e4e3",
+      "final_url": "https://neworleanscitypark.org/events-permitting/park-permits/",
+      "reason": "permit.fact: quote not found on page; privacy: quote not found on page",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://neworleanscitypark.org/events-permitting/park-permits/",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        },
+        {
+          "field": "privacy",
+          "address": "https://neworleanscitypark.org/events-permitting/park-permits/",
+          "http_status": 200,
+          "result": "CHANGED",
+          "reason": "quote not found on page"
+        }
+      ]
+    },
+    {
+      "id": "new-orleans-la-jackson-square",
+      "tier": "amber",
+      "address": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "0bc8f2a5bb6b6fc4ab043e27150a632efe1e48b9b0950996e31e0434446c5222",
+      "final_url": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "st-augustine-fl-castillo-de-san-marcos",
+      "tier": "amber",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "key-west-fl-mallory-square",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "hilton-head-sc-coligny-beach-park",
+      "tier": "amber",
+      "address": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4d9dfc85b6c031c4e54a76a438f3ddb34995609e4849413978cc8087f2f57643",
+      "final_url": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://hiltonheadislandsc.gov/our_island/beach/beach_wedding_permits.php",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "amelia-island-fl-fort-clinch",
+      "tier": "amber",
+      "address": "https://www.floridastateparks.org/plan-your-visit/faqs",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403; privacy: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.floridastateparks.org/plan-your-visit/faqs",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.floridastateparks.org/plan-your-visit/faqs",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "gatlinburg-tn-cades-cove-wildlife-overlook",
+      "tier": "amber",
+      "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "136be01cb37677aadac1141e2f1cbd8e65bb8974809f6dff2bccffc793d8d4c0",
+      "final_url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nps.gov/grsm/planyourvisit/wedding-information.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "chattanooga-tn-point-park-lookout-mountain",
+      "tier": "amber",
+      "address": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "24199c23cc9741091df1e60a31a10442b54811912a043590c32082b3cd018946",
+      "final_url": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "seattle-wa-deception-pass-bridge",
+      "tier": "amber",
+      "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "ae74bfbd48b10cf7e1dd71a76c7259afc9fad56a554af0458be5d1df39c38591",
+      "final_url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.wa.gov/about/news-center/field-guide-blog/park-weddings-six-things-consider",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "seattle-wa-kerry-park",
+      "tier": "amber",
+      "address": "https://www.seattle.gov/parks/reserve/photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "41c46bc8a725c7cfe8f592304f7ff9a50aac69c2bc20da33be39589fc5c60cd1",
+      "final_url": "https://www.seattle.gov/parks/reserve/photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.seattle.gov/parks/reserve/photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "leavenworth-wa-peshastin-pinnacles",
+      "tier": "amber",
+      "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "ae74bfbd48b10cf7e1dd71a76c7259afc9fad56a554af0458be5d1df39c38591",
+      "final_url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.wa.gov/about/news-center/field-guide-blog/park-weddings-six-things-consider",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "walla-walla-wa-palouse-falls",
+      "tier": "amber",
+      "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "ae74bfbd48b10cf7e1dd71a76c7259afc9fad56a554af0458be5d1df39c38591",
+      "final_url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://parks.wa.gov/about/news-center/field-guide-blog/make-your-trip-palouse-falls-unforgettable",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "spokane-wa-steptoe-butte",
+      "tier": "amber",
+      "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "ae74bfbd48b10cf7e1dd71a76c7259afc9fad56a554af0458be5d1df39c38591",
+      "final_url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.wa.gov/about/news-center/field-guide-blog/park-weddings-six-things-consider",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "cannon-beach-or-ecola-point",
+      "tier": "amber",
+      "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4fe2fed89a1e4be034e6add52ca86961b4e6605b96c46b4f0b83d2c95bdbec6e",
+      "final_url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "cannon-beach-or-north-head-lighthouse",
+      "tier": "amber",
+      "address": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "c958c504ce13d887f8cd108e3c78522d0236e862562095db463c7df22fbbd6c0",
+      "final_url": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://parks.wa.gov/find-park/state-parks/cape-disappointment-state-park/north-head-lighthouse-wedding-day-use-site",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://parks.wa.gov/about/news-center/field-guide-blog/park-weddings-six-things-consider",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "bend-or-smith-rock",
+      "tier": "green",
+      "address": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=36",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "db5671f1c08d9f55ddf5ede83b6d025f895ccd069e9e72b599016ce401281748",
+      "final_url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=36",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=36",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "willamette-valley-or-silver-falls-south-falls",
+      "tier": "amber",
+      "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4fe2fed89a1e4be034e6add52ca86961b4e6605b96c46b4f0b83d2c95bdbec6e",
+      "final_url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "portland-or-international-rose-test-garden",
+      "tier": "amber",
+      "address": "https://www.portland.gov/parks/customer-service-center",
+      "http_status": 403,
+      "result": "UNREACHABLE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "permit.fact: http 403",
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://www.portland.gov/parks/customer-service-center",
+          "http_status": 403,
+          "result": "UNREACHABLE",
+          "reason": "http 403"
+        }
+      ]
+    },
+    {
+      "id": "hood-river-or-crown-point-vista-house",
+      "tier": "amber",
+      "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "4fe2fed89a1e4be034e6add52ca86961b4e6605b96c46b4f0b83d2c95bdbec6e",
+      "final_url": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "eugene-or-heceta-head-lighthouse",
+      "tier": "amber",
+      "address": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
+      "http_status": 200,
+      "result": "MATCH",
+      "page_sha256": "fd1694d42de87aab1ab9dcf3ebdca197aa35b42c376c7c22ca5e0b16ceeca2e1",
+      "final_url": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
+      "reason": null,
+      "facts": [
+        {
+          "field": "permit.fact",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=park.profile&parkId=86",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "crowdWindow",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        },
+        {
+          "field": "privacy",
+          "address": "https://stateparks.oregon.gov/index.cfm?do=v.page&id=132",
+          "http_status": 200,
+          "result": "MATCH",
+          "reason": null
+        }
+      ]
+    },
+    {
+      "id": "lake-placid-ny-whiteface-summit",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "lake-placid-ny-heart-lake",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    },
+    {
+      "id": "lake-placid-ny-john-brown-farm",
+      "tier": "red",
+      "address": null,
+      "http_status": null,
+      "result": "NO-QUOTE",
+      "page_sha256": null,
+      "final_url": null,
+      "reason": "no sourced quote",
+      "facts": []
+    }
+  ]
+}

@@ -1,0 +1,155 @@
+{
+ "date": "2026-12-24",
+ "verdicts": [
+  {
+   "id": "asheville-nc-craggy-gardens",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bar-harbor-me-cadillac-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bar-harbor-me-jordan-pond",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bend-or-watchman-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "black-hills-sd-pinnacles-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "bozeman-mt-lake-butte-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "carmel-ca-point-lobos",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "cleveland-oh-brandywine-falls",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "denver-co-dream-lake-rmnp",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "flagstaff-az-hopi-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "gatlinburg-tn-kuwohi-observation-tower",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "jackson-hole-wy-oxbow-bend",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "jackson-hole-wy-schwabacher-landing",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "lake-tahoe-ca-emerald-bay",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-bryce-sunset-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-zabriskie-point",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "las-vegas-nv-zion-canyon-junction-bridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "maui-hi-haleakala-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "moab-ut-delicate-arch",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "moab-ut-mesa-arch",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "new-york-ny-conservatory-garden",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "outer-banks-nc-cape-hatteras",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "san-francisco-ca-battery-spencer",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-hurricane-ridge",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "seattle-wa-reflection-lakes",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "tucson-az-signal-hill-saguaro",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "washington-dc-hawksbill-summit",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "washington-dc-tidal-basin",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "whitefish-mt-hidden-lake-overlook",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  },
+  {
+   "id": "whitefish-mt-wild-goose-island",
+   "verdict": "CONFIRMED",
+   "reasons": []
+  }
+ ]
+}

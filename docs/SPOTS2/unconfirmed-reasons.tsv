@@ -1,0 +1,157 @@
+id	status	reasons
+amelia-island-fl-fort-clinch	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)
+asheville-nc-craggy-gardens	confirmed	
+aspen-co-maroon-bells	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)
+austin-tx-hamilton-pool-preserve	unconfirmed	fee: the fee is a reservation and entrance fee, not a permit fee
+austin-tx-mount-bonnell	unconfirmed	the stored list naming Mount Bonnell is not on the page today; lead time: the page's '4 days or up to 30 days prior' is ambiguous as a minimum
+bar-harbor-me-cadillac-summit	confirmed	
+bar-harbor-me-jordan-pond	confirmed	
+bend-or-smith-rock	unconfirmed	lead time: no lead-time sentence on the page
+bend-or-watchman-overlook	confirmed	
+berkshires-ma-mount-greylock	confirmed	
+black-hills-sd-pinnacles-overlook	confirmed	
+boston-ma-public-garden	confirmed	
+boston-ma-walden-pond	confirmed	
+bozeman-mt-artist-point	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+bozeman-mt-lake-butte-overlook	confirmed	
+cannon-beach-or-ecola-point	confirmed	
+cannon-beach-or-haystack-rock	unconfirmed	the stored permit sentence is not on the page today
+cannon-beach-or-north-head-lighthouse	confirmed	
+carmel-ca-carmel-beach	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+carmel-ca-garrapata-soberanes-point	unconfirmed	lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10
+carmel-ca-mcway-falls-overlook	unconfirmed	BAN: California State Parks page: "Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice."
+carmel-ca-point-lobos	confirmed	
+charleston-sc-magnolia-plantation-long-white-bridge	confirmed	
+charleston-sc-waterfront-park-pineapple-fountain	unconfirmed	'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity
+charleston-sc-white-point-garden-battery	unconfirmed	'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity
+chattanooga-tn-point-park-lookout-mountain	confirmed	
+chicago-il-chicago-riverwalk	confirmed	
+chicago-il-lincoln-park-conservatory	unconfirmed	fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure
+chicago-il-museum-campus-skyline-view	unconfirmed	fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure
+chicago-il-promontory-point	unconfirmed	fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots, and lists wedding photos as 'no fee'; it does not settle the figure
+cleveland-oh-brandywine-falls	confirmed	
+colorado-springs-co-garden-of-the-gods	unconfirmed	fee: the stored wording is not on the page
+denver-co-dream-lake-rmnp	confirmed	
+door-county-wi-cave-point-county-park	confirmed	
+door-county-wi-door-bluff-headlands-county-park	confirmed	
+door-county-wi-eagle-tower-peninsula-state-park	confirmed	
+door-county-wi-ellison-bluff-county-park	confirmed	
+duluth-mn-split-rock-lighthouse-overlook	unconfirmed	fee: the fee is a vehicle permit, not a photography permit
+eugene-or-heceta-head-lighthouse	confirmed	
+finger-lakes-ny-letchworth-middle-falls	confirmed	
+finger-lakes-ny-watkins-glen-gorge	confirmed	
+flagstaff-az-havasu-falls	unconfirmed	fee: the fee is a campground and lodge permit, not a proposal permit
+flagstaff-az-hopi-point	confirmed	
+fredericksburg-tx-enchanted-rock-summit	unconfirmed	lead time: the page says passes can be bought up to 30 days ahead; that is a booking window, not a minimum notice
+gatlinburg-tn-cades-cove-wildlife-overlook	confirmed	
+gatlinburg-tn-kuwohi-observation-tower	confirmed	
+glenwood-springs-co-hanging-lake	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)
+hilton-head-sc-coligny-beach-park	unconfirmed	fee: the 'free of charge' sentence is a wedding-ceremony permit, not a proposal; lead time: the page's 30 days is for wedding ceremonies, not proposals
+honolulu-hi-diamond-head-summit	unconfirmed	fee: the fee is an entry and parking fee, not a permit fee, and is shown as a table; lead time: the page says five BUSINESS days; the row stores 5 calendar days
+honolulu-hi-manoa-falls-trail	unconfirmed	lead time: the page says five BUSINESS days; the row stores 5 calendar days
+honolulu-hi-nuuanu-pali-lookout	unconfirmed	fee: the fee is a parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days
+hood-river-or-crown-point-vista-house	confirmed	
+hood-river-or-multnomah-falls	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)
+hudson-valley-ny-breakneck-ridge	unconfirmed	CLOSED: NY State Parks page: "Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period"
+hudson-valley-ny-lake-minnewaska-overlook	unconfirmed	fee: the fee is a vehicle entry fee, not a permit fee
+jackson-hole-wy-oxbow-bend	confirmed	
+jackson-hole-wy-schwabacher-landing	confirmed	
+key-west-fl-fort-jefferson	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+key-west-fl-mallory-square	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+killington-vt-quechee-gorge	unconfirmed	fee: the day-use fee and no lead-time sentence; lead time: no lead-time sentence on the page
+lake-placid-ny-heart-lake	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+lake-placid-ny-john-brown-farm	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+lake-placid-ny-whiteface-summit	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+lake-tahoe-ca-emerald-bay	confirmed	
+las-vegas-nv-bryce-sunset-point	confirmed	
+las-vegas-nv-cathedral-gorge-moon-caves	unconfirmed	fee: the Class A fee is in a flattened table; the stored wording is not on the page
+las-vegas-nv-snow-canyon-overlook	unconfirmed	permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: the pass fees are on a PDF that refused (HTTP 403); lead time: no lead-time sentence on the page (source refused)
+las-vegas-nv-spring-mountain-ranch	unconfirmed	fee: the Class A fee is in a flattened table; the stored wording is not on the page
+las-vegas-nv-valley-of-fire-white-domes	unconfirmed	fee: the Class A fee is in a flattened table; the stored wording is not on the page
+las-vegas-nv-zabriskie-point	confirmed	
+las-vegas-nv-zion-canyon-junction-bridge	confirmed	
+leavenworth-wa-peshastin-pinnacles	confirmed	
+los-angeles-ca-griffith-observatory	confirmed	
+mackinac-island-mi-arch-rock	confirmed	
+mackinac-island-mi-british-landing	confirmed	
+mackinac-island-mi-fort-holmes	confirmed	
+mackinac-island-mi-sugarloaf-rock	confirmed	
+maui-hi-haleakala-summit	confirmed	
+maui-hi-hookipa-lookout	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)
+maui-hi-iao-valley-needle-lookout	unconfirmed	fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days
+maui-hi-waianapanapa-black-sand-beach	unconfirmed	fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days
+mendocino-ca-mendocino-headlands	unconfirmed	lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10
+mendocino-ca-point-cabrillo-light	unconfirmed	lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10
+minneapolis-mn-minnehaha-falls	confirmed	
+moab-ut-dead-horse-point	unconfirmed	the stored special-use-permit sentence is not on the page today; fee: the page now says 'Permits cost $10 per day'; the stored application-fee wording is gone
+moab-ut-delicate-arch	confirmed	
+moab-ut-goblin-valley	unconfirmed	permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)
+moab-ut-mesa-arch	confirmed	
+montauk-ny-montauk-point	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+mystic-ct-gillette-castle	unconfirmed	BAN on this route: DEEP page: "No weddings, private events, nor use of a drone by a member of the public are authorized through the Special Use application and process."
+new-orleans-la-city-park	unconfirmed	the stored permit sentences are not on the page today
+new-orleans-la-jackson-square	unconfirmed	lead time: no lead-time sentence on the page
+new-york-ny-bbp-granite-prospect	confirmed	
+new-york-ny-bbp-pebble-beach	confirmed	
+new-york-ny-central-park-bethesda-terrace	confirmed	
+new-york-ny-central-park-bow-bridge	confirmed	
+new-york-ny-conservatory-garden	confirmed	
+new-york-ny-fort-tryon-heather-garden	confirmed	
+new-york-ny-gantry-plaza	unconfirmed	lead time: no lead-time sentence on the page
+newport-ri-brenton-point	unconfirmed	fee: the 'no fee for an unpaid photographer' clause is not on the cached pages; lead time: the page says both 30 BUSINESS days and 30 days for the same permit; the two conflict
+newport-ri-cliff-walk	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+niagara-falls-ny-prospect-point	unconfirmed	fee: the fee is a parking fee, not a permit fee
+north-conway-nh-artists-bluff	unconfirmed	lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum
+north-conway-nh-mount-washington-summit	unconfirmed	lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum
+oahu-hi-byodo-in-temple	unconfirmed	fee: the fee is an admission fee, not a permit fee
+oahu-hi-kualoa-regional-park	unconfirmed	lead time: no lead-time sentence on the page
+oahu-hi-lanikai-pillbox-kaiwa-ridge	unconfirmed	lead time: the page says five BUSINESS days; the row stores 5 calendar days
+oahu-hi-makapuu-point-lighthouse-trail	unconfirmed	fee: the 'No entrance fee' and the quoted location-fee sentence are not verbatim on the page; lead time: the page says five BUSINESS days; the row stores 5 calendar days
+outer-banks-nc-cape-hatteras	confirmed	
+palm-springs-ca-tramway-mountain-station	confirmed	
+park-city-ut-jordanelle-hailstone	unconfirmed	permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)
+phoenix-az-camelback-echo-canyon	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+phoenix-az-papago-hole-in-the-rock	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+portland-me-portland-head-light	unconfirmed	BAN: Town of Cape Elizabeth regulations, quoted on the cited page: "Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park."
+portland-me-two-lights-state-park	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is a day-use fee
+portland-or-international-rose-test-garden	confirmed	
+provincetown-ma-herring-cove	confirmed	
+salt-lake-city-ut-antelope-island-buffalo-point	unconfirmed	permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)
+salt-lake-city-ut-bonneville-salt-flats	confirmed	
+san-diego-ca-sunset-cliffs-luscomb-point	unconfirmed	lead time: the page says three BUSINESS days; the row stores 3 calendar days
+san-diego-ca-torrey-pines-razor-point	unconfirmed	lead time: the page's 45 days is a reservation booking rule, not a stated permit notice
+san-francisco-ca-battery-spencer	confirmed	
+san-francisco-ca-palace-of-fine-arts	unconfirmed	fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice
+san-francisco-ca-shakespeare-garden	unconfirmed	fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice
+san-francisco-ca-tunnel-view	confirmed	
+santa-barbara-ca-shoreline-park-bluff	confirmed	
+santa-fe-nm-kasha-katuwe-tent-rocks	unconfirmed	fee: the fee is a ticket reservation fee for entry, not a permit fee
+savannah-ga-bonaventure-cemetery	confirmed	
+savannah-ga-forsyth-park	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+savannah-ga-jones-street-squares	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+seattle-wa-deception-pass-bridge	confirmed	
+seattle-wa-hurricane-ridge	confirmed	
+seattle-wa-kerry-park	confirmed	
+seattle-wa-reflection-lakes	confirmed	
+sedona-az-bell-rock	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is the Red Rock Pass (entry and parking); lead time: no lead-time sentence on the page (source refused)
+sonoma-ca-sonoma-overlook-trail	confirmed	
+spokane-wa-steptoe-butte	confirmed	
+st-augustine-fl-castillo-de-san-marcos	confirmed	
+st-louis-mo-garden-of-the-gods-observation-trail	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)
+stateline-nv-sand-harbor-boulders	unconfirmed	fee: the Class A fee is in a flattened table; the stored wording is not on the page; lead time: no lead-time sentence on the page
+stateline-nv-spooner-lake	unconfirmed	fee: the Class A fee is in a flattened table; the stored wording is not on the page
+stowe-vt-sterling-pond	unconfirmed	fee: the page's 'no fee for ordinary small-group recreational use' is not on the page; lead time: no lead-time sentence on the page
+sun-valley-id-redfish-lake-north-shore	unconfirmed	permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)
+taos-nm-rio-grande-gorge-bridge	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+telluride-co-bridal-veil-falls	confirmed	
+traverse-city-mi-clinch-park	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+traverse-city-mi-mission-point-lighthouse-park	unconfirmed	no official sentence states a permit rule for this spot (tier red)
+traverse-city-mi-pyramid-point-overlook	confirmed	
+traverse-city-mi-sleeping-bear-lake-michigan-overlook	confirmed	
+tucson-az-signal-hill-saguaro	confirmed	
+walla-walla-wa-palouse-falls	confirmed	
+washington-dc-hawksbill-summit	confirmed	
+washington-dc-tidal-basin	confirmed	
+whitefish-mt-hidden-lake-overlook	confirmed	
+whitefish-mt-wild-goose-island	confirmed	
+willamette-valley-or-silver-falls-south-falls	confirmed	

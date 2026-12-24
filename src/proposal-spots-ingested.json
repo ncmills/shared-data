@@ -1,5 +1,87 @@
 [
   {
+    "id": "lake-placid-ny-whiteface-summit",
+    "destinationId": "lake-placid-ny",
+    "name": "Whiteface Mountain summit, Veterans' Memorial Highway",
+    "type": "scenic-overlook",
+    "highlight": "A toll road climbs the shoulder of Whiteface to a parking area just below the summit, where a castle of native stone sits on the ridge. From there it is either a stair-and-tunnel walk or an elevator cut into the rock to the top, and a fifth-of-a-mile Alpine Nature Trail along the crest with the High Peaks on one side and Lake Champlain and Vermont on the other.",
+    "tier": "red",
+    "permit": {
+      "required": "unknown",
+      "appliesToProposal": false,
+      "fact": null,
+      "authority": "New York State Olympic Regional Development Authority (ORDA) — Whiteface Mountain",
+      "authorityContact": "(518) 946-2223"
+    },
+    "crowdWindow": null,
+    "privacy": null,
+    "backup": "lake-placid-ny-heart-lake",
+    "sourceUrl": "https://www.lakeplacid.com/attractions/whiteface-veterans-memorial-highway",
+    "citations": [
+      "https://www.lakeplacid.com/attractions/whiteface-veterans-memorial-highway",
+      "https://whiteface.com/todo/whiteface-veterans-memorial-highway/",
+      "https://orda.org/2022/05/11/whiteface-mountain-summer-activities-schedule/"
+    ],
+    "seasonalClosure": "A seasonal toll road. It does not open until late spring and closes for the winter; ORDA publishes the year's opening and closing dates, and they move with the snow. Confirm before travelling.",
+    "accessNote": "The highway starts in Wilmington, about 20 minutes from Lake Placid village. There is a per-vehicle toll plus a charge per additional passenger, and the summit is reached from the parking area either on foot through a rock tunnel and stairway or by the elevator.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
+  },
+  {
+    "id": "lake-placid-ny-heart-lake",
+    "destinationId": "lake-placid-ny",
+    "name": "Heart Lake shoreline, Adirondak Loj",
+    "type": "trail",
+    "highlight": "A small lake at the end of Adirondack Loj Road with a flat shoreline path around it, kept by the Adirondack Mountain Club on its Heart Lake property. Algonquin and Wright rise straight out of the far shore, and the water is still enough most mornings to hold them.",
+    "tier": "red",
+    "permit": {
+      "required": "unknown",
+      "appliesToProposal": false,
+      "fact": null,
+      "authority": "Adirondack Mountain Club (ADK) — Heart Lake Program Center",
+      "authorityContact": "(518) 523-3441"
+    },
+    "crowdWindow": null,
+    "privacy": null,
+    "backup": "lake-placid-ny-john-brown-farm",
+    "sourceUrl": "https://adk.org/hiker-parking-at-heart-lake/",
+    "citations": [
+      "https://adk.org/hiker-parking-at-heart-lake/",
+      "https://adk.org/adk-heart-lake-program-center/",
+      "https://adk.org/high-peaks-information-center/"
+    ],
+    "fee": "$25 per day to park anytime before 1 p.m. There is a half-day parking fee of $15 anytime after 1 p.m. Members of the Adirondack Mountain Club get a discounted parking rate: $10 per day, and $6 per half day.",
+    "accessNote": "The lake sits inside ADK's private day-use property at 1002 Adirondack Loj Road, about 20 minutes south of Lake Placid village. Parking is paid at the booth when it is staffed, or at the High Peaks Information Center or the Loj when it is not.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
+  },
+  {
+    "id": "lake-placid-ny-john-brown-farm",
+    "destinationId": "lake-placid-ny",
+    "name": "John Brown Farm State Historic Site meadow",
+    "type": "historic-site",
+    "highlight": "270 acres of meadow, woods and trail on the plateau south of the village, kept by New York State around the abolitionist's farmhouse and grave. The field opens west onto the High Peaks, and outside the house's own hours almost nobody is on it.",
+    "tier": "red",
+    "permit": {
+      "required": "unknown",
+      "appliesToProposal": false,
+      "fact": null,
+      "authority": "New York State Office of Parks, Recreation and Historic Preservation — John Brown Farm State Historic Site",
+      "authorityContact": "(518) 523-3900"
+    },
+    "crowdWindow": null,
+    "privacy": null,
+    "backup": "lake-placid-ny-heart-lake",
+    "sourceUrl": "https://parks.ny.gov/visit/historic-sites/john-brown-farm-state-historic-site",
+    "citations": [
+      "https://parks.ny.gov/visit/historic-sites/john-brown-farm-state-historic-site",
+      "https://www.lakeplacid.com/attractions/john-brown-farm-state-historic-site"
+    ],
+    "accessNote": "115 John Brown Road, five minutes from Main Street. The grounds and trails are open daily, dawn to dusk, all year and free of charge; the farmhouse itself keeps seasonal hours and closes Tuesdays in season. The site does run a permit process for special events, filming and photography — ask the park office what applies before you plan anything staged.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
+  },
+  {
     "id": "carmel-ca-mcway-falls-overlook",
     "destinationId": "carmel-ca",
     "name": "McWay Falls Overlook, Julia Pfeiffer Burns State Park",
@@ -28,7 +110,9 @@
     "fee": null,
     "blocker": "Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice. (Updated December 15, 2024)",
     "capstoneEligible": false,
-    "ineligibleReason": "California State Parks: \"Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice.\" (Updated December 15, 2024)"
+    "ineligibleReason": "California State Parks: \"Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice.\" (Updated December 15, 2024)",
+    "unconfirmed": true,
+    "unconfirmedReason": "BAN: California State Parks page: \"Events, elopements, and filming will not be permitted/allowed at the Waterfall Overlook, the Waterfall Overlook Trail, McWay Falls, or Canyon Trail until further notice.\""
   },
   {
     "id": "carmel-ca-garrapata-soberanes-point",
@@ -58,7 +142,9 @@
     ],
     "leadTimeDays": 10,
     "fee": null,
-    "blocker": "The Soberanes Trail is open exclusively from the main, gated trailhead on the east side of Highway 1, across from Gate 8 of the Garrapata Coastal Trail."
+    "blocker": "The Soberanes Trail is open exclusively from the main, gated trailhead on the east side of Highway 1, across from Gate 8 of the Garrapata Coastal Trail.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
   },
   {
     "id": "san-diego-ca-torrey-pines-razor-point",
@@ -91,7 +177,9 @@
     ],
     "leadTimeDays": 45,
     "fee": null,
-    "blocker": "Torrey Pines SNR is currently unavailable as a Special Event location due the recent construction project."
+    "blocker": "Torrey Pines SNR is currently unavailable as a Special Event location due the recent construction project.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page's 45 days is a reservation booking rule, not a stated permit notice"
   },
   {
     "id": "san-diego-ca-sunset-cliffs-luscomb-point",
@@ -124,7 +212,9 @@
     ],
     "leadTimeDays": 3,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says three BUSINESS days; the row stores 3 calendar days"
   },
   {
     "id": "san-francisco-ca-palace-of-fine-arts",
@@ -156,7 +246,9 @@
     ],
     "leadTimeDays": 5,
     "fee": "$369 - Simple non-intrusive exterior still photography (per day, per site).",
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice"
   },
   {
     "id": "san-francisco-ca-shakespeare-garden",
@@ -189,7 +281,9 @@
     ],
     "leadTimeDays": 5,
     "fee": "$369 - Simple non-intrusive exterior still photography (per day, per site).",
-    "blocker": "Shakespeare Garden has a gate but must still remain unlocked at all times."
+    "blocker": "Shakespeare Garden has a gate but must still remain unlocked at all times.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the $369 figure is not on the page today; lead time: the page's day counts are not stated as the permit notice"
   },
   {
     "id": "los-angeles-ca-griffith-observatory",
@@ -225,7 +319,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence limits commercial shoots to days the building is closed; it states no permit rule for a proposal or a couple's own photos (checked 2026-12-24)"
   },
   {
     "id": "santa-barbara-ca-shoreline-park-bluff",
@@ -257,7 +353,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page says where photo permits are issued; it does not say a couple with a hired photographer needs one"
   },
   {
     "id": "mendocino-ca-mendocino-headlands",
@@ -289,7 +387,9 @@
     ],
     "leadTimeDays": 10,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
   },
   {
     "id": "mendocino-ca-point-cabrillo-light",
@@ -324,7 +424,9 @@
     ],
     "leadTimeDays": 10,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says 'at least 7-10 days prior', a range; the stored figure is 10"
   },
   {
     "id": "sonoma-ca-sonoma-overlook-trail",
@@ -359,7 +461,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence covers filming for motion pictures, television and commercial productions and says 'certain exemptions apply' without naming them; no sentence states the rule for a couple's own photos or a hired photographer (checked 2026-12-24)"
   },
   {
     "id": "palm-springs-ca-tramway-mountain-station",
@@ -388,7 +492,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "Other Items: Selfie sticks, tripods, flags, or banners are not allowed. Tripods or monopod stands exceeding a standard backpack size are prohibited."
+    "blocker": "Other Items: Selfie sticks, tripods, flags, or banners are not allowed. Tripods or monopod stands exceeding a standard backpack size are prohibited.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the rules bar unauthorized photography for commercial purposes; they state no rule for a couple with a hired photographer"
   },
   {
     "id": "honolulu-hi-diamond-head-summit",
@@ -423,7 +529,9 @@
     "leadTimeDays": 5,
     "fee": "$5 per person entry for non-Hawaii residents; $10 per vehicle non-resident parking (Hawaii residents free with ID). State film permit location fee: \"parks and beaches under the Department of Land and Natural Resources / Division of State Parks have a $100/day nonrefundable fee\" (filmoffice.hawaii.gov/permit-procedures/).",
     "blocker": "Liability insurance required with the film permit. Standard Film Permit applies here because the Film Office states \"ALL STATE PARK LOCATIONS HAVE BEEN REMOVED FROM THE OAHU, MAUI AND KAUAI O&A SITE LIST\" (filmoffice.hawaii.gov/locations/openaccessible-sites/) — the faster Open & Accessible ePermit is not available at Diamond Head. Standard permits must be submitted at least five (5) business days ahead. If the proposal is staged as a ceremony/elopement rather than photography only, State Parks additionally requires a Special Use Permit submitted 45 days in advance.",
-    "accessNote": "Entry and parking reservations are required for non-residents and sell out — a date can be impossible without one. Hawaii DLNR: \"Entry and parking reservations required for non-residents (as of May 12th, 2022), plan accordingly.\" (https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/). Park hours 6:00 am to 6:00 pm daily; last entry 4:30 pm for the 4:00 pm reservation."
+    "accessNote": "Entry and parking reservations are required for non-residents and sell out — a date can be impossible without one. Hawaii DLNR: \"Entry and parking reservations required for non-residents (as of May 12th, 2022), plan accordingly.\" (https://dlnr.hawaii.gov/dsp/parks/oahu/diamond-head-state-monument/). Park hours 6:00 am to 6:00 pm daily; last entry 4:30 pm for the 4:00 pm reservation.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee, and is shown as a table; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "honolulu-hi-nuuanu-pali-lookout",
@@ -457,7 +565,9 @@
     "leadTimeDays": 5,
     "fee": "Non-resident parking $7.00 per vehicle; Hawaii residents no charge. State film permit location fee: \"parks and beaches under the Department of Land and Natural Resources / Division of State Parks have a $100/day nonrefundable fee\" (filmoffice.hawaii.gov/permit-procedures/).",
     "blocker": "Liability insurance required with the film permit. The Film Office removed \"Nuuanu Pali State Wayside (Oahu)\" from the DLNR Open and Accessible list (https://filmoffice.hawaii.gov/locations/openaccessible-sites/), so the fast O+A ePermit is not available here — a Standard Film Permit at five business days minimum is required.",
-    "accessNote": "No reservation required. Gate hours are the constraint: \"Daily 6:00am to 6:00pm\" (https://dlnr.hawaii.gov/dsp/parks/oahu/nuuanu-pali-state-wayside/)."
+    "accessNote": "No reservation required. Gate hours are the constraint: \"Daily 6:00am to 6:00pm\" (https://dlnr.hawaii.gov/dsp/parks/oahu/nuuanu-pali-state-wayside/).",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "honolulu-hi-manoa-falls-trail",
@@ -488,7 +598,9 @@
     "leadTimeDays": 5,
     "fee": null,
     "blocker": "A second, slower permit may stack on top of the state film permit. DLNR Division of Forestry and Wildlife: \"Commercial activities ranging from guided hikes and tours to photography may require additional permits. It is the individual’s sole responsibility to ensure that all applicable permits are held prior to commencement of regulated activities.\" DOFAW's general guideline is that \"requests for permits should be submitted, at minimum, 90 days prior to the expected start of field work\" (https://dlnr.hawaii.gov/dofaw/permits/). Confirm with the Oʻahu Branch whether a DOFAW permit is needed for your shoot.",
-    "accessNote": "Jurisdiction note for planning: Mānoa Falls is a DOFAW trail, not a State Parks unit — DLNR lists it under the Honolulu Watershed Forest Reserve and states that \"Diamond Head, ʻAiea Loop, Makapuʻu Lighthouse and Kaʻena Point Trails are all managed by DLNR Division of State Parks\" while the Honolulu Watershed trails are DOFAW (https://dlnr.hawaii.gov/dofaw/oahu/faq/). No entry reservation is required for the trail itself."
+    "accessNote": "Jurisdiction note for planning: Mānoa Falls is a DOFAW trail, not a State Parks unit — DLNR lists it under the Honolulu Watershed Forest Reserve and states that \"Diamond Head, ʻAiea Loop, Makapuʻu Lighthouse and Kaʻena Point Trails are all managed by DLNR Division of State Parks\" while the Honolulu Watershed trails are DOFAW (https://dlnr.hawaii.gov/dofaw/oahu/faq/). No entry reservation is required for the trail itself.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "oahu-hi-makapuu-point-lighthouse-trail",
@@ -523,7 +635,9 @@
     "leadTimeDays": 5,
     "fee": "No entrance fee. State film permit location fee: \"parks and beaches under the Department of Land and Natural Resources / Division of State Parks have a $100/day nonrefundable fee\" (filmoffice.hawaii.gov/permit-procedures/).",
     "blocker": "Liability insurance required with the film permit. All Oʻahu state park locations were removed from the Open & Accessible list, so a Standard Film Permit (five business days minimum) is required rather than the fast O+A ePermit. The Makapuʻu tide pools below the trail are a closed area — DLNR: \"The tide pools located at Kaiwi State Scenic Shoreline commonly referred to as the Makapu’u tide pools are in a CLOSED AREA and considered very dangerous.\"",
-    "accessNote": "Gate hours limit the window: summer 7:00am to 7:45pm, winter 7:00am to 6:45pm; summer hours begin April 1, winter hours the day after Labor Day (https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/). No reservation system."
+    "accessNote": "Gate hours limit the window: summer 7:00am to 7:45pm, winter 7:00am to 6:45pm; summer hours begin April 1, winter hours the day after Labor Day (https://dlnr.hawaii.gov/dsp/parks/oahu/kaiwi-state-scenic-shoreline/). No reservation system.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the 'No entrance fee' and the quoted location-fee sentence are not verbatim on the page; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "oahu-hi-lanikai-pillbox-kaiwa-ridge",
@@ -557,7 +671,9 @@
     "leadTimeDays": 5,
     "fee": null,
     "blocker": "Jurisdiction is state but unusual, so confirm with the Film Office before booking a photographer. DLNR: \"Though located on state land, this trail is not on the managed inventory of DLNR’s Na Ala Hele and Access Program\" and \"Today, the two pillboxes sit on DLNR land\" (https://dlnr.hawaii.gov/blog/2018/03/16/nr18-036/). Because it is not a Division of State Parks unit, the published $100/day State Parks location fee may not be the applicable one. Liability insurance is required with any state film permit.",
-    "accessNote": "No reservation or entry fee, but the trail has been closed outright for structural repairs to the pillboxes before — DLNR closed it for at least 60 calendar days in 2018 (https://dlnr.hawaii.gov/blog/2018/03/16/nr18-036/). Check DLNR trail notices before committing to a date."
+    "accessNote": "No reservation or entry fee, but the trail has been closed outright for structural repairs to the pillboxes before — DLNR closed it for at least 60 calendar days in 2018 (https://dlnr.hawaii.gov/blog/2018/03/16/nr18-036/). Check DLNR trail notices before committing to a date.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "oahu-hi-kualoa-regional-park",
@@ -589,7 +705,9 @@
     "leadTimeDays": 21,
     "fee": null,
     "blocker": "Liability insurance. Honolulu DPR rule Section 37(a): \"Each permit applicant must have in current force and effect an insurance policy, in which a combined limit of liability for bodily injury and property damage is $1 million per occurrence. The insurance certificate shall name the City and County of Honolulu and its officers and employees, and the State of Hawaii and its officers and employees as additional insured.\" A second permit may also be needed below the high-water mark — Section 37(c): \"For beach parks owned or controlled by the City, the high-water mark shall be considered the makai boundary. Applicants shall be responsible to secure applicable commercial filming permits from the State Department of Land and Natural Resources and the State Department of Transportation for filming activities occurring makai of the high-water mark.\"",
-    "accessNote": "No entry reservation, but the city application deadline is hard: \"Application must be filed 3 weeks in advance to the DPR Permits Office\" (https://www.honolulu.gov/parks/default/park-locations/182-site-dpr-cat/1758-park-use-permits.html). A proposal booked inside three weeks cannot be permitted on the city side."
+    "accessNote": "No entry reservation, but the city application deadline is hard: \"Application must be filed 3 weeks in advance to the DPR Permits Office\" (https://www.honolulu.gov/parks/default/park-locations/182-site-dpr-cat/1758-park-use-permits.html). A proposal booked inside three weeks cannot be permitted on the city side.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: no lead-time sentence on the page"
   },
   {
     "id": "oahu-hi-byodo-in-temple",
@@ -623,7 +741,9 @@
     "leadTimeDays": null,
     "fee": "General Admission $10.00 (age 13-64); Seniors $8.00 (age 65 & up); Children $6.00 (age 2-12); parking $6 per hour. Kamaʻāina rates with valid Hawaii ID. Photo-shoot permit fee is not published — obtain the permit reservation form from the gift shop.",
     "blocker": "A permit is required even for a personal, unpaid photo shoot here — the rule covers \"whether personal or professional.\" Note this is private land, so no state film permit applies: \"Film permits are not required for photography or video that is only for personal use or which takes place on private property\" (https://filmoffice.hawaii.gov/permit-procedures/). The temple's own permit governs instead.",
-    "accessNote": "Admission is ticketed and hours are short: \"The Byodo-In Temple is open daily from 8:30am – 4:30pm with the last entrance at 4:15pm\" (https://byodo-in.com/visit/). Sunset proposals are not possible here."
+    "accessNote": "Admission is ticketed and hours are short: \"The Byodo-In Temple is open daily from 8:30am – 4:30pm with the last entrance at 4:15pm\" (https://byodo-in.com/visit/). Sunset proposals are not possible here.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is an admission fee, not a permit fee"
   },
   {
     "id": "maui-hi-waianapanapa-black-sand-beach",
@@ -657,7 +777,9 @@
     "leadTimeDays": 5,
     "fee": "Non-residents $5.00 per person entry plus $10 per vehicle parking; Hawaii residents free with driver's licence or ID. State film permit location fee: \"parks and beaches under the Department of Land and Natural Resources / Division of State Parks have a $100/day nonrefundable fee\" (filmoffice.hawaii.gov/permit-procedures/).",
     "blocker": "Liability insurance required with the film permit. \"Waianapanapa State Park (Maui)\" was removed from the DLNR Open and Accessible list (https://filmoffice.hawaii.gov/locations/openaccessible-sites/), so a Standard Film Permit — five business days minimum — is required rather than the fast O+A ePermit.",
-    "accessNote": "This is the hardest availability constraint in the set. DLNR: \"All visitors and commercial operators will need to make reservations to enter the popular Waiʻānapana State Park on Maui, beginning on March 1.\" The park page is headed \"RESERVATIONS REQUIRED\" and reservations are time-slotted (https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/). Reserve at https://gostateparks.hawaii.gov/waianapanapa before fixing a date. Hours 7:00am–6:00pm daily."
+    "accessNote": "This is the hardest availability constraint in the set. DLNR: \"All visitors and commercial operators will need to make reservations to enter the popular Waiʻānapana State Park on Maui, beginning on March 1.\" The park page is headed \"RESERVATIONS REQUIRED\" and reservations are time-slotted (https://dlnr.hawaii.gov/dsp/parks/maui/waianapanapa-state-park/). Reserve at https://gostateparks.hawaii.gov/waianapanapa before fixing a date. Hours 7:00am–6:00pm daily.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "maui-hi-iao-valley-needle-lookout",
@@ -691,7 +813,9 @@
     "leadTimeDays": 5,
     "fee": "Non-residents $5 per person entry plus $10 per vehicle parking; Hawaii residents free with Hawaii DL or ID. State film permit location fee: \"parks and beaches under the Department of Land and Natural Resources / Division of State Parks have a $100/day nonrefundable fee\" (filmoffice.hawaii.gov/permit-procedures/).",
     "blocker": "Liability insurance required with the film permit. ʻĪao also sits inside a designated historic district, and the Maui Film Office states: \"Historic Districts: Any filming activity in certain parts of Lahaina, Iao Valley, Wailuku or any other designated historic district must be cleared through the Maui Film Office\" (https://www.mauicounty.gov/DocumentCenter/View/12482/Maui-County-Film-Permit-Application-Handbook). Expect a second clearance on top of the state permit.",
-    "accessNote": "Reservations gate the date for visitors from out of state. DLNR: \"*Advance reservations are required for out-of-State residents. Reservations can be made at https://gostateparks.hawaii.gov.\" (https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/). Hours 7:00 am to 6:00 pm daily."
+    "accessNote": "Reservations gate the date for visitors from out of state. DLNR: \"*Advance reservations are required for out-of-State residents. Reservations can be made at https://gostateparks.hawaii.gov.\" (https://dlnr.hawaii.gov/dsp/parks/maui/iao-valley-state-monument/). Hours 7:00 am to 6:00 pm daily.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is an entry and parking fee, not a permit fee; lead time: the page says five BUSINESS days; the row stores 5 calendar days"
   },
   {
     "id": "maui-hi-hookipa-lookout",
@@ -722,7 +846,9 @@
     "leadTimeDays": null,
     "fee": "$100 to $300 per day for a county parks permit, depending on the activity (Maui Film Office handbook). No entry or parking fee is published for the park itself.",
     "blocker": "Split jurisdiction — the grassy bluff and the sand are governed by different agencies, and the Maui handbook is written for film production, not proposals, so it does not say whether a two-person engagement shoot needs a permit at all. Maui Film Office: \"Although there are exceptions, most beach parks (the grassy areas fronting sandy beaches) are on county property\" and \"State Permits: Cover all sandy beaches, airports, harbors and certain beach parks and any filming of marine activities.\" Hawaii DLNR Land Division adds the general rule for the sand: \"The general rule (with very few exceptions) is that where you have a county park, the shoreline is still under the jurisdiction of the State. Therefore, if you want your event on the sandy beach, you will need a permit from Wiki Permits. The county cannot issue you a permit for the sandy beach because that land is not under their jurisdiction.\" (https://dlnr.hawaii.gov/ld/commercial-activities/). Call the Maui Film Office to confirm before hiring a photographer.",
-    "accessNote": null
+    "accessNote": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)"
   },
   {
     "destinationId": "mackinac-island-mi",
@@ -753,7 +879,9 @@
     "blocker": null,
     "accessNote": "Mackinac State Historic Parks names Fort Holmes among the park's landmarks and states the park itself is \"open 24 hours a day, 365 days a year\" across \"70.5 miles of signed and interpreted roads and trails\" (https://www.mackinacparks.com/attraction/mackinac-island-state-parks/). Staffed operations are another matter: \"MSHP's sites are open from early-May through mid-October. Scouting and/or filming on site before or after this time is discouraged due to limited staff and non-winterized buildings.\" (https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/). Ferry service, not the park, is the real constraint outside summer.",
     "seasonalClosure": null,
-    "id": "mackinac-island-mi-fort-holmes"
+    "id": "mackinac-island-mi-fort-holmes",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   {
     "destinationId": "mackinac-island-mi",
@@ -784,7 +912,9 @@
     "blocker": null,
     "accessNote": "Named by Mackinac State Historic Parks as one of the park's landmarks, on a park \"open 24 hours a day, 365 days a year\" (https://www.mackinacparks.com/attraction/mackinac-island-state-parks/). Reached on foot, by bicycle or by horse along M-185; there is no car access anywhere on the island.",
     "seasonalClosure": null,
-    "id": "mackinac-island-mi-british-landing"
+    "id": "mackinac-island-mi-british-landing",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   {
     "destinationId": "mackinac-island-mi",
@@ -815,7 +945,9 @@
     "blocker": null,
     "accessNote": "Mackinac State Historic Parks lists Sugarloaf Rock among the landmarks of Mackinac Island State Park, which covers \"more than 80% of Mackinac Island\" and is \"open 24 hours a day, 365 days a year\" (https://www.mackinacparks.com/attraction/mackinac-island-state-parks/).",
     "seasonalClosure": null,
-    "id": "mackinac-island-mi-sugarloaf-rock"
+    "id": "mackinac-island-mi-sugarloaf-rock",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   {
     "destinationId": "door-county-wi",
@@ -849,7 +981,9 @@
     "blocker": null,
     "accessNote": "The county states the park \"consists of 174 acres with seven thousand feet shoreline inaccessible because of the bluff\" and that \"there is no access to the water as the bluff is in excess of 100 feet high\" — the platform is the view, and there is no way down to the water (https://www.co.door.wi.gov/534/Ellison-Bluff-County-Park). Reserving a Door County park never buys privacy: reserved parks are \"not closed to the public,\" and \"all reservations are taken on a first-come, first served basis and are Nonrefundable\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals).",
     "seasonalClosure": null,
-    "id": "door-county-wi-ellison-bluff-county-park"
+    "id": "door-county-wi-ellison-bluff-county-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   {
     "destinationId": "door-county-wi",
@@ -883,7 +1017,9 @@
     "blocker": null,
     "accessNote": "The county lists the amenities as an \"access road\" and \"natural hiking trails\" and nothing else — no restrooms, no shelter, no paved path. \"With 252 forested acres, including 6800 feet of shoreline, Door Bluff Headlands is the largest county park in Door County\" (https://www.co.door.wi.gov/551/Door-Bluff-Headlands-County-Park). Door County's parks ordinance carries no photography-permit provision, which is why this is amber rather than green; the Facilities and Parks Department is the office to call.",
     "seasonalClosure": null,
-    "id": "door-county-wi-door-bluff-headlands-county-park"
+    "id": "door-county-wi-door-bluff-headlands-county-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   {
     "destinationId": "door-county-wi",
@@ -915,7 +1051,9 @@
     "blocker": null,
     "accessNote": "A Wisconsin state park vehicle admission sticker is required to enter Peninsula State Park (https://dnr.wisconsin.gov/topic/parks/peninsula). The DNR's weddings page never mentions proposals or engagements. The only published rule that comes close is that \"if you are planning a simple event for a small group, you may conduct the wedding in just about any public place in the property,\" and that a photographer working for a fee needs a commercial use permit from the property manager.",
     "seasonalClosure": "The tower is shut for roughly half the year: \"Eagle Tower is open seasonally from approximately May 1 to Oct. 31\" and \"visitors can expect the tower to always be closed in the middle of winter\" because frost makes the ramps and stairs hazardous (https://dnr.wisconsin.gov/topic/parks/peninsula/tower).",
-    "id": "door-county-wi-eagle-tower-peninsula-state-park"
+    "id": "door-county-wi-eagle-tower-peninsula-state-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the sentence is about small weddings; the same page says a wedding photographer must first get a commercial use permit, which the row does not state"
   },
   {
     "destinationId": "traverse-city-mi",
@@ -927,7 +1065,7 @@
       "required": false,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Sleeping Bear Dunes National Lakeshore (FEDERAL)",
@@ -947,7 +1085,9 @@
     "blocker": "FEDERAL LAND — National Park Service jurisdiction, about 35 minutes from Traverse City, not a city or county park. The servicewide rule quoted above says permits are generally not required for eight or fewer people, but Sleeping Bear's own permits page still reads \"the National Park Service (NPS) requires a permit for activities not normally associated with a visit to Sleeping Bear Dunes National Lakeshore. This includes activities such as, commercial photography, memorials, first amendment activities, and powerless flight.\" (https://www.nps.gov/slbe/planyourvisit/permitsandreservations.htm). The two pages have not been reconciled; call the park if a hired photographer is involved.",
     "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement.",
     "seasonalClosure": null,
-    "id": "traverse-city-mi-pyramid-point-overlook"
+    "id": "traverse-city-mi-pyramid-point-overlook",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the park's own permits page says commercial photography requires a permit, against the servicewide rule that says none is needed; the two are not reconciled"
   },
   {
     "destinationId": "traverse-city-mi",
@@ -974,7 +1114,9 @@
     "blocker": null,
     "accessNote": "The tower and the grounds keep different calendars. Peninsula Township publishes the lighthouse as \"May - October: 10:00 am - 5:00 pm most days\" and closed \"November 11 - April,\" but adds that \"the park and trails are open year round until 10 pm\" (https://www.peninsulatownship.com/mission-point-lighthouse.html). NO PUBLISHED RULE COVERS PHOTOGRAPHY, CEREMONIES OR PROPOSALS at this park — the township is the authority to ask, and this row carries no permit claim because the township has published none.",
     "seasonalClosure": null,
-    "id": "traverse-city-mi-mission-point-lighthouse-park"
+    "id": "traverse-city-mi-mission-point-lighthouse-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "destinationId": "traverse-city-mi",
@@ -1002,7 +1144,9 @@
     "blocker": null,
     "accessNote": "The city's own park page publishes no hours and no photography or ceremony rule, and its parks-and-recreation rules page links only two PDFs — alcohol/tobacco/pets, and bicycles — neither of which addresses either. This row therefore carries NO permit claim; the Parks and Recreation Division is the office to ask. The city does note \"Beer/Wine are allowed except on the beach\" (https://www.traversecitymi.gov/community/recreation-directory/clinch-park-beach/clinch-park.html).",
     "seasonalClosure": null,
-    "id": "traverse-city-mi-clinch-park"
+    "id": "traverse-city-mi-clinch-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "chicago-il-promontory-point",
@@ -1036,7 +1180,9 @@
     "fee": "Non-Commercial Filming/Photography: $45 (per location, per hour), No Fee security deposit, insurance not required. The same page states \"Filming & Photography Permit Pricing includes a $35 Application Fee + Permit Fees\" but the application-payment step on that page is labeled \"a non-refundable $45 Permit Application Fee\" — confirm the current application fee with the Park District before budgeting.",
     "blocker": null,
     "accessNote": "Promontory Point is NOT one of the twelve locations the Park District lets you self-reserve online for a non-commercial photography permit, so it goes through the general queue: \"For All Other Filming & Photography Complete Step 1 & Step 2: Click on the following button to pay a non-refundable $45 Permit Application Fee now, and secure your spot in the queue.\" (https://www.chicagoparkdistrict.com/filming-photography-permits). Park hours are posted on the park page as 6:00 am-11:00 pm daily.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots, and lists wedding photos as 'no fee'; it does not settle the figure"
   },
   {
     "id": "chicago-il-lincoln-park-conservatory",
@@ -1070,7 +1216,9 @@
     "fee": "Non-Commercial Filming/Photography: $45 (per location, per hour). Conservatory admission itself is free (\"Admission is free.\" — https://www.chicagoparkdistrict.com/parks-facilities/lincoln-park-conservatory), but see accessNote — entry is timed and must be reserved separately.",
     "blocker": null,
     "accessNote": "TWO separate bookings are required and a full house can turn you away at the door: \"Reservations are required to enter the conservatories. Prior to booking a non-commercial media permit, make a reservation online for entry for all participants to ensure there is space available on the day and time of your permit. Failure to include the entire party may result in you being turned away due to lack of space. Reservations are available 30 days out. Both the proof of reservation and permit will be required to show when arriving at a conservatory for photography.\" (https://www.chicagoparkdistrict.com/filming-photography-permits). The park page also currently notes: \"The Conservatory is open with timed entry and adjusted hours.\"",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure"
   },
   {
     "id": "chicago-il-museum-campus-skyline-view",
@@ -1103,7 +1251,9 @@
     "fee": "Non-Commercial Filming/Photography: $45 (per location, per hour)",
     "blocker": null,
     "accessNote": "This is one of the twelve locations the Park District lets you self-reserve online: \"Reserve a permit for non-commercial photography (such as engagement, wedding, and other special occasions) at the following locations by clicking on the Reserve button below. ... Museum Campus Skyline View (Solidarity Dr.)\" (https://www.chicagoparkdistrict.com/filming-photography-permits). Note the Adler Planetarium building and grounds are a private institution, not Park District land — the permit covers the Solidarity Drive skyline-view location.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the page gives both a $45 application fee and $47 per location per hour for non-commercial shoots; it does not settle the figure"
   },
   {
     "id": "chicago-il-chicago-riverwalk",
@@ -1137,7 +1287,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "DIFFERENT AUTHORITY from the three Chicago Park District rows above — the Riverwalk is City of Chicago, not Park District, and its rules do not carry over in either direction. A personal proposal needs no permit per the FAQ; a crewed shoot goes through the Chicago Film Office (https://www.chicago.gov/city/en/depts/dca/supp_info/permits.html). Riverwalk vendor patios are separately controlled: \"Vendor areas may have a separate policy please inquire with a vendor or contact us.\"",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit:solo: the stored sentence is a Riverwalk FAQ answer about special events and vendors; it states no permit rule for a couple's own photos (checked 2026-12-24)"
   },
   {
     "id": "mackinac-island-mi-arch-rock",
@@ -1169,7 +1321,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "Arch Rock is explicitly named as Mackinac Island State Park Commission land in the film-and-photography guidelines: \"These guidelines are designed for those requesting to film on MSHP sites as well as all land and buildings owned by the Mackinac Island State Park Commission including but not limited to: ... Mackinac Island State Park (including, but not limited to) – Arch Rock\". YOUR DATE MAY BE HARDER THAN IT LOOKS: the island has no car access — \"Motor vehicles were banned on Mackinac Island in 1898.\" — so everything hinges on the ferry schedule, and MSHP's staffed season is limited: \"MSHP's sites are open from early-May through mid-October. Scouting and/or filming on site before or after this time is discouraged due to limited staff and non-winterized buildings. Off-season requests will be reviewed individually and must be made at least a week in advance.\" (all https://www.mackinacparks.com/about/media/film-and-photography-guidelines-2/)",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is a filming and media guideline asking for advance arrangement; it states no permit rule for a couple's proposal, and the row records the requirement as unknown"
   },
   {
     "id": "traverse-city-mi-sleeping-bear-lake-michigan-overlook",
@@ -1182,7 +1336,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Sleeping Bear Dunes National Lakeshore (FEDERAL)",
@@ -1202,7 +1356,9 @@
     "fee": null,
     "blocker": "FEDERAL LAND — this is National Park Service jurisdiction, not Michigan DNR and not a county park. Note the park's own Special Use Permits page still reads \"The National Park Service (NPS) requires a permit for activities not normally associated with a visit to Sleeping Bear Dunes National Lakeshore. This includes activities such as, commercial photography, memorials, first amendment activities, and powerless flight.\" (https://www.nps.gov/slbe/planyourvisit/permitsandreservations.htm) — that park page has not caught up with the NPS-wide rule quoted above. Call the park if a hired photographer is involved.",
     "accessNote": "The overlook is reached from Stop #9 on the one-way Pierce Stocking Scenic Drive: \"A paved path through a section of maple-beech forest leads to the approach to Lake Michigan Overlook. This paved trail becomes loose sand before reaching the top of the dune.\" (https://www.nps.gov/places/000/lake-michigan-overlook-pssd9.htm). A park entrance pass is required for the Lakeshore.",
-    "seasonalClosure": "The driving approach closes for roughly half the year: \"The Pierce Stocking Scenic Drive is open to vehicles seasonally. Generally: late May until late October. During the winter and spring, the drive is open for hiking and walk-in recreation during the vehicle closure.\" (https://www.nps.gov/places/000/pierce-stocking-scenic-drive.htm) — off-season you can still reach the overlook, but on foot over a 7.4-mile loop road."
+    "seasonalClosure": "The driving approach closes for roughly half the year: \"The Pierce Stocking Scenic Drive is open to vehicles seasonally. Generally: late May until late October. During the winter and spring, the drive is open for hiking and walk-in recreation during the vehicle closure.\" (https://www.nps.gov/places/000/pierce-stocking-scenic-drive.htm) — off-season you can still reach the overlook, but on foot over a 7.4-mile loop road.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the park's own permits page says commercial photography requires a permit, against the servicewide rule that says none is needed; the two are not reconciled"
   },
   {
     "id": "door-county-wi-cave-point-county-park",
@@ -1239,7 +1395,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "Reserving space here never buys you privacy — the county states plainly that reserved parks are \"not closed to the public.\" Reservations are also unforgiving: \"All reservations are taken on a first-come, first served basis and are Nonrefundable.\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals). Cave Point is a small park — \"Cave Point County Park consists of 18.6 acres, including 900 feet of shoreline\" — and the ledges are genuinely dangerous: \"Use caution, as rocks are slippery when wet or covered with ice.\" Door County's parks ordinance (Chapter 12) contains no photography-permit provision at all — call Facilities and Parks before assuming a hired photographer is fine.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page says some county parks may be reserved for weddings and events; it states no permit rule for photos or a proposal"
   },
   {
     "id": "duluth-mn-split-rock-lighthouse-overlook",
@@ -1271,7 +1429,9 @@
     "fee": "A Minnesota state park vehicle permit is required: \"All vehicles entering a state park must display a valid year-round or one-day Minnesota state park vehicle permit affixed to the lower right hand corner of the windshield.\" (https://www.dnr.state.mn.us/state_parks/rules.html)",
     "blocker": "The permit exemption above is conditional. The DNR's list of activities that DO require a permit includes filming or photography that \"Involves the use of a prop, compensated model(s) or actor(s), or any set\" and that \"Potentially disrupts normal visitor activities or inconveniences other visitors\" (https://www.dnr.state.mn.us/state_parks/rules.html) — a staged setup with props may cross that line even though a personal proposal does not. \"The application review process may take up to 30 days.\"",
     "accessNote": "TWO AUTHORITIES ON ONE SITE — the state park is Minnesota DNR, but the lighthouse compound itself is not: \"The lighthouse site is maintained by the Minnesota Historical Society (MNHS) and includes the Fog Signal Building, three keeper's houses and the Visitor Center. Tours of the sites are available daily through the summer season for a fee.\" (https://www.dnr.state.mn.us/state_parks/split_rock_lighthouse/things_to_do.html). The DNR photography rule above governs the park's shoreline and trails; anything inside the MNHS-run lighthouse site needs to be cleared with MNHS separately. Park hours: \"Park hours 8 a.m. to 10 p.m., 365 days a year.\"",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a vehicle permit, not a photography permit"
   },
   {
     "id": "minneapolis-mn-minnehaha-falls",
@@ -1299,10 +1459,12 @@
       "https://www.minneapolisparks.org/parks-destinations/parks-lakes/minnehaha_regional_park/"
     ],
     "leadTimeDays": 10,
-    "fee": "Individual/Group Portrait Fees: $47 per 1.5 hours; $315 annual. Commercial Fees: $315 per day and location. Change Order Fee: \"You will need a new permit. $35 per change order\" (https://www.minneapolisparks.org/permits/photography__filming_permits/)",
+    "fee": "Individual/Group Portrait Fees $47 per 1.5 hours $315 annual Commercial Fees $315 per day and location",
     "blocker": null,
     "accessNote": "MPRB nowhere mentions proposals or engagements — the closest category is the \"Individual/Group Portrait\" still-photo permit. Lead time: \"Step 3: Your application will be reviewed by MPRB staff in the order in which it was received. Please plan on submitting your application at least 10 days prior to your requested date(s).\" And the permit is location-locked: \"You are limited to the physical park location your permit lists, unless otherwise stated in the notes a permit. For example, you may not take photos at Lake Nokomis if your permit lists only Minnehaha Park as your permitted location.\" No insurance for personal work: \"Still Photography: No, for personal use photography we do not require insurance\" (all https://www.minneapolisparks.org/permits/photography__filming_permits/)",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page says a permit is required for still photo shoots, but the row records the requirement as unknown and cites a definition that states no requirement"
   },
   {
     "id": "fredericksburg-tx-enchanted-rock-summit",
@@ -1337,7 +1499,9 @@
     "fee": null,
     "blocker": "The route to the top is weather-dependent: \"The Summit Trail may close in wet weather.\" (https://tpwd.texas.gov/state-parks/enchanted-rock)",
     "accessNote": "YOUR DATE CAN BE IMPOSSIBLE. TPWD names this park specifically: \"No. You can purchase a daily entrance pass at the park if any are available. However, many parks have capacity limits and will close to drop-in day-use visitors once they reach that limit. Very popular parks such as Enchanted Rock may sell out days in advance.\" The fix is to buy ahead: \"Guarantee entry to a state park with a day pass. We highly recommend buying a day pass in advance for popular parks. Day passes are available up to 30 days before your visit.\" But note the limit of that guarantee: \"No. Your day pass only guarantees entrance into the park. It does not guarantee access to specific day-use areas or parking lots.\" (all https://tpwd.texas.gov/state-parks/park-reservation-information/day-pass-faqs). Separately, TPWD's media-production application window is long: \"Submit completed applications up to one year and not less than 90 days before your event.\" (https://tpwd.texas.gov/state-parks/park-information/park-requests-application) — TPWD publishes no personal-proposal exemption, so if a paid photographer is coming, call before you count on it.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page says passes can be bought up to 30 days ahead; that is a booking window, not a minimum notice"
   },
   {
     "id": "austin-tx-hamilton-pool-preserve",
@@ -1357,7 +1521,7 @@
       "authorityContact": "512-854-2581"
     },
     "crowdWindow": {
-      "verbatim": "Reservations Required to Enter Preserve Every Day March - October Every day November - February Weekends and Travis County Holidays Morning Reservation Period 9:00 am - 12:30 pm Afternoon Reservation Period 2:00 pm - 5:30 pm",
+      "verbatim": "Reservations Required to Enter Preserve Every Day Morning Reservation Period 9:00 am - 12:30 pm Afternoon Reservation Period 2:00 pm - 5:30 pm",
       "sourceUrl": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve"
     },
     "privacy": null,
@@ -1371,7 +1535,9 @@
     "fee": "Reservation Fee per Vehicle: $12 (1 vehicle max, 8 people max). Per Person Entrance Fees: $8 per adult (13 to 61 years of age), $3 per senior (62 years of age and older), $0 per child (12 years of age and younger). \"Cash only at the preserve. Credit and debit cards are not accepted. All fees are non-refundable.\" (https://parks.traviscountytx.gov/parks/hamilton-pool-preserve)",
     "blocker": "Part of the site is currently closed outright: \"The section of trail that goes underneath the overhanging cliff at the pool is closed for safety concerns. Visitors can access the beach, but cannot walk all the way around the pool to below the waterfall. Rocks have been falling from the cliffs above the trail. We continue to consult with geologists about this hazard.\" (https://parks.traviscountytx.gov/parks/hamilton-pool-preserve)",
     "accessNote": "THE HARDEST DATE IN THIS SET. You cannot walk up: \"Reservations are required every day of the week to visit Hamilton Pool Preserve. Please make your reservation online before arriving at the preserve.\" The booking window is finite: \"You can now make Hamilton Pool Preserve reservations online for dates through September 2026. Reservations for dates in October 2026 and beyond are not available yet.\" And the water itself is never promised: \"As always, whether swimming at the pool will be allowed depends on factors beyond our control, such as bacteria levels and recent rain. Water access is never guaranteed with a reservation. Even when swimming is not allowed, the preserve is open for hiking and reservations are still required.\" Timing is rigid: \"Visitors cannot remain in the preserve after their reservation period ends. Please arrive at least an hour before your reservation period ends to give yourself time to enjoy the preserve. No entry allowed after the reservation time period is past.\" And a hired photographer is a real question mark: \"Reservations are not valid for commercial use or for shuttle.\" (all https://parks.traviscountytx.gov/parks/hamilton-pool-preserve)",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a reservation and entrance fee, not a permit fee"
   },
   {
     "id": "austin-tx-mount-bonnell",
@@ -1401,7 +1567,9 @@
     "fee": "$50 per 2 hour session",
     "blocker": "\"Sessions NOT permitted during special events or holidays.\" (https://www.austintexas.gov/parks/special-events-policies-and-procedures)",
     "accessNote": "Booking window is narrow at both ends: \"$50 per 2 hour session - book online 4 days or up to 30 days prior. Sessions NOT permitted during special events or holidays.\" Austin also lists Mt. Bonnell among the parks \"which experience high volumes of public use\" — the permit is a queue for a busy overlook, not a private booking. If a paid photographer is involved, note Austin's separate commercial-activity rule and its teeth: \"COMMERCIAL ACTIVITY means to advertise or provide a good, service, class, or instructional activity for compensation. ... Fines: $100-$500 fine, $250 minimum fine during a special event, Class C Misdemeanor.\" (all https://www.austintexas.gov/parks/special-events-policies-and-procedures). Note the city's own page spells the park \"Cover Park\" — the site is Covert Park.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "the stored list naming Mount Bonnell is not on the page today; lead time: the page's '4 days or up to 30 days prior' is ambiguous as a minimum"
   },
   {
     "id": "st-louis-mo-garden-of-the-gods-observation-trail",
@@ -1432,7 +1600,9 @@
     "fee": null,
     "blocker": "FEDERAL LAND, AND NOT THE SAME RULE AS A NATIONAL PARK. This is US Forest Service, not National Park Service. The Forest Service does not publish the NPS \"eight or fewer individuals / permits and fees are not required\" language, and its own guidance is a discretionary authorization — \"may be issued\" — so a proposal shoot here is genuinely unresolved on paper. The agency's instruction is to ask: \"Contact your local Forest Service office for information on how to apply for a De Minimis Use Authorization or a Special Use Permit.\" (https://www.fs.usda.gov/working-with-us/contracts-commercial-permits/filming)",
     "accessNote": "Roughly a 2h15m drive southeast of St. Louis — the nearest catalog anchor, but it is a day trip, not a city outing. Hours: \"Picnic area and Observation Trail hours of operation - 6 a.m. to 10 p.m.\" and \"No overnight parking is allowed in picnic area or Observation Trail parking lots.\" No entry permit is needed for the adjacent wilderness — \"No permit required for entering or camping in Garden of the Gods Wilderness.\" — but that is an access rule, not a photography rule. Also note: \"Disposable food and beverage containers are not permitted on the Observation Trail.\" (so no champagne bottle on the rocks) and \"Caution should be used due to the high cliffs in the area.\" (all https://www.fs.usda.gov/r09/shawnee/recreation/garden-gods-recreation-area)",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
   },
   {
     "id": "colorado-springs-co-garden-of-the-gods",
@@ -1465,7 +1635,9 @@
     "fee": "No charge for the six designated areas; first come, first served",
     "blocker": "Do not bring in any tables, tents, arches, trellises, etc.",
     "accessNote": "The city caps informal gatherings before a permit kicks in: \"If you plan to have more than 50 people, you will need to rent a pavilion or apply for a Special Event Permit.\" (https://coloradosprings.gov/parks/page/weddings-parks). The six Garden of the Gods areas carry their own posted capacities, from 20 people at Three Graces Plaza and High Point to 40 at Jaycee Plaza.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the stored wording is not on the page"
   },
   {
     "id": "glenwood-springs-co-hanging-lake",
@@ -1496,7 +1668,9 @@
     "fee": "Reservations are $12/person April 30 - October 31; $10/person November 1 - March 31",
     "blocker": "Hikers must have their own vehicle parked at the trailhead. Uber, taxis, and drop-offs are not permitted due to potential emergency evacuations. There is no shuttle service to the Hanging Lake parking area.",
     "accessNote": "There is no sunrise or sunset slot, and no walk-up. \"Reservations are available hourly from 7 a.m. to 5 p.m., with a 3-hour hiking window.\" and \"You must arrive within 30 minutes before or after your reservation time or you will not be allowed entry.\" (https://www.fs.usda.gov/r02/whiteriver/recreation/hanging-lake). Forest Order WRNF 2019-06 also makes it an offense to be on the trail \"without possessing a permit specifically exempting the act\" (https://www.fs.usda.gov/r02/whiteriver/alerts/hanging-lake-occupancy-and-use).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403)"
   },
   {
     "id": "telluride-co-bridal-veil-falls",
@@ -1526,7 +1700,9 @@
     "fee": null,
     "blocker": "commercial / industrial use is not permitted",
     "accessNote": "Half the year is off the table on the trail: \"Seasonal closure: December 1 - April 30.\" The land manager is a partnership, not one agency — \"This trail is the result of a cooperative effort with the Town of Telluride, Idarado Mining Company, Telluride Mountain Club and San Miguel County.\" Because commercial use is barred outright, a paid photographer is a question to put to the county before booking one (https://www.sanmiguelcountyco.gov/293/Trails).",
-    "seasonalClosure": "Seasonal closure: December 1 - April 30."
+    "seasonalClosure": "Seasonal closure: December 1 - April 30.",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence sets a group-size limit and bars commercial use; it states no permit rule for a three-person proposal, and the row records the requirement as unknown (checked 2026-12-24)"
   },
   {
     "id": "denver-co-dream-lake-rmnp",
@@ -1539,7 +1715,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Rocky Mountain National Park",
@@ -1561,7 +1737,20 @@
     "fee": null,
     "blocker": null,
     "accessNote": "No photo permit is needed, but you cannot drive to the trailhead without a separate reservation in season: \"Timed Entry + Bear Lake Road Reservations are needed to enter the Bear Lake Road Corridor between the hours of 5 a.m. to 6 p.m. daily beginning on Friday, May 22 through Sunday, October 18, 2026.\" They are not first-choice-of-date guaranteed — \"Timed entry reservations are released on a first-come, first-served basis on Recreation.gov\", with a last-chance batch at \"7 p.m. MDT on the night before a desired arrival date\" (https://www.nps.gov/romo/planyourvisit/timed-entry-permit-system.htm).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "whitefish-mt-hidden-lake-overlook",
@@ -1574,7 +1763,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Glacier National Park",
@@ -1595,7 +1784,20 @@
     "fee": null,
     "blocker": null,
     "accessNote": "No vehicle reservation this year — \"Vehicle reservations are not required in 2026.\" (https://www.nps.gov/glac/planyourvisit/goingtothesunroad.htm) — but you are on a clock at the top. \"The three-hour parking limit will be implemented July 1, 2026 through Labor Day, September 7, 2026 and will be enforced 24 hours each day\", and \"After parking, visitors must then obtain a free, timestamped parking permit from the parking permit kiosk\" (https://www.nps.gov/glac/planyourvisit/visiting-loganpass-2026.htm).",
-    "seasonalClosure": "Logan Pass is only reachable by road for part of the year, and the opening date is set by plowing, not by calendar. NPS records list openings as early as May 16 (1987) and as late as July 13 (2020 and 2022), with footnote (f): \"Pre-established closing date set for Logan Pass. Pass closes to vehicle use on third Monday in October, weather permitting.\" (https://www.nps.gov/glac/learn/news/logan-pass-opening-and-closing-dates.htm)"
+    "seasonalClosure": "Logan Pass is only reachable by road for part of the year, and the opening date is set by plowing, not by calendar. NPS records list openings as early as May 16 (1987) and as late as July 13 (2020 and 2022), with footnote (f): \"Pre-established closing date set for Logan Pass. Pass closes to vehicle use on third Monday in October, weather permitting.\" (https://www.nps.gov/glac/learn/news/logan-pass-opening-and-closing-dates.htm)",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "santa-fe-nm-kasha-katuwe-tent-rocks",
@@ -1625,7 +1827,9 @@
     "fee": "BLM ticket reservation $6.00 per person (includes a $1.00 administrative fee), plus a separate Cochiti Pueblo Tribal Access Pass at \"$20/person over age 16; $10/person 2-16 years old; and free for visitors under 2 years old\"",
     "blocker": "Access to the Monument may be closed by order of the Cochiti Tribal Governor. Closures will be posted at the gate.",
     "accessNote": "A sunrise or sunset proposal here is impossible. It is \"Day Use Only\": \"Check in begins no earlier than 7:45 a.m. with pilot vehicles leading visitors into the Monument starting at 8:00 a.m.  The last pilot car will leave the Cochiti Visitor Center at 1:00 p.m. All visitors must exit the Monument by 4:00 p.m.\" Two separate permits are needed, not one — \"The Cochiti Pueblo Tribal Access Pass and the BLM Ticket Reservation are separate, and visitors must have both permits to access the Monument.\" Tickets are capped: \"Visitors are encouraged to plan ahead and make reservations early as tickets are limited.\" (https://www.blm.gov/visit/kktr)",
-    "seasonalClosure": "Closed \"Dec. 15 – Jan. 31 (seasonal closure)\", closed Tuesdays and Wednesdays year-round, plus Easter weekend, May 3, July 13 and 14, July 25, Nov. 1, Thanksgiving Day — and \"The Monument may also be closed for no more than three additional cultural days identified by the Pueblo.\" (https://www.blm.gov/visit/kktr)"
+    "seasonalClosure": "Closed \"Dec. 15 – Jan. 31 (seasonal closure)\", closed Tuesdays and Wednesdays year-round, plus Easter weekend, May 3, July 13 and 14, July 25, Nov. 1, Thanksgiving Day — and \"The Monument may also be closed for no more than three additional cultural days identified by the Pueblo.\" (https://www.blm.gov/visit/kktr)",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a ticket reservation fee for entry, not a permit fee"
   },
   {
     "id": "taos-nm-rio-grande-gorge-bridge",
@@ -1652,7 +1856,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "The BLM publishes no permit rule for photography or gatherings at this site — its own page says only \"Open year-round\" and, on fees, \"Contact the field office for more information.\" The bridge deck itself is state highway right-of-way rather than BLM-managed land, so the answer can differ on the span versus the rim. Call the Taos Field Office at 575-758-8851 before planning anything with a photographer or a group (https://www.blm.gov/visit/rgdnnm).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "sedona-az-bell-rock",
@@ -1665,7 +1871,7 @@
       "required": "unknown",
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "Permits are not required for a wedding when: 1. Fewer than 75 people are in attendance with no paid service providers (planners, ministers, musicians, equipment vendors, etc.), and no sound equipment.",
+        "verbatim": "Permits are not required for a wedding when: Fewer than 75 people are in attendance with no paid service providers (planners, ministers, musicians, equipment vendors, etc.), and no sound equipment.",
         "sourceUrl": "https://www.fs.usda.gov/r03/coconino/permits"
       },
       "authority": "USDA Forest Service — Coconino National Forest, Red Rock Ranger District",
@@ -1684,7 +1890,9 @@
     "fee": "$5 per vehicle per day / $15 per week / $20 per annual (Red Rock Pass, Courthouse Vista trailhead)",
     "blocker": null,
     "accessNote": "You cannot park at the trailhead without a pass: \"Red Rock Pass or America the Beautiful Pass is required to park at the trailhead.\" (https://www.fs.usda.gov/r03/coconino/recreation/courthouse-vista). On the permit question, the Forest Service does not publish a proposal rule — its own wording is that \"A special use permit is required for commercial filming or photography on National Forest System lands under certain circumstances\" and that a permit is not needed \"if five or fewer people are involved in the film and photography project and are physically on site.\" Whether a hired proposal photographer counts is a call for the Red Rock Ranger District, not for us (https://www.fs.usda.gov/r03/coconino/permits).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is the Red Rock Pass (entry and parking); lead time: no lead-time sentence on the page (source refused)"
   },
   {
     "id": "flagstaff-az-havasu-falls",
@@ -1715,7 +1923,9 @@
     "fee": "Campground permits are $455 per person for 3 nights. Lodge permits are $2,277 per lodge room for 3 nights – up to four people.",
     "blocker": "Photography, filming, documenting, or recording using any means for commercial purposes is also prohibited.",
     "accessNote": "This is not a park and not a national monument — it is a sovereign nation with its own permit regime, and it is the one place on this list where a specific date is often simply unavailable. \"The Havasupai Tribe (the 'Tribe') is a federally recognized Indian tribe with sovereign immunity.\" \"ALL visits to Havasupai require a booking made PRIOR to arrival.\" There is no day hike and no one-night option: \"All Bookings are 4 Days / 3 Nights.\" You cannot buy someone else's date: \"Reselling or transferring of bookings, in whole or in part, is strictly prohibited\", and \"PATLs cannot be named or changed after a booking is made.\" Refunds are narrow — \"Cancellations made within 90 days of the first day of your permit start date are not eligible for a refund.\" Showing up without one is a crime, not a fine: \"Entering the Reservation without a permit and wristband is trespassing.\" (https://www.havasupaireservations.com/faq, https://www.havasupaireservations.com/)",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a campground and lodge permit, not a proposal permit"
   },
   {
     "id": "tucson-az-signal-hill-saguaro",
@@ -1728,7 +1938,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Saguaro National Park",
@@ -1747,7 +1957,20 @@
     "fee": null,
     "blocker": null,
     "accessNote": "The approach is unpaved: the Bajada Loop Drive is \"This unpaved, graded dirt road offers scenic pullouts, picnic areas, and hiking trailheads in a 6 mile (9.7 km) loop.\" (https://www.nps.gov/sagu/planyourvisit/gettingaround.htm). The park does not publish gate hours for the loop drives on its Getting Around or Operating Hours pages — confirm the closing time for your date with the park at 520-733-5153 before planning a sunset.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "sun-valley-id-redfish-lake-north-shore",
@@ -1778,7 +2001,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "The Forest Service publishes no proposal or personal-photography rule for the Sawtooth NRA. Its stated triggers are occupancy of the land, income derived from the use, and \"they are hosting an activity or event that involves more than 75 spectators or participants.\" A paid photographer sits squarely in the second one, and the forest's own instruction is to ask: \"fill out a proposal form and contact one of our offices to confirm whether your use requires a special use permit.\" Sawtooth NRA (Ketchum & Stanley): (208) 774-3017 or (208) 727-5008 (https://www.fs.usda.gov/r04/sawtooth/permits/special-and-commercial-uses).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
   },
   {
     "id": "phoenix-az-papago-hole-in-the-rock",
@@ -1806,7 +2031,9 @@
     "fee": null,
     "blocker": null,
     "accessNote": "Phoenix publishes park hours but no photography or proposal permit rule. Hours from the park's own page: \"Parking/Entrance Hours: East of Galvin Pkwy. - 5 a.m. to 7 p.m. West of Galvin Pkwy.- Sunrise to Sunset\" and \"Trail Hours: 5 a.m. to 11 p.m.\" — a summer sunset here can fall after the east-side parking gate closes at 7 p.m., so check the gate against your date. Papago is also unusual for the city: \"The ramadas at Papago Park are available for public use, however unlike most City of Phoenix ramadas, they do require a reservation.\" Confirm with the Ranger Office at 602-495-5458 or Parks events at 602-262-6412 (https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/papago-park.html).",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "phoenix-az-camelback-echo-canyon",
@@ -1834,7 +2061,9 @@
     "fee": null,
     "blocker": "Parking is limited at Camelback Mountain trailheads. Parking is not permitted along the majority of roadways near the trailheads. Vehicles parked in violation of posted signs will be towed at the owner's expense.",
     "accessNote": "Phoenix publishes no photography or proposal permit rule for its preserves, but it does close this trail outright on heat days: \"On days when the NWS issues an Extreme Heat Warning, the following trails are restricted from 8 a.m. to 5 p.m: Camelback Mountain Preserve - Echo Canyon and Cholla Trail\". That is not rare — \"In 2024, Phoenix experienced 45 days of trail closures due to extreme heat warnings between May 1 and October 13\" (https://www.phoenix.gov/administration/departments/parks/activities-facilities/trails/heat-safety.html). Park hours are \"Sunrise to sunset\", and Cholla Trail is separately \"closed for construction from August 17-28, 2026\". Confirm with the gatehouse at 602-534-5867.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "portland-me-portland-head-light",
@@ -1875,7 +2104,9 @@
     "blocker": "Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park. (Town of Cape Elizabeth, Fort Williams Park Ceremony Regulations, as of Dec. 2024.) Separately: \"All commercial photography at the lighthouse and in the park needs the approval of the Director of Fort Williams Park.\" Drones shall not operate within 300 feet of Portland Head Light.",
     "seasonalClosure": null,
     "capstoneEligible": false,
-    "ineligibleReason": "Town of Cape Elizabeth, Fort Williams Park Ceremony Regulations (as of Dec. 2024): \"Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park.\""
+    "ineligibleReason": "Town of Cape Elizabeth, Fort Williams Park Ceremony Regulations (as of Dec. 2024): \"Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "BAN: Town of Cape Elizabeth regulations, quoted on the cited page: \"Ceremonies and photographs are not permitted on the Portland Head Light Parcel inside the park.\""
   },
   {
     "id": "portland-me-two-lights-state-park",
@@ -1912,7 +2143,9 @@
     "leadTimeDays": null,
     "fee": "Day-use fee at Two Lights: $5.00 Maine resident, $7.00 non-resident, $2.00 over-65 non-resident (per person, per day)",
     "blocker": "The general use of drones (UAS) is prohibited in Maine State Parks, Historic Sites, or DACF Boat Launches without direct oversight and guidance of an approved law enforcement agency or by the issue of a Special Activity Permit. The two lighthouses are outside the park boundary and are not publicly accessible — the western light is a private home.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24); fee: the fee is a day-use fee"
   },
   {
     "id": "north-conway-nh-artists-bluff",
@@ -1947,7 +2180,9 @@
     "leadTimeDays": 30,
     "fee": "All permits require submission of permit application and the administrative fee of $100. If the application is submitted less than 30 days prior to the event, an additional expedite fee of $100 will be required.",
     "blocker": "The tramway alternative to this viewpoint is out of service: \"Please note: As of May 2026, the Cannon Mountain Aerial Tramway is closed and undergoing a replacement project. It is not expected to operate during the 2026 Summer season.\" Drone operators are not permitted to take off or land within NH State Park boundaries. Franconia Notch State Park sits inside the White Mountain National Forest — the surrounding forest is FEDERAL land under different rules.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum"
   },
   {
     "id": "north-conway-nh-mount-washington-summit",
@@ -1980,7 +2215,9 @@
     "leadTimeDays": 30,
     "fee": "All permits require submission of permit application and the administrative fee of $100. If the application is submitted less than 30 days prior to the event, an additional expedite fee of $100 will be required.",
     "blocker": "Published 2026 summit-building hours run May 22 – October 18. Access is by the privately operated Mount Washington Auto Road or Cog Railway, or on foot — the state park owns only the summit; the surrounding 800,000+ acres are White Mountain National Forest (FEDERAL). \"The TIP TOP HOUSE is currently closed to the public for renovations. A re-opening date is not yet determined.\" Drone operators are not permitted to take off or land within NH State Park boundaries.",
-    "seasonalClosure": "\"During off hours and the off-season the park is typically not staffed, comfort stations are not available and gates may be closed. The off-season poses unique risks inherent when participating in outdoor recreational activities.\" — https://www.nhstateparks.org/find-parks-trails/mt-washington-state-park"
+    "seasonalClosure": "\"During off hours and the off-season the park is typically not staffed, comfort stations are not available and gates may be closed. The off-season poses unique risks inherent when participating in outdoor recreational activities.\" — https://www.nhstateparks.org/find-parks-trails/mt-washington-state-park",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: the page states an expedite fee for applications under 30 days; it does not state a 30-day minimum"
   },
   {
     "id": "stowe-vt-sterling-pond",
@@ -2011,7 +2248,9 @@
     "leadTimeDays": 30,
     "fee": "No fee for ordinary small-group recreational use. If a special use permit is required: \"Fees start at $50 per permit.\" Day use fees apply at the park.",
     "blocker": "A permit becomes required if \"The activity is organized or publicized\" or \"The activity involves a fee charged to participants.\" Black bears are active daily at Smugglers' Notch State Park; food and aromatic items must be stowed.",
-    "seasonalClosure": "Smugglers' Notch State Park Season: \"Third weekend in May through the second Monday in October.\" — https://vtstateparks.com/smugglers.html (the VT-108 road through the notch is not maintained for through traffic in winter)"
+    "seasonalClosure": "Smugglers' Notch State Park Season: \"Third weekend in May through the second Monday in October.\" — https://vtstateparks.com/smugglers.html (the VT-108 road through the notch is not maintained for through traffic in winter)",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the page's 'no fee for ordinary small-group recreational use' is not on the page; lead time: no lead-time sentence on the page"
   },
   {
     "id": "killington-vt-quechee-gorge",
@@ -2047,7 +2286,9 @@
     "leadTimeDays": 30,
     "fee": "Day Use/Camping fees apply. If a special use permit is required: \"Fees start at $50 per permit.\"",
     "blocker": "A permit becomes required if \"The activity is organized or publicized\" or \"The activity involves a fee charged to participants.\" The state leases the park from the US Army Corps of Engineers — \"In 1965, the State of Vermont leased the park from the Army Corps and turned over the management and operations of the property to the Department of Forests, Parks and Recreation.\"",
-    "seasonalClosure": "Quechee State Park Season: \"Memorial Day weekend through the second Monday in October.\" — https://vtstateparks.com/quechee.html"
+    "seasonalClosure": "Quechee State Park Season: \"Memorial Day weekend through the second Monday in October.\" — https://vtstateparks.com/quechee.html",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the day-use fee and no lead-time sentence; lead time: no lead-time sentence on the page"
   },
   {
     "id": "boston-ma-public-garden",
@@ -2060,7 +2301,7 @@
       "required": false,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "No person shall, in any public park (including any boundary road thereof), or other public place (including any parkway) under the control of the Parks and Recreation Commission; unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter",
+        "verbatim": "unless under a lease or concession granted under Chapter 365 of the Acts of 1897, and unless a written permit be on their person or prominently displayed, engage in any commercial enterprise or solicit business or display or distribute any commercial advertising matter",
         "sourceUrl": "https://www.boston.gov/departments/parks-and-recreation/parks-rules-and-regulations"
       },
       "authority": "City of Boston Parks and Recreation Department / Parks and Recreation Commission",
@@ -2083,7 +2324,9 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "Stay off the lawn and the beds. City rules prohibit any person from \"sit, stand or lie upon lawn areas in the Public Garden except such lawn areas designated as sitting areas\" and \"go upon any flower bed or cultivated area\"; the Public Grounds ordinance separately bars walking, standing or sitting on the grass in the Public Garden with no mayoral exemption available. Also barred: climbing on any \"balustrade, railing, fence, wall, roof, statue, monument, fountain, bush or tree.\"",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the sentence bars unpermitted commercial enterprise; it does not say a couple's proposal with a photographer needs no permit, which the row claims"
   },
   {
     "id": "boston-ma-walden-pond",
@@ -2115,9 +2358,32 @@
       "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit"
     ],
     "leadTimeDays": 7,
-    "fee": "Photography permit $45 per permit (DCR). Daily parking: $8 vehicles with MA plates, $30 vehicles registered out of state.",
+    "fee": "photography $45 per permit",
     "blocker": "Walden Pond State Reservation in Concord does not allow any weddings from May 1 to Oct. 31, due to high recreational use during that time. (Massachusetts DCR, \"Weddings at state parks.\") Park restrictions also list \"No drones.\" Park hours are 5:00 am–7:30 pm.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.mass.gov/info-details/weddings-at-state-parks",
+        "sentence": "You don’t need a separate permit to take photos and videos during a permitted wedding ceremony at a state park. If you don’t have a permit for your wedding, you need a special use permit to take photos and videos in a state park."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.mass.gov/info-details/weddings-at-state-parks",
+        "sentence": "You don’t need a separate permit to take photos and videos during a permitted wedding ceremony at a state park. If you don’t have a permit for your wedding, you need a special use permit to take photos and videos in a state park."
+      },
+      {
+        "claim": "fee",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "photography $45 per permit"
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "Applications must be submitted with at least a 7 day notice"
+      }
+    ]
   },
   {
     "id": "berkshires-ma-mount-greylock",
@@ -2149,9 +2415,32 @@
       "https://www.mass.gov/info-details/weddings-at-state-parks"
     ],
     "leadTimeDays": 7,
-    "fee": "Photography permit $45 per permit (DCR). \"Applications must be submitted with at least a 7 day notice\" and a certificate of liability insurance naming DCR as additional insured with a minimum of $1,000,000 is required.",
+    "fee": "photography $45 per permit",
     "blocker": "Summit restrictions include \"No drones\" and \"No vehicles over 22 feet in length allowed on Mount Greylock Scenic Byway.\" \"Veterans War Memorial Tower and Bascom Lodge open for the season May 23, 2026.\"",
-    "seasonalClosure": "\"Auto Roads to the summit open for the season May 16 through October 30, 2026\" — https://www.mass.gov/locations/mount-greylock-state-reservation (outside that window the summit is reachable only on foot or by snowmobile)"
+    "seasonalClosure": "\"Auto Roads to the summit open for the season May 16 through October 30, 2026\" — https://www.mass.gov/locations/mount-greylock-state-reservation (outside that window the summit is reachable only on foot or by snowmobile)",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "Interested in professional photography or a film/video production? The DCR maintains many facilities throughout the state that provides a perfect backdrop. You will need a permit."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "Interested in professional photography or a film/video production? The DCR maintains many facilities throughout the state that provides a perfect backdrop. You will need a permit."
+      },
+      {
+        "claim": "fee",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "photography $45 per permit"
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://www.mass.gov/how-to/apply-for-a-state-parks-photography-or-a-filmvideo-production-permit",
+        "sentence": "Applications must be submitted with at least a 7 day notice"
+      }
+    ]
   },
   {
     "id": "newport-ri-cliff-walk",
@@ -2178,7 +2467,9 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "Section closed: \"Please be advised that as a result, the portion of the Cliff Walk between Narragansett Avenue and Webster Street will be closed for the foreseeable future. Visitors to the Cliff Walk are asked to follow detour signs and to not attempt to enter the restricted area.\" (City of Newport — the closed span is immediately south of Forty Steps.) The City publishes no permit rule covering photography or private gatherings on the Cliff Walk itself; its published park-reservation product is the King Park Gazebo, \"reserved for small wedding ceremonies (not receptions), for a $100.00 (RESIDENT) or $250.00 (NON-RESIDENT) reservation fee.\" Call 401-845-5800 before assuming anything about the Cliff Walk.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "newport-ri-brenton-point",
@@ -2211,7 +2502,9 @@
     "leadTimeDays": 30,
     "fee": "Commercial Photography Permit — Impact Cost: production size 1-25 = $25 cost per day per location. No fee for an unpaid photographer with a group of 15 or fewer in general use areas.",
     "blocker": "If you hire a paid photographer: \"Professional photographers must be approved vendors if they are charging for their services, which constitutes “doing business” in state parks.  Any photo shoot that has more than 15 people, uses props, or in any way interferes with normal park activities will require a Special Use Permit in addition to becoming an approved vendor.\" Special Use Permit applications must be received online at least 30 days in advance.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the 'no fee for an unpaid photographer' clause is not on the cached pages; lead time: the page says both 30 BUSINESS days and 30 days for the same permit; the two conflict"
   },
   {
     "id": "mystic-ct-gillette-castle",
@@ -2247,7 +2540,9 @@
     "leadTimeDays": null,
     "fee": "There is a non-refundable, non-transferable fee of $285 to rent the terrace for a wedding ceremony (terrace rental only; the grounds are free to use).",
     "blocker": "Do not apply through DEEP's Special Use process — \"No weddings, private events, nor use of a drone by a member of the public are authorized through the Special Use application and process.\" Terrace rental, if you want it, is narrow: \"The space is available to rent from June thru September, on Saturdays only\" at 10:00 A.M. or 5:30 P.M. only, and \"Weddings may be booked after January 31st for the upcoming season.\"",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "BAN on this route: DEEP page: \"No weddings, private events, nor use of a drone by a member of the public are authorized through the Special Use application and process.\""
   },
   {
     "id": "provincetown-ma-herring-cove",
@@ -2277,7 +2572,9 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "FEDERAL JURISDICTION FLAG: Herring Cove Beach, Race Point Beach, Coast Guard Beach, Nauset Light Beach and Marconi Beach are all inside Cape Cod National Seashore and are administered by the National Park Service — none of the five New England state-park regimes apply. NPS lists among the \"Types of special events that generally require special use permits at the Cape Cod National Seashore\": \"Wedding ceremonies and informal receptions\", \"Filming\" and \"Still photography\". Herring Cove is on the NPS list of \"Locations generally available for special events.\" Route the permit question to Cape Cod National Seashore, not to mass.gov.",
-    "seasonalClosure": null
+    "seasonalClosure": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the sentence is the general special-use definition on a page last updated in 2021; it does not clearly state that a proposal with a photographer needs a permit"
   },
   {
     "id": "gatlinburg-tn-kuwohi-observation-tower",
@@ -2290,7 +2587,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2306,7 +2603,20 @@
       "https://www.nps.gov/thingstodo/kuwohi.htm",
       "https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm"
     ],
-    "accessNote": "Kuwohi Road is seasonal — the park's seasonal road schedule lists it as \"4/1-11/29\", closed the rest of the year, which rules out a winter date entirely (https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm). Great Smoky also requires a paid parking tag; the park notes \"Obtaining a filming or photography permit does not exempt you from the parking tag requirement.\""
+    "accessNote": "Kuwohi Road is seasonal — the park's seasonal road schedule lists it as \"4/1-11/29\", closed the rest of the year, which rules out a winter date entirely (https://www.nps.gov/grsm/planyourvisit/seasonalroads.htm). Great Smoky also requires a paid parking tag; the park notes \"Obtaining a filming or photography permit does not exempt you from the parking tag requirement.\"",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "bozeman-mt-lake-butte-overlook",
@@ -2319,7 +2629,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2334,7 +2644,20 @@
       "https://www.nps.gov/yell/planyourvisit/filmpermit.htm",
       "https://www.nps.gov/yell/planyourvisit/parkroads.htm"
     ],
-    "accessNote": "Lake Butte Overlook is on the East Entrance Road, which is seasonal: the park's road schedule lists \"Open May 1 - October 31, 2026: East Entrance to Fishing Bridge (Sylvan Pass)\", and adds that \"All dates are subject to change depending on weather conditions.\" Road status line: (307) 344-2117 (https://www.nps.gov/yell/planyourvisit/parkroads.htm)."
+    "accessNote": "Lake Butte Overlook is on the East Entrance Road, which is seasonal: the park's road schedule lists \"Open May 1 - October 31, 2026: East Entrance to Fishing Bridge (Sylvan Pass)\", and adds that \"All dates are subject to change depending on weather conditions.\" Road status line: (307) 344-2117 (https://www.nps.gov/yell/planyourvisit/parkroads.htm).",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "bozeman-mt-artist-point",
@@ -2367,7 +2690,9 @@
         "verbatim": "The activity does not take place in a small or confined area that receives a high volume of visitation.",
         "sourceUrl": "https://www.nps.gov/yell/planyourvisit/filmpermit.htm"
       }
-    ]
+    ],
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "seattle-wa-hurricane-ridge",
@@ -2380,7 +2705,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2395,7 +2720,20 @@
       "https://www.nps.gov/olym/planyourvisit/special-use-permits-commercial-permits-overnight-reservations.htm",
       "https://www.nps.gov/olym/planyourvisit/visiting-hurricane-ridge.htm"
     ],
-    "accessNote": "Winter dates are restricted to a three-day week: \"During the winter season, the road is scheduled to be open Friday through Sunday and holiday Mondays, weather and road conditions permitting, and closed all other days,\" and \"All vehicles must carry tire chains during the winter season.\" The park also warns \"Hurricane Ridge Road may be closed at any time due to weather-related conditions.\" Road and weather line: (360) 565-3131 (https://www.nps.gov/olym/planyourvisit/visiting-hurricane-ridge.htm). Separately, if you intend an actual ceremony rather than a proposal, Olympic states \"A permit is required for all wedding ceremonies held within Olympic National Park.\""
+    "accessNote": "Winter dates are restricted to a three-day week: \"During the winter season, the road is scheduled to be open Friday through Sunday and holiday Mondays, weather and road conditions permitting, and closed all other days,\" and \"All vehicles must carry tire chains during the winter season.\" The park also warns \"Hurricane Ridge Road may be closed at any time due to weather-related conditions.\" Road and weather line: (360) 565-3131 (https://www.nps.gov/olym/planyourvisit/visiting-hurricane-ridge.htm). Separately, if you intend an actual ceremony rather than a proposal, Olympic states \"A permit is required for all wedding ceremonies held within Olympic National Park.\"",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "seattle-wa-reflection-lakes",
@@ -2408,7 +2746,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2424,7 +2762,20 @@
       "https://www.nps.gov/places/reflection-lakes.htm",
       "https://www.nps.gov/mora/learn/news/mount-rainier-national-park-will-not-require-timed-entry-reservations-in-2026.htm"
     ],
-    "accessNote": "Summer-only by car: the park lists \"Season: Summer Only (June - September)\" and notes \"Reflection Lakes is located along Stevens Canyon Road which is open to vehicles during the summer season, typically from late June-September\" (https://www.nps.gov/places/reflection-lakes.htm). Good news for 2026 — \"Mount Rainier National Park will not implement a timed entry reservation for any portion of the park in 2026\" (https://www.nps.gov/mora/learn/news/mount-rainier-national-park-will-not-require-timed-entry-reservations-in-2026.htm). Note that an actual wedding ceremony is different: the park says \"Weddings are permitted for a 3-hour timeframe\" under a permit. A proposal is not a ceremony."
+    "accessNote": "Summer-only by car: the park lists \"Season: Summer Only (June - September)\" and notes \"Reflection Lakes is located along Stevens Canyon Road which is open to vehicles during the summer season, typically from late June-September\" (https://www.nps.gov/places/reflection-lakes.htm). Good news for 2026 — \"Mount Rainier National Park will not implement a timed entry reservation for any portion of the park in 2026\" (https://www.nps.gov/mora/learn/news/mount-rainier-national-park-will-not-require-timed-entry-reservations-in-2026.htm). Note that an actual wedding ceremony is different: the park says \"Weddings are permitted for a 3-hour timeframe\" under a permit. A proposal is not a ceremony.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "bend-or-watchman-overlook",
@@ -2437,7 +2788,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2453,7 +2804,20 @@
       "https://www.nps.gov/crla/planyourvisit/hours.htm",
       "https://www.nps.gov/crla/planyourvisit/scenic-rim-drive.htm"
     ],
-    "accessNote": "Rim Drive is snow-closed for over half the year and the reopening date is not fixed. The park says these roads \"close for the season with the first big snowstorm, or on November 1, whichever comes first,\" and that \"Typically, plowing begins on West Rim Drive in mid-April and all roads are ready to open by mid-July. However, opening dates depend on winter snow totals, late snow fall and other weather related events.\" Do not lock a spring date on this one (https://www.nps.gov/crla/planyourvisit/hours.htm)."
+    "accessNote": "Rim Drive is snow-closed for over half the year and the reopening date is not fixed. The park says these roads \"close for the season with the first big snowstorm, or on November 1, whichever comes first,\" and that \"Typically, plowing begins on West Rim Drive in mid-April and all roads are ready to open by mid-July. However, opening dates depend on winter snow totals, late snow fall and other weather related events.\" Do not lock a spring date on this one (https://www.nps.gov/crla/planyourvisit/hours.htm).",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "las-vegas-nv-zabriskie-point",
@@ -2466,7 +2830,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2480,7 +2844,20 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/deva/learn/management/filming-and-photography.htm"
     ],
-    "accessNote": "The overlook itself is open year-round, but Death Valley notes that filming activity along State Highway 190 can pull in Caltrans permitting and California Highway Patrol traffic control — stay on the overlook and off the roadway. Drones are separately prohibited: \"Launching, landing, or operating an unmanned aircraft\" is not allowed (https://www.nps.gov/deva/learn/management/filming-and-photography.htm)."
+    "accessNote": "The overlook itself is open year-round, but Death Valley notes that filming activity along State Highway 190 can pull in Caltrans permitting and California Highway Patrol traffic control — stay on the overlook and off the roadway. Drones are separately prohibited: \"Launching, landing, or operating an unmanned aircraft\" is not allowed (https://www.nps.gov/deva/learn/management/filming-and-photography.htm).",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "las-vegas-nv-zion-canyon-junction-bridge",
@@ -2493,7 +2870,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2508,7 +2885,20 @@
       "https://www.nps.gov/zion/planyourvisit/filming-and-still-photography.htm",
       "https://www.nps.gov/zion/planyourvisit/zion-canyon-shuttle-system.htm"
     ],
-    "accessNote": "Zion publishes photography closures that go beyond the servicewide rule, so location matters here: \"No filming or still photography is allowed within designated Wilderness or Recommended Wilderness Areas. This includes most slot canyons.\" Also \"No filming on the West Rim Trail (including Scout Lookout and the trail to Angels Landing)\" and \"Riverside Walk and Narrows trails are not currently permitted.\" Canyon Junction Bridge is in the developed road corridor and is not on that list. Getting there: \"During the shuttle season, visitors cannot drive personal vehicles on the Zion Canyon Scenic Drive\" — but \"No ticket, permit, or reservation needed to ride the park shuttle or enter Zion National Park\" and \"The park shuttle is free to ride.\""
+    "accessNote": "Zion publishes photography closures that go beyond the servicewide rule, so location matters here: \"No filming or still photography is allowed within designated Wilderness or Recommended Wilderness Areas. This includes most slot canyons.\" Also \"No filming on the West Rim Trail (including Scout Lookout and the trail to Angels Landing)\" and \"Riverside Walk and Narrows trails are not currently permitted.\" Canyon Junction Bridge is in the developed road corridor and is not on that list. Getting there: \"During the shuttle season, visitors cannot drive personal vehicles on the Zion Canyon Scenic Drive\" — but \"No ticket, permit, or reservation needed to ride the park shuttle or enter Zion National Park\" and \"The park shuttle is free to ride.\"",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "las-vegas-nv-bryce-sunset-point",
@@ -2521,7 +2911,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2535,7 +2925,20 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/brca/planyourvisit/filmphotoguidelines.htm"
     ],
-    "accessNote": "No reservation system and the rim road stays open year-round, but drones are banned outright: the park states \"use of remote-controlled equipment (including but not limited to helicopters, drones, and other aircraft-based equipment) within Bryce Canyon National Park is prohibited by law\" (https://www.nps.gov/brca/planyourvisit/filmphotoguidelines.htm)."
+    "accessNote": "No reservation system and the rim road stays open year-round, but drones are banned outright: the park states \"use of remote-controlled equipment (including but not limited to helicopters, drones, and other aircraft-based equipment) within Bryce Canyon National Park is prohibited by law\" (https://www.nps.gov/brca/planyourvisit/filmphotoguidelines.htm).",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "black-hills-sd-pinnacles-overlook",
@@ -2548,7 +2951,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2562,7 +2965,20 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/badl/planyourvisit/permits.htm"
     ],
-    "accessNote": "If you are planning an actual ceremony rather than a proposal, Badlands requires a Special Use Permit and states \"All permits must be submitted 45 days in advance\" with a $100 non-refundable application fee (https://www.nps.gov/badl/planyourvisit/permits.htm). A three-person proposal does not trigger that."
+    "accessNote": "If you are planning an actual ceremony rather than a proposal, Badlands requires a Special Use Permit and states \"All permits must be submitted 45 days in advance\" with a $100 non-refundable application fee (https://www.nps.gov/badl/planyourvisit/permits.htm). A three-person proposal does not trigger that.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "washington-dc-hawksbill-summit",
@@ -2575,7 +2991,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2589,7 +3005,20 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/shen/planyourvisit/special-use-permits.htm"
     ],
-    "accessNote": "Worth knowing if the proposal turns into a ceremony on the spot: Shenandoah needs no wedding permit when \"No props, sets, decor, music, or other equipment will be used and the group size is 15 or less people,\" and separately bans one common prop outright — \"Live flowers and plant material of any type (cut or potted) are not permitted at outdoor ceremonies in the Park\" (https://www.nps.gov/shen/planyourvisit/special-use-permits.htm). Skyline Drive can close on short notice for snow, ice or fog; check park conditions before driving up."
+    "accessNote": "Worth knowing if the proposal turns into a ceremony on the spot: Shenandoah needs no wedding permit when \"No props, sets, decor, music, or other equipment will be used and the group size is 15 or less people,\" and separately bans one common prop outright — \"Live flowers and plant material of any type (cut or potted) are not permitted at outdoor ceremonies in the Park\" (https://www.nps.gov/shen/planyourvisit/special-use-permits.htm). Skyline Drive can close on short notice for snow, ice or fog; check park conditions before driving up.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "san-francisco-ca-tunnel-view",
@@ -2602,7 +3031,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2617,7 +3046,9 @@
       "https://www.nps.gov/yose/planyourvisit/filming.htm",
       "https://www.nps.gov/yose/learn/news/yosemite-national-park-will-not-require-vehicle-reservations-in-2026.htm"
     ],
-    "accessNote": "No reservation needed in 2026: \"Yosemite National Park today announced it will no longer use a timed reservation system in 2026,\" concluding that \"a season-wide reservation requirement is not the most effective approach for 2026\" (https://www.nps.gov/yose/learn/news/yosemite-national-park-will-not-require-vehicle-reservations-in-2026.htm). Two Yosemite-specific rules to respect: \"Except for casual filming by visitors, special use permits for filming are required for all filming activities in wilderness areas, no matter the group size or equipment used\" — Tunnel View is roadside, not wilderness — and night photography and artificial lighting are prohibited without a permit."
+    "accessNote": "No reservation needed in 2026: \"Yosemite National Park today announced it will no longer use a timed reservation system in 2026,\" concluding that \"a season-wide reservation requirement is not the most effective approach for 2026\" (https://www.nps.gov/yose/learn/news/yosemite-national-park-will-not-require-vehicle-reservations-in-2026.htm). Two Yosemite-specific rules to respect: \"Except for casual filming by visitors, special use permits for filming are required for all filming activities in wilderness areas, no matter the group size or equipment used\" — Tunnel View is roadside, not wilderness — and night photography and artificial lighting are prohibited without a permit.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row says night photography and artificial lighting are prohibited without a permit; the park page says night still photography with artificial lighting is prohibited and states no permit route"
   },
   {
     "id": "cleveland-oh-brandywine-falls",
@@ -2630,7 +3061,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service",
@@ -2644,7 +3075,20 @@
       "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
       "https://www.nps.gov/cuva/planyourvisit/permitsandreservations.htm"
     ],
-    "accessNote": "A useful crowding tell from the park's own wedding-permit rules: Cuyahoga Valley lists Brandywine Falls as an available ceremony location but does not make it available on weekends, holidays, or during October — the falls are simply too busy then. That restriction applies to wedding permits, not to a three-person proposal, but it tells you which dates to avoid. The boardwalk decks are small and fill up (https://www.nps.gov/cuva/planyourvisit/permitsandreservations.htm)."
+    "accessNote": "A useful crowding tell from the park's own wedding-permit rules: Cuyahoga Valley lists Brandywine Falls as an available ceremony location but does not make it available on weekends, holidays, or during October — the falls are simply too busy then. That restriction applies to wedding permits, not to a three-person proposal, but it tells you which dates to avoid. The boardwalk decks are small and fill up (https://www.nps.gov/cuva/planyourvisit/permitsandreservations.htm).",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
+      }
+    ]
   },
   {
     "id": "key-west-fl-fort-jefferson",
@@ -2675,7 +3119,9 @@
         "verbatim": "Federal law requires a permit for all filming, no matter the size of the crew or the type of equipment.",
         "sourceUrl": "https://www.nps.gov/drto/planyourvisit/permitsandreservations.htm"
       }
-    ]
+    ],
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "stateline-nv-sand-harbor-boulders",
@@ -2699,7 +3145,7 @@
       "sourceUrl": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park"
     },
     "privacy": {
-      "verbatim": "Asking users to move from an area on the beach is strickly prohibited and will result in immediate revocation of the group area.",
+      "verbatim": "Asking users to move from an area on the beach is strictly prohibited and will result in immediate revocation of the group area.",
       "sourceUrl": "https://parks.nv.gov/parks/lake-tahoe-nevada-state-park"
     },
     "backup": "stateline-nv-spooner-lake",
@@ -2710,7 +3156,9 @@
     ],
     "leadTimeDays": 14,
     "fee": "Class A photography permit $50 per day (1-3 vehicles or 2-15 people); $500/year annual. Plus a $25 non-refundable application fee. Park entry $10.00 ($15.00 for Non-NV Vehicles) is charged separately.",
-    "blocker": "Certificate of liability insurance required with a $2 million general aggregate / $1 million per occurrence minimum, plus a separate additional insured endorsement naming \"The State of Nevada, Division of State Parks, Department of Conservation and Natural Resources, its officers, employees, and agents as additional insured under the terms of this policy.\" Applications filed later than two weeks out are automatically denied; the statewide page separately instructs applying at least 30 days ahead."
+    "blocker": "Certificate of liability insurance required with a $2 million general aggregate / $1 million per occurrence minimum, plus a separate additional insured endorsement naming \"The State of Nevada, Division of State Parks, Department of Conservation and Natural Resources, its officers, employees, and agents as additional insured under the terms of this policy.\" Applications filed later than two weeks out are automatically denied; the statewide page separately instructs applying at least 30 days ahead.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page; lead time: no lead-time sentence on the page"
   },
   {
     "id": "stateline-nv-spooner-lake",
@@ -2739,7 +3187,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "Class A photography permit $50 per day (1-3 vehicles or 2-15 people), plus a $25 non-refundable application fee. Park entry $10.00 ($15.00 for Non-NV Vehicles).",
-    "blocker": "Certificate of liability insurance required: $2 million general aggregate, $1 million per occurrence, plus a separate additional insured endorsement naming the State of Nevada."
+    "blocker": "Certificate of liability insurance required: $2 million general aggregate, $1 million per occurrence, plus a separate additional insured endorsement naming the State of Nevada.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
   },
   {
     "id": "las-vegas-nv-valley-of-fire-white-domes",
@@ -2772,7 +3222,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "Class A photography permit $50 per day, plus a $25 non-refundable application fee, plus a $100/day non-refundable date-reservation fee at Valley of Fire. Park entry $10.00 ($15.00 for Non-NV Vehicles) charged separately.",
-    "blocker": "Valley of Fire's own photography rules state \"Filming/photography prohibited on weekends and holidays (Class A photography is the exception).\" and \"There is a $100/day non-refundable fee to reserve dates. This fee is in addition to permit fees.\" Certificate of liability insurance and an additional insured endorsement naming the State of Nevada are required. The park also closes entirely December 1 through December 14 each year."
+    "blocker": "Valley of Fire's own photography rules state \"Filming/photography prohibited on weekends and holidays (Class A photography is the exception).\" and \"There is a $100/day non-refundable fee to reserve dates. This fee is in addition to permit fees.\" Certificate of liability insurance and an additional insured endorsement naming the State of Nevada are required. The park also closes entirely December 1 through December 14 each year.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
   },
   {
     "id": "las-vegas-nv-spring-mountain-ranch",
@@ -2804,7 +3256,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "Class A photography permit $50 per day, plus a $25 non-refundable application fee. Entry fees apply to all visitors in addition to photography fees.",
-    "blocker": "Certificate of liability insurance plus a separate additional insured endorsement naming the State of Nevada. The application states \"Fully completed application and insurance requirements must be submitted to: crichardson@parks.nv.gov and smrsp@parks.nv.gov no less than 30 days prior to date requested\" and that \"Submission of application does not guarantee a permit.\""
+    "blocker": "Certificate of liability insurance plus a separate additional insured endorsement naming the State of Nevada. The application states \"Fully completed application and insurance requirements must be submitted to: crichardson@parks.nv.gov and smrsp@parks.nv.gov no less than 30 days prior to date requested\" and that \"Submission of application does not guarantee a permit.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
   },
   {
     "id": "las-vegas-nv-cathedral-gorge-moon-caves",
@@ -2833,7 +3287,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "Class A photography permit $50 per day, plus a $25 non-refundable application fee. Day use entrance fee: $5.00 per vehicle (Non-NV Vehicles $10.00 per vehicle).",
-    "blocker": "Certificate of liability insurance required: $2 million general aggregate, $1 million per occurrence, plus a separate additional insured endorsement naming the State of Nevada."
+    "blocker": "Certificate of liability insurance required: $2 million general aggregate, $1 million per occurrence, plus a separate additional insured endorsement naming the State of Nevada.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the Class A fee is in a flattened table; the stored wording is not on the page"
   },
   {
     "id": "las-vegas-nv-snow-canyon-overlook",
@@ -2865,7 +3321,9 @@
     ],
     "leadTimeDays": 5,
     "fee": "Annual Professional Photography pass, purchased by the photographer: \"Tier 1: $225. Allows up to 5 professional shoots per year.\" / \"Tier 2: $400. Allows up to 10 professional shoots per year.\"",
-    "blocker": "There is no one-off option. The park states \"Note: One-time Special Use Permits are not issued for professional photography portrait sessions.\" and \"Passes must be purchased by the photographer (not client) at least five days in advance of shoot.\" If your photographer does not already hold a current Snow Canyon annual pass, they must buy one before your shoot, and every individual shoot must also be pre-scheduled by email at least five days out."
+    "blocker": "There is no one-off option. The park states \"Note: One-time Special Use Permits are not issued for professional photography portrait sessions.\" and \"Passes must be purchased by the photographer (not client) at least five days in advance of shoot.\" If your photographer does not already hold a current Snow Canyon annual pass, they must buy one before your shoot, and every individual shoot must also be pre-scheduled by email at least five days out.",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: the pass fees are on a PDF that refused (HTTP 403); lead time: no lead-time sentence on the page (source refused)"
   },
   {
     "id": "moab-ut-dead-horse-point",
@@ -2894,7 +3352,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "\"There is a $10 application fee and a Special Use Permit fee that starts at $50.\"",
-    "blocker": "The park states \"Some commercial activities will need to supply a current commercial general liability COI (listing Utah State Parks, 1594 W. North Temple #116, Salt Lake City, UT 84116 as additionally insured). Required limits vary depending on the activity/event.\" The park also warns \"This page applies only to Dead Horse Point State Park. We cannot process, approve, or advise on any permit for any other park or jurisdiction.\""
+    "blocker": "The park states \"Some commercial activities will need to supply a current commercial general liability COI (listing Utah State Parks, 1594 W. North Temple #116, Salt Lake City, UT 84116 as additionally insured). Required limits vary depending on the activity/event.\" The park also warns \"This page applies only to Dead Horse Point State Park. We cannot process, approve, or advise on any permit for any other park or jurisdiction.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "the stored special-use-permit sentence is not on the page today; fee: the page now says 'Permits cost $10 per day'; the stored application-fee wording is gone"
   },
   {
     "id": "moab-ut-goblin-valley",
@@ -2924,7 +3384,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "\"There is a $10 application fee and a Special Use Permit fee that starts at $50.\"",
-    "blocker": "Goblin Valley publishes no park-specific photography policy, so the statewide Special Use Permit route applies and park staff decide case by case. Utah's administrative rule requires the request \"at least 30 business days before the proposed Commercial Activity, privileged, or Special Use\" and notes \"Liability insurance may be required.\""
+    "blocker": "Goblin Valley publishes no park-specific photography policy, so the statewide Special Use Permit route applies and park staff decide case by case. Utah's administrative rule requires the request \"at least 30 business days before the proposed Commercial Activity, privileged, or Special Use\" and notes \"Liability insurance may be required.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
   },
   {
     "id": "salt-lake-city-ut-antelope-island-buffalo-point",
@@ -2959,7 +3421,9 @@
     ],
     "leadTimeDays": 0,
     "fee": "Day Portrait Photography Pass: \"$40.00 per day\". Annual Portrait Photography Pass: \"$115.00 if purchased January - June\" / \"$85.00 if purchased July - December\".",
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
   },
   {
     "id": "salt-lake-city-ut-bonneville-salt-flats",
@@ -2991,7 +3455,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "Different authority from the Utah state parks on this list: this is federal BLM land, not a state park, so the state park permit and pass rules do not apply here. BLM's page does not say whether a small hired-photographer portrait session counts as commercial use needing a Special Recreation Permit, and it does not publish a permit fee or lead time for one. The page also notes \"Motor vehicle use is limited by seasonal closure during the spring when the salt is moist or has standing water on the surface. Closure dates may vary and will be posted by sign.\" Call the Salt Lake Field Office before booking a photographer."
+    "blocker": "Different authority from the Utah state parks on this list: this is federal BLM land, not a state park, so the state park permit and pass rules do not apply here. BLM's page does not say whether a small hired-photographer portrait session counts as commercial use needing a Special Recreation Permit, and it does not publish a permit fee or lead time for one. The page also notes \"Motor vehicle use is limited by seasonal closure during the spring when the salt is moist or has standing water on the surface. Closure dates may vary and will be posted by sign.\" Call the Salt Lake Field Office before booking a photographer.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the sentence says the public using the flats for photography needs a permit, but it does not say whether that covers a couple's proposal, and the row records the requirement as unknown"
   },
   {
     "id": "park-city-ut-jordanelle-hailstone",
@@ -3021,7 +3487,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "\"There is a $10 application fee and a Special Use Permit fee that starts at $50.\"",
-    "blocker": "Jordanelle publishes no park-specific photography pass, unlike Antelope Island and Snow Canyon, so the statewide Special Use Permit route applies and park staff decide case by case. Utah's administrative rule requires the request \"at least 30 business days before the proposed Commercial Activity, privileged, or Special Use\" and notes \"Liability insurance may be required.\""
+    "blocker": "Jordanelle publishes no park-specific photography pass, unlike Antelope Island and Snow Canyon, so the statewide Special Use Permit route applies and park staff decide case by case. Utah's administrative rule requires the request \"at least 30 business days before the proposed Commercial Activity, privileged, or Special Use\" and notes \"Liability insurance may be required.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 404 (HTTP status and page as fetched 2026-12-24); fee: source refused (HTTP 403); lead time: source refused (HTTP 403)"
   },
   {
     "id": "niagara-falls-ny-prospect-point",
@@ -3054,7 +3522,9 @@
     ],
     "leadTimeDays": null,
     "fee": "$10 daily vehicle use fee (March 1–May 26); $10 weekdays / $15 weekends (May 27–October 9). Free entry on foot.",
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a parking fee, not a permit fee"
   },
   {
     "id": "finger-lakes-ny-watkins-glen-gorge",
@@ -3087,7 +3557,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The Gorge Trail is seasonal — it typically opens mid-to-late May and closes mid-to-late October. Park's own page: \"The Gorge Trail will typically open for the season mid to late May and typically closes for the season mid to late October depending on the weather.\""
+    "blocker": "The Gorge Trail is seasonal — it typically opens mid-to-late May and closes mid-to-late October. Park's own page: \"The Gorge Trail will typically open for the season mid to late May and typically closes for the season mid to late October depending on the weather.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page exempts visitors using cameras for their own personal use; it does not say a hired photographer is exempt"
   },
   {
     "id": "finger-lakes-ny-letchworth-middle-falls",
@@ -3117,7 +3589,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page exempts visitors using cameras for their own personal use; it does not say a hired photographer is exempt"
   },
   {
     "id": "hudson-valley-ny-lake-minnewaska-overlook",
@@ -3150,7 +3624,9 @@
     ],
     "leadTimeDays": null,
     "fee": "$10 per vehicle (under 15-person capacity). The park's published Special Events site fee is $200.",
-    "blocker": "Parking lots reach capacity on good-weather days and the site is subject to intermittent closures — arrive early or you may not get in."
+    "blocker": "Parking lots reach capacity on good-weather days and the site is subject to intermittent closures — arrive early or you may not get in.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the fee is a vehicle entry fee, not a permit fee"
   },
   {
     "id": "hudson-valley-ny-breakneck-ridge",
@@ -3184,7 +3660,9 @@
     "fee": null,
     "blocker": "CLOSED. Park's own page: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\" for the Breakneck Connector and Bridge project. Verify reopening with the park before planning anything here.",
     "capstoneEligible": false,
-    "ineligibleReason": "NY State Parks: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\" for the Breakneck Connector and Bridge project."
+    "ineligibleReason": "NY State Parks: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\" for the Breakneck Connector and Bridge project.",
+    "unconfirmed": true,
+    "unconfirmedReason": "CLOSED: NY State Parks page: \"Beginning April 21, 2025, Breakneck Ridge, other area trails, and the adjacent Breakneck Ridge Metro-North Station will close for a two-year period\""
   },
   {
     "id": "montauk-ny-montauk-point",
@@ -3230,7 +3708,9 @@
     ],
     "leadTimeDays": 14,
     "fee": "$8 vehicle entrance fee.",
-    "blocker": "Two OPRHP documents give opposite defaults for the same activity. The Long Island Region permit guide lists \"Wedding/Engagement Photos\" as requiring a Park Use permit 14 days in advance; the statewide OPRHP filming/photography permit says permits are generally not required for visitors using cameras for their own personal use. Call the Long Island Regional Permit Office at (631) 321-3770 before hiring a photographer."
+    "blocker": "Two OPRHP documents give opposite defaults for the same activity. The Long Island Region permit guide lists \"Wedding/Engagement Photos\" as requiring a Park Use permit 14 days in advance; the statewide OPRHP filming/photography permit says permits are generally not required for visitors using cameras for their own personal use. Call the Long Island Regional Permit Office at (631) 321-3770 before hiring a photographer.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "new-york-ny-bbp-granite-prospect",
@@ -3267,7 +3747,15 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "If you bring more than 20 people it becomes a permitted event: \"Brooklyn Bridge Park is a public park and as such, any events, classes, or gatherings larger than 20 people require a permit.\" The park's own permit form lists \"Social gathering (birthday party, gender reveal, proposal,etc.)\" as a special-event type. Decorations including confetti, glitter, balloons and flower petals (real or fake) cannot be used in the Park, and drones are never permitted."
+    "blocker": "If you bring more than 20 people it becomes a permitted event: \"Brooklyn Bridge Park is a public park and as such, any events, classes, or gatherings larger than 20 people require a permit.\" The park's own permit form lists \"Social gathering (birthday party, gender reveal, proposal,etc.)\" as a special-event type. Decorations including confetti, glitter, balloons and flower petals (real or fake) cannot be used in the Park, and drones are never permitted.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+        "sentence": "Permits for wedding or engagement photography are not required unless your group is larger than 20 people or you plan to use more than handheld photography equipment. This is applicable to non-commercial wedding or engagement photos only."
+      }
+    ]
   },
   {
     "id": "new-york-ny-bbp-pebble-beach",
@@ -3299,7 +3787,15 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "If you scale it into a ceremony, the park charges \"a $400.00 site fee in addition to the $25.00 application fee and $1.00 credit card processing fee\" and asks you to \"allow at least 21 business days for permit applications to be reviewed.\" Wedding ceremony applications for the upcoming year open December 1."
+    "blocker": "If you scale it into a ceremony, the park charges \"a $400.00 site fee in addition to the $25.00 application fee and $1.00 credit card processing fee\" and asks you to \"allow at least 21 business days for permit applications to be reviewed.\" Wedding ceremony applications for the upcoming year open December 1.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://brooklynbridgepark.org/plan-your-visit/get-a-permit/wedding-permits/",
+        "sentence": "Permits for wedding or engagement photography are not required unless your group is larger than 20 people or you plan to use more than handheld photography equipment. This is applicable to non-commercial wedding or engagement photos only."
+      }
+    ]
   },
   {
     "id": "new-york-ny-central-park-bow-bridge",
@@ -3334,7 +3830,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The Central Park Conservancy's \"proposals are welcome\" rule does NOT reach here. Its own FAQ scopes it to the Conservatory Garden and says: \"To book a wedding ceremony outside of the Conservatory Garden, please contact NYC Parks for a permit.\" If your proposal turns into a ceremony, NYC Parks says: \"Wedding ceremonies can be conducted in any of the parks, but doing so requires a permit.\""
+    "blocker": "The Central Park Conservancy's \"proposals are welcome\" rule does NOT reach here. Its own FAQ scopes it to the Conservatory Garden and says: \"To book a wedding ceremony outside of the Conservatory Garden, please contact NYC Parks for a permit.\" If your proposal turns into a ceremony, NYC Parks says: \"Wedding ceremonies can be conducted in any of the parks, but doing so requires a permit.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   {
     "id": "new-york-ny-central-park-bethesda-terrace",
@@ -3369,7 +3867,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "If you want a photographer with anything beyond handheld gear, the Conservancy — not NYC Parks — handles it: NYC Parks' own film/photo page states \"NYC Parks does not process requests for the following locations. Please apply directly through the appropriate organization linked below,\" and lists Central Park Conservancy. The Conservancy's wedding FAQ directs photo shoots outside the Conservatory Garden to its own email."
+    "blocker": "If you want a photographer with anything beyond handheld gear, the Conservancy — not NYC Parks — handles it: NYC Parks' own film/photo page states \"NYC Parks does not process requests for the following locations. Please apply directly through the appropriate organization linked below,\" and lists Central Park Conservancy. The Conservancy's wedding FAQ directs photo shoots outside the Conservatory Garden to its own email.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   {
     "id": "new-york-ny-fort-tryon-heather-garden",
@@ -3403,7 +3903,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The Cloisters is a branch of the Metropolitan Museum of Art, a different authority from NYC Parks — do not assume park rules cover the museum grounds or interior."
+    "blocker": "The Cloisters is a branch of the Metropolitan Museum of Art, a different authority from NYC Parks — do not assume park rules cover the museum grounds or interior.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page states that a permit reserves space and is required for events over 20 people; it does not say a proposal with a hired photographer needs none"
   },
   {
     "id": "new-york-ny-gantry-plaza",
@@ -3435,8 +3937,10 @@
       "https://parks.ny.gov/documents/regions/FilmingPhotographySoundRecordingPermitApplication.pdf"
     ],
     "leadTimeDays": 5,
-    "fee": "$30 nonrefundable permit application fee (film/photo permit only).",
-    "blocker": "Park closes at dusk, so a night-skyline proposal here is not sanctioned. If a permit is needed: \"Please allow at least five business days for us to get back to you regarding whether or not this request is feasible for a permit.\""
+    "fee": "$30 nonrefundable permit application fee",
+    "blocker": "Park closes at dusk, so a night-skyline proposal here is not sanctioned. If a permit is needed: \"Please allow at least five business days for us to get back to you regarding whether or not this request is feasible for a permit.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: no lead-time sentence on the page"
   },
   {
     "id": "charleston-sc-waterfront-park-pineapple-fountain",
@@ -3469,7 +3973,9 @@
     ],
     "leadTimeDays": 21,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity"
   },
   {
     "id": "charleston-sc-white-point-garden-battery",
@@ -3502,7 +4008,9 @@
     ],
     "leadTimeDays": 21,
     "fee": null,
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "'Photography/filming in a City Park also requires a park permit.' is not on the page today; lead time: the page's 21 days covers only high-impact film or photo activity"
   },
   {
     "id": "charleston-sc-magnolia-plantation-long-white-bridge",
@@ -3534,7 +4042,9 @@
     ],
     "leadTimeDays": null,
     "fee": "Proposal fee - $250; Historic Walking Tour proposal fee - $315; Photo shoot Package - $250",
-    "blocker": "Private property. Access for a booked proposal is capped at 4 people total, including your photographer."
+    "blocker": "Private property. Access for a booked proposal is capped at 4 people total, including your photographer.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the fee labels were swapped (corrected by SPOTS5); the page offers a paid proposal package but states no rule that a proposal must be booked"
   },
   {
     "id": "savannah-ga-jones-street-squares",
@@ -3573,7 +4083,9 @@
     ],
     "leadTimeDays": 90,
     "fee": "Wedding permit schedule published at savannahga.gov/3607/Weddings: $30 application; $350 resident (4-hour minimum); $725 non-resident peak season; $575 non-resident off-season; $60 per additional hour",
-    "blocker": "The City of Savannah publishes two different no-permit thresholds on two of its own live pages — fifty people on the Weddings page, twenty on the Parks & Squares Rental page. Call 912-351-3837 and get the answer in writing before relying on either."
+    "blocker": "The City of Savannah publishes two different no-permit thresholds on two of its own live pages — fifty people on the Weddings page, twenty on the Parks & Squares Rental page. Call 912-351-3837 and get the answer in writing before relying on either.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "savannah-ga-bonaventure-cemetery",
@@ -3605,7 +4117,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The published rule covers weddings and lot-owner permission, not proposals. The Department of Cemeteries has not published a proposal or personal-photography rule — call 912-651-6843."
+    "blocker": "The published rule covers weddings and lot-owner permission, not proposals. The Department of Cemeteries has not published a proposal or personal-photography rule — call 912-651-6843.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the sentence is about weddings; it states no rule for proposals or photographers in public areas"
   },
   {
     "id": "new-orleans-la-city-park",
@@ -3637,7 +4151,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The no-permit rule is scoped to personal use. Hiring a professional photographer moves the shoot into the commercial/professional category, which the same page says does require a permit."
+    "blocker": "The no-permit rule is scoped to personal use. Hiring a professional photographer moves the shoot into the commercial/professional category, which the same page says does require a permit.",
+    "unconfirmed": true,
+    "unconfirmedReason": "the stored permit sentences are not on the page today"
   },
   {
     "id": "new-orleans-la-jackson-square",
@@ -3650,7 +4166,7 @@
       "required": true,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "All commercial, professional, staged, planned or formal photography must be scheduled and permitted.",
+        "verbatim": "All commercial, professional, staged, planned, or formal photography must be scheduled and permitted.",
         "sourceUrl": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/"
       },
       "authority": "City of New Orleans — Department of Parks & Parkways",
@@ -3659,7 +4175,7 @@
     "disputed": [],
     "crowdWindow": null,
     "privacy": {
-      "verbatim": "Jackson Square is a public park and may be used as a backdrop for photography whether professional, planned, formal or staged.",
+      "verbatim": "Jackson Square is a public park and may be used as a backdrop for photography, whether professional, planned, formal, or staged.",
       "sourceUrl": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/"
     },
     "backup": "new-orleans-la-city-park",
@@ -3669,7 +4185,9 @@
     ],
     "leadTimeDays": 14,
     "fee": "A non-refundable $50 processing fee must be received before reservations are scheduled.",
-    "blocker": null
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: no lead-time sentence on the page"
   },
   {
     "id": "st-augustine-fl-castillo-de-san-marcos",
@@ -3703,7 +4221,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "FEDERAL LAND — National Park Service rules govern, not the City of St. Augustine. The no-permit exemption is conditional: eight or fewer people, hand-carried equipment only, no exclusive use of a site, no adverse impact, and no added administrative cost to NPS. The monument's own published permit conditions cover only educational and recreational tours and say nothing about ceremonies, proposals or personal photography."
+    "blocker": "FEDERAL LAND — National Park Service rules govern, not the City of St. Augustine. The no-permit exemption is conditional: eight or fewer people, hand-carried equipment only, no exclusive use of a site, no adverse impact, and no added administrative cost to NPS. The monument's own published permit conditions cover only educational and recreational tours and say nothing about ceremonies, proposals or personal photography.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row describes the monument's own permit conditions, and that page answered HTTP 500 twice, so the claim could not be read"
   },
   {
     "id": "key-west-fl-mallory-square",
@@ -3730,7 +4250,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "No City of Key West page addresses personal or non-commercial photography. The Special Events page defines a special event as a temporary, planned occasion and lists event fees; the filming permit application sets a 14-business-day lead time and a $1,000,000 insurance requirement but publishes no personal-use exemption. Call 305-809-3881 before assuming a proposal shoot is unregulated."
+    "blocker": "No City of Key West page addresses personal or non-commercial photography. The Special Events page defines a special event as a temporary, planned occasion and lists event fees; the filming permit application sets a 14-business-day lead time and a $1,000,000 insurance requirement but publishes no personal-use exemption. Call 305-809-3881 before assuming a proposal shoot is unregulated.",
+    "unconfirmed": true,
+    "unconfirmedReason": "no official sentence states a permit rule for this spot (tier red)"
   },
   {
     "id": "hilton-head-sc-coligny-beach-park",
@@ -3763,7 +4285,9 @@
     ],
     "leadTimeDays": 30,
     "fee": "Free of charge",
-    "blocker": "The Town's published rule covers wedding ceremonies only. It says nothing about proposals or photography — a proposal is not a wedding ceremony, so this permit does not on its face apply. Confirm at 843-342-4580."
+    "blocker": "The Town's published rule covers wedding ceremonies only. It says nothing about proposals or photography — a proposal is not a wedding ceremony, so this permit does not on its face apply. Confirm at 843-342-4580.",
+    "unconfirmed": true,
+    "unconfirmedReason": "fee: the 'free of charge' sentence is a wedding-ceremony permit, not a proposal; lead time: the page's 30 days is for wedding ceremonies, not proposals"
   },
   {
     "id": "amelia-island-fl-fort-clinch",
@@ -3796,7 +4320,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "Park entrance fees still apply. A permit becomes necessary if the shoot will affect park visitors or resources: \"Photography permits are required if your photo/film shoot will affect park visitors or resources.\""
+    "blocker": "Park entrance fees still apply. A permit becomes necessary if the shoot will affect park visitors or resources: \"Photography permits are required if your photo/film shoot will affect park visitors or resources.\"",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit sentence: unreachable: http 403 (HTTP status and page as fetched 2026-12-24)"
   },
   {
     "id": "gatlinburg-tn-cades-cove-wildlife-overlook",
@@ -3829,7 +4355,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "FEDERAL LAND — National Park Service rules govern. A proposal is not a ceremony, but the line matters here: the park states \"A Special Use Permit (SUP) is required for all weddings, vow renewals, elopements, commitment ceremonies, historic structure use (religious services), or other similar ceremonies to be held in the park.\" Outdoor SUP locations are capped at 25 people, 1 hour and 6 vehicles, with a $50 application fee due no later than 30 days prior. If you plan anything ceremony-shaped on the spot, you are in permit territory."
+    "blocker": "FEDERAL LAND — National Park Service rules govern. A proposal is not a ceremony, but the line matters here: the park states \"A Special Use Permit (SUP) is required for all weddings, vow renewals, elopements, commitment ceremonies, historic structure use (religious services), or other similar ceremonies to be held in the park.\" Outdoor SUP locations are capped at 25 people, 1 hour and 6 vehicles, with a $50 application fee due no later than 30 days prior. If you plan anything ceremony-shaped on the spot, you are in permit territory.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row quotes a wedding-permit sentence, including historic structure use, that is not on the park's wedding page today"
   },
   {
     "id": "chattanooga-tn-point-park-lookout-mountain",
@@ -3863,7 +4391,15 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "FEDERAL LAND — National Park Service rules govern, not the City of Chattanooga. If you turn the moment into a ceremony: \"Weddings and other special events, such as church services, require a Special Use Permit (SUP) from the park and must follow specific guidelines, according to policy and regulation,\" with completed applications due no less than 14 days prior."
+    "blocker": "FEDERAL LAND — National Park Service rules govern, not the City of Chattanooga. If you turn the moment into a ceremony: \"Weddings and other special events, such as church services, require a Special Use Permit (SUP) from the park and must follow specific guidelines, according to policy and regulation,\" with completed applications due no less than 14 days prior.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm",
+        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
+      }
+    ]
   },
   {
     "id": "seattle-wa-deception-pass-bridge",
@@ -3896,7 +4432,30 @@
     ],
     "leadTimeDays": 60,
     "fee": "$100",
-    "blocker": null
+    "blocker": null,
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
+      },
+      {
+        "claim": "fee",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "The application fee for Commercial Film/Still Photography is $100."
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+      }
+    ]
   },
   {
     "id": "seattle-wa-kerry-park",
@@ -3909,7 +4468,7 @@
       "required": true,
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "Photography Permit is required from the Event Scheduling Office if you are a hired photographer, plan to hire a photographer, and/or plan to sell or profit from any photos/videos taken on Parks property.",
+        "verbatim": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer.",
         "sourceUrl": "https://www.seattle.gov/parks/reserve/photography-permits"
       },
       "authority": "Seattle Parks and Recreation",
@@ -3925,8 +4484,31 @@
       "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Permits/2026%20Photo%20Film%20Application%20_ADA.pdf"
     ],
     "leadTimeDays": 3,
-    "fee": "$32",
-    "blocker": "Photography applications must be submitted between 3 to 14 days in advance."
+    "fee": "$32 permit fee per, minimum, 4-hour block of time per park",
+    "blocker": "Photography applications must be submitted between 3 to 14 days in advance.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+        "sentence": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+        "sentence": "A Photography Permit is required from the Event Scheduling Office if you have hired or plan to hire a photographer."
+      },
+      {
+        "claim": "fee",
+        "url": "https://www.seattle.gov/documents/Departments/ParksAndRecreation/Reserve/Permits/2026%20Photo%20Film%20Application%20_ADA.pdf",
+        "sentence": "$32 permit fee per, minimum, 4-hour block of time per park"
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://www.seattle.gov/parks/reserve/photography-permits",
+        "sentence": "Photography applications must be submitted between 3 to 14 days in advance."
+      }
+    ]
   },
   {
     "id": "leavenworth-wa-peshastin-pinnacles",
@@ -3959,7 +4541,30 @@
     ],
     "leadTimeDays": 60,
     "fee": "$100",
-    "blocker": "Park closed Nov. 1 - March 15"
+    "blocker": "Park closed Nov. 1 - March 15",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
+      },
+      {
+        "claim": "fee",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "The application fee for Commercial Film/Still Photography is $100."
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+      }
+    ]
   },
   {
     "id": "walla-walla-wa-palouse-falls",
@@ -3992,7 +4597,30 @@
     ],
     "leadTimeDays": 60,
     "fee": "$100",
-    "blocker": "All trails into the canyon and base of Palouse Falls are permanently closed. Venturing beyond designated viewing area and trails at the park is prohibited."
+    "blocker": "All trails into the canyon and base of Palouse Falls are permanently closed. Venturing beyond designated viewing area and trails at the park is prohibited.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
+      },
+      {
+        "claim": "fee",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "The application fee for Commercial Film/Still Photography is $100."
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+      }
+    ]
   },
   {
     "id": "spokane-wa-steptoe-butte",
@@ -4024,7 +4652,30 @@
     ],
     "leadTimeDays": 60,
     "fee": "$100",
-    "blocker": "During winter, the road is not maintained. Call the park for conditions."
+    "blocker": "During winter, the road is not maintained. Call the park for conditions.",
+    "verifiedOn": "2026-12-24",
+    "verifiedSources": [
+      {
+        "claim": "permit:solo",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional and commercial filming and/or photography is defined as when an individual or organization films and/or takes still photographs in a state park to sell or otherwise use the imagery for economic gain. This includes, but is not limited to, online marketing, print materials (such as postcards and calendars) and promotional materials. These activities require a permit."
+      },
+      {
+        "claim": "permit:with-photographer",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "Professional still photography with two or less paid staff Photography activities with no more than two paid staff require a permit."
+      },
+      {
+        "claim": "fee",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "The application fee for Commercial Film/Still Photography is $100."
+      },
+      {
+        "claim": "lead-time",
+        "url": "https://parks.wa.gov/passes-permits/permits/commercial-filming-and-photography-permits",
+        "sentence": "For adequate processing time, applications must be submitted at least 60 days in advance of the proposed activity."
+      }
+    ]
   },
   {
     "id": "cannon-beach-or-ecola-point",
@@ -4060,7 +4711,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "No overnight parking is allowed at Ecola State Park."
+    "blocker": "No overnight parking is allowed at Ecola State Park.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   {
     "id": "cannon-beach-or-north-head-lighthouse",
@@ -4093,7 +4746,9 @@
     ],
     "leadTimeDays": null,
     "fee": "$1,000 per ceremony plus tax",
-    "blocker": "The overlook is not available for private events from June 15 to Sept. 15 annually."
+    "blocker": "The overlook is not available for private events from June 15 to Sept. 15 annually.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page gives a $1,000 rate per wedding ceremony; it states no permit rule or fee for a proposal or for photos"
   },
   {
     "id": "bend-or-smith-rock",
@@ -4128,7 +4783,9 @@
     ],
     "leadTimeDays": 1,
     "fee": null,
-    "blocker": "Some climbing areas are closed or have limited access from about Jan. 15 to Aug. 1 to protect golden eagle and falcon nesting areas."
+    "blocker": "Some climbing areas are closed or have limited access from about Jan. 15 to Aug. 1 to protect golden eagle and falcon nesting areas.",
+    "unconfirmed": true,
+    "unconfirmedReason": "lead time: no lead-time sentence on the page"
   },
   {
     "id": "willamette-valley-or-silver-falls-south-falls",
@@ -4164,7 +4821,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "For everyone’s safety— absolutely no pets allowed on the Canyon Trail."
+    "blocker": "For everyone’s safety— absolutely no pets allowed on the Canyon Trail.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   {
     "id": "portland-or-international-rose-test-garden",
@@ -4194,8 +4853,10 @@
       "https://www.portland.gov/parks/rules"
     ],
     "leadTimeDays": 5,
-    "fee": "$85.50",
-    "blocker": null
+    "fee": "Photo Pass permits cost $85.50 per year",
+    "blocker": null,
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the 5-day notice is in the page's general application section, not the Photo Pass section the fee comes from, and a non-resident surcharge is omitted"
   },
   {
     "id": "hood-river-or-crown-point-vista-house",
@@ -4227,7 +4888,9 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "The landmark will close when winds reach 50mph or more."
+    "blocker": "The landmark will close when winds reach 50mph or more.",
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS4: the page is about commercial photography and says only that some parks may require permits; it states no rule for this park or for a couple with a hired photographer"
   },
   {
     "id": "eugene-or-heceta-head-lighthouse",
@@ -4262,82 +4925,8 @@
     ],
     "leadTimeDays": null,
     "fee": null,
-    "blocker": "Drone use is not permitted at Heceta Head Lighthouse State Scenic Viewpoint due to the historical nature of the building as well as the presence of wildlife in the area."
-  },
-  {
-    "id": "lake-placid-ny-whiteface-summit",
-    "destinationId": "lake-placid-ny",
-    "name": "Whiteface Mountain summit, Veterans' Memorial Highway",
-    "type": "scenic-overlook",
-    "highlight": "A toll road climbs the shoulder of Whiteface to a parking area just below the summit, where a castle of native stone sits on the ridge. From there it is either a stair-and-tunnel walk or an elevator cut into the rock to the top, and a fifth-of-a-mile Alpine Nature Trail along the crest with the High Peaks on one side and Lake Champlain and Vermont on the other.",
-    "tier": "red",
-    "permit": {
-      "required": "unknown",
-      "appliesToProposal": false,
-      "fact": null,
-      "authority": "New York State Olympic Regional Development Authority (ORDA) — Whiteface Mountain",
-      "authorityContact": "(518) 946-2223"
-    },
-    "crowdWindow": null,
-    "privacy": null,
-    "backup": "lake-placid-ny-heart-lake",
-    "sourceUrl": "https://www.lakeplacid.com/attractions/whiteface-veterans-memorial-highway",
-    "citations": [
-      "https://www.lakeplacid.com/attractions/whiteface-veterans-memorial-highway",
-      "https://whiteface.com/todo/whiteface-veterans-memorial-highway/",
-      "https://orda.org/2022/05/11/whiteface-mountain-summer-activities-schedule/"
-    ],
-    "seasonalClosure": "A seasonal toll road. It does not open until late spring and closes for the winter; ORDA publishes the year's opening and closing dates, and they move with the snow. Confirm before travelling.",
-    "accessNote": "The highway starts in Wilmington, about 20 minutes from Lake Placid village. There is a per-vehicle toll plus a charge per additional passenger, and the summit is reached from the parking area either on foot through a rock tunnel and stairway or by the elevator."
-  },
-  {
-    "id": "lake-placid-ny-heart-lake",
-    "destinationId": "lake-placid-ny",
-    "name": "Heart Lake shoreline, Adirondak Loj",
-    "type": "trail",
-    "highlight": "A small lake at the end of Adirondack Loj Road with a flat shoreline path around it, kept by the Adirondack Mountain Club on its Heart Lake property. Algonquin and Wright rise straight out of the far shore, and the water is still enough most mornings to hold them.",
-    "tier": "red",
-    "permit": {
-      "required": "unknown",
-      "appliesToProposal": false,
-      "fact": null,
-      "authority": "Adirondack Mountain Club (ADK) — Heart Lake Program Center",
-      "authorityContact": "(518) 523-3441"
-    },
-    "crowdWindow": null,
-    "privacy": null,
-    "backup": "lake-placid-ny-john-brown-farm",
-    "sourceUrl": "https://adk.org/hiker-parking-at-heart-lake/",
-    "citations": [
-      "https://adk.org/hiker-parking-at-heart-lake/",
-      "https://adk.org/adk-heart-lake-program-center/",
-      "https://adk.org/high-peaks-information-center/"
-    ],
-    "fee": "$25 per day to park anytime before 1 p.m. There is a half-day parking fee of $15 anytime after 1 p.m. Members of the Adirondack Mountain Club get a discounted parking rate: $10 per day, and $6 per half day.",
-    "accessNote": "The lake sits inside ADK's private day-use property at 1002 Adirondack Loj Road, about 20 minutes south of Lake Placid village. Parking is paid at the booth when it is staffed, or at the High Peaks Information Center or the Loj when it is not."
-  },
-  {
-    "id": "lake-placid-ny-john-brown-farm",
-    "destinationId": "lake-placid-ny",
-    "name": "John Brown Farm State Historic Site meadow",
-    "type": "historic-site",
-    "highlight": "270 acres of meadow, woods and trail on the plateau south of the village, kept by New York State around the abolitionist's farmhouse and grave. The field opens west onto the High Peaks, and outside the house's own hours almost nobody is on it.",
-    "tier": "red",
-    "permit": {
-      "required": "unknown",
-      "appliesToProposal": false,
-      "fact": null,
-      "authority": "New York State Office of Parks, Recreation and Historic Preservation — John Brown Farm State Historic Site",
-      "authorityContact": "(518) 523-3900"
-    },
-    "crowdWindow": null,
-    "privacy": null,
-    "backup": "lake-placid-ny-heart-lake",
-    "sourceUrl": "https://parks.ny.gov/visit/historic-sites/john-brown-farm-state-historic-site",
-    "citations": [
-      "https://parks.ny.gov/visit/historic-sites/john-brown-farm-state-historic-site",
-      "https://www.lakeplacid.com/attractions/john-brown-farm-state-historic-site"
-    ],
-    "accessNote": "115 John Brown Road, five minutes from Main Street. The grounds and trails are open daily, dawn to dusk, all year and free of charge; the farmhouse itself keeps seasonal hours and closes Tuesdays in season. The site does run a permit process for special events, filming and photography — ask the park office what applies before you plan anything staged."
+    "blocker": "Drone use is not permitted at Heceta Head Lighthouse State Scenic Viewpoint due to the historical nature of the building as well as the presence of wildlife in the area.",
+    "unconfirmed": true,
+    "unconfirmedReason": "permit: the stored sentence is about getting married outside the lighthouse; no sentence on the page states a photo permit rule (checked 2026-12-24)"
   }
 ]

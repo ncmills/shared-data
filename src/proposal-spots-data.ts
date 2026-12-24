@@ -134,6 +134,8 @@ function usfsPermit(): ProposalSpot["permit"] {
  * quotation that the whole tier system exists to keep verbatim.
  */
 import INGESTED from "./proposal-spots-ingested.json" with { type: "json" };
+import SOURCE_FILE from "./proposal-spot-sources-2026-12-24.json" with { type: "json" };
+import { applySourceFile, type SourceFile } from "./proposal-spot-sources";
 import COORDS from "../data/proposal-spot-research/coordinates.json" with { type: "json" };
 
 /** Hand-authored rows: they share the `npsPermit()` / `usfsPermit()` helpers
@@ -628,8 +630,12 @@ function applyCoordinates(spots: ProposalSpot[]): ProposalSpot[] {
   return spots;
 }
 
-export const PROPOSAL_SPOTS_DATA: ProposalSpot[] = applyCoordinates(
-  mergeSpots(HAND_AUTHORED, INGESTED as ProposalSpot[]),
+// The per-claim source record (src/proposal-spot-sources.ts). Applied to every row,
+// hand-authored and ingested alike, so the verification travels with the data and a
+// row without a record, or a record that breaks the rule, fails the module load.
+export const PROPOSAL_SPOTS_DATA: ProposalSpot[] = applySourceFile(
+  applyCoordinates(mergeSpots(HAND_AUTHORED, INGESTED as ProposalSpot[])),
+  SOURCE_FILE as SourceFile,
 );
 
 /**

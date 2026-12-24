@@ -1,0 +1,57 @@
+{
+ "seed": 20261224,
+ "method": "random.Random(seed).sample(sorted ids of the 76 dated rows in SPOTS2's record, 10)",
+ "population": 76,
+ "picked": [
+  {
+   "id": "chicago-il-chicago-riverwalk",
+   "result": "FAIL",
+   "status_after": "unconfirmed"
+  },
+  {
+   "id": "outer-banks-nc-cape-hatteras",
+   "result": "PASS",
+   "status_after": "confirmed"
+  },
+  {
+   "id": "sonoma-ca-sonoma-overlook-trail",
+   "result": "FAIL",
+   "status_after": "unconfirmed"
+  },
+  {
+   "id": "telluride-co-bridal-veil-falls",
+   "result": "FAIL",
+   "status_after": "unconfirmed"
+  },
+  {
+   "id": "los-angeles-ca-griffith-observatory",
+   "result": "FAIL",
+   "status_after": "unconfirmed"
+  },
+  {
+   "id": "bend-or-watchman-overlook",
+   "result": "PASS",
+   "status_after": "confirmed"
+  },
+  {
+   "id": "maui-hi-haleakala-summit",
+   "result": "PASS",
+   "status_after": "confirmed"
+  },
+  {
+   "id": "washington-dc-tidal-basin",
+   "result": "PASS",
+   "status_after": "confirmed"
+  },
+  {
+   "id": "eugene-or-heceta-head-lighthouse",
+   "result": "FAIL",
+   "status_after": "unconfirmed"
+  },
+  {
+   "id": "asheville-nc-craggy-gardens",
+   "result": "PASS",
+   "status_after": "confirmed"
+  }
+ ]
+}

@@ -36,6 +36,10 @@ import {
   type SourceTier,
   type SourcedFact,
 } from "../src/proposal-spots";
+import {
+  applySourceFile,
+  type SourceFile,
+} from "../src/proposal-spot-sources";
 
 interface RawSpot extends Record<string, unknown> {
   name?: string;
@@ -52,8 +56,15 @@ const args = process.argv.slice(2);
 const write = args.includes("--write");
 const outIdx = args.indexOf("--out");
 const outPath = outIdx >= 0 ? args[outIdx + 1] : "src/proposal-spots-data.json";
+// --today pins "now" for the verifiedOn future check. Tests pin it; in use it is
+// the machine's date, so a row cannot be dated after the day it was landed.
+const todayIdx = args.indexOf("--today");
+const today = todayIdx >= 0 ? args[todayIdx + 1] : new Date().toISOString().slice(0, 10);
 const files = args.filter(
-  (a, i) => !a.startsWith("--") && !(outIdx >= 0 && i === outIdx + 1),
+  (a, i) =>
+    !a.startsWith("--") &&
+    !(outIdx >= 0 && i === outIdx + 1) &&
+    !(todayIdx >= 0 && i === todayIdx + 1),
 );
 
 if (files.length === 0) {
@@ -67,6 +78,13 @@ if (files.length === 0) {
  */
 interface Exclusion { id: string; reason: string; recheck?: string }
 const EXCLUSIONS = new Map<string, Exclusion>();
+
+// The per-claim source record (src/proposal-spot-sources.ts). Applied to every
+// accepted row at write time, so a regenerated file carries the same verification
+// as the committed one. A row with no record, or a record that breaks the rule,
+// is written as unconfirmed or refused; it is never written as dated by default.
+const SOURCE_FILE_PATH = "src/proposal-spot-sources-2026-12-24.json";
+const sourceFile = JSON.parse(readFileSync(SOURCE_FILE_PATH, "utf8")) as SourceFile;
 {
   const path = "data/proposal-spot-research/capstone-exclusions.json";
   const parsed = JSON.parse(readFileSync(path, "utf8")) as { exclusions: Exclusion[] };
@@ -123,6 +141,27 @@ const deepUnescape = (v: unknown): unknown => {
   }
   return v;
 };
+
+/**
+ * `verifiedOn` — the optional per-row date the row's quotes were last re-read.
+ * Absent is fine (the engine then falls back to its batch date). Present must be
+ * a real calendar day written YYYY-MM-DD and not after `today`: a date that
+ * round-trips wrongly (2026-02-30) or lies in the future is a claim that was
+ * never checked, so it must not land. Returns the reason, or null if valid.
+ */
+function verifiedOnProblem(v: unknown, today: string): string | null {
+  if (v === undefined) return null;
+  if (typeof v !== "string" || !/^\d{4}-\d{2}-\d{2}$/.test(v)) {
+    return `verifiedOn: must be a YYYY-MM-DD string, got ${JSON.stringify(v)}`;
+  }
+  const [y, m, d] = v.split("-").map(Number);
+  const t = new Date(Date.UTC(y, m - 1, d));
+  if (t.getUTCFullYear() !== y || t.getUTCMonth() !== m - 1 || t.getUTCDate() !== d) {
+    return `verifiedOn: ${v} is not a real date`;
+  }
+  if (v > today) return `verifiedOn: ${v} is in the future (today is ${today})`;
+  return null;
+}
 
 /** A {verbatim:null,sourceUrl:null} stub is an absent fact, not a present one. */
 function fact(v: unknown): SourcedFact | null {
@@ -296,6 +335,14 @@ for (const file of files) {
         rejected.push({ where: `${anchor}/${name || "(unnamed)"}`, reasons: result.reasons });
         continue;
       }
+      // The per-row re-read date passes through untouched (normalise spreads the
+      // raw row). Here it is only CHECKED: a date that is not a real past-or-today
+      // day is a rejection, never a silent drop of the field or a rounded value.
+      const dateProblem = verifiedOnProblem(result.spot.verifiedOn, today);
+      if (dateProblem) {
+        rejected.push({ where: `${anchor}/${name || "(unnamed)"}`, reasons: [dateProblem] });
+        continue;
+      }
       // Two research agents can independently find the same place — Dream Lake
       // came back in both the mountain-west and the NPS batch. Keep the better
       // row, not whichever file the glob reached first: one of those two had a
@@ -404,9 +451,16 @@ if (canonical.size) {
   }
 }
 
+// Apply the source record and check the rule on every row. A broken row stops
+// the write: a file that says "verified" on a row without a sentence is the
+// one thing this gate exists to prevent.
+const verified = applySourceFile(accepted, sourceFile);
+const dated = verified.filter((s) => s.verifiedOn !== undefined).length;
+console.log(`\nsource record ${sourceFile.checkedOn}: ${dated} dated, ${verified.length - dated} unconfirmed`);
+
 if (write) {
-  writeFileSync(outPath, JSON.stringify(accepted, null, 2) + "\n");
-  console.log(`\nwrote ${accepted.length} spots -> ${outPath}`);
+  writeFileSync(outPath, JSON.stringify(verified, null, 2) + "\n");
+  console.log(`\nwrote ${verified.length} spots -> ${outPath}`);
 } else {
   console.log("\nDRY RUN — nothing written. Pass --write to persist.");
 }

@@ -100,7 +100,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Casual, amateur photographers, tourists, credentialed members of the media, or other members of the public who do not use vehicles or equipment or assert exclusive use of City property are not required to submit a Filming Registration Form.",
         "sourceUrl": "https://www.sandiego.gov/sites/default/files/filming_production_guide.pdf"
@@ -133,7 +133,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas.",
         "sourceUrl": "https://sfrecpark.org/428/Film-Video-and-Photo"
@@ -165,7 +165,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "All commercial film, video or photography (Film) production on Recreation and Park Department property requires a Film Permit. Commercial film production is defined as any activity that results in a film, video or photograph being sold or used for commercial purposes, or any activity involving filming or photography for which crew and/or talent is paid. This includes not-for-profit productions. This also includes wedding pictures if the wedding is not taking place on SFRPD property and the photographer is being paid. It does not include photography or video for personal use, however tripods, even for personal use, are restricted in certain areas.",
         "sourceUrl": "https://sfrecpark.org/428/Film-Video-and-Photo"

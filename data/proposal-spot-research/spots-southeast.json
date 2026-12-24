@@ -8,7 +8,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Photography/filming in a City Park also requires a park permit.",
         "sourceUrl": "https://charleston-sc.gov/3368/Film-and-Photography-Permits"
@@ -41,7 +41,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Photography/filming in a City Park also requires a park permit.",
         "sourceUrl": "https://charleston-sc.gov/3368/Film-and-Photography-Permits"
@@ -177,7 +177,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Personal-use film and photo shoots do not need a permit.",
         "sourceUrl": "https://neworleanscitypark.org/events-permitting/park-permits/"
@@ -209,9 +209,9 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
-        "verbatim": "All commercial, professional, staged, planned or formal photography must be scheduled and permitted.",
+        "verbatim": "All commercial, professional, staged, planned, or formal photography must be scheduled and permitted.",
         "sourceUrl": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/"
       },
       "authority": "City of New Orleans — Department of Parks & Parkways",
@@ -220,7 +220,7 @@
     "disputed": [],
     "crowdWindow": null,
     "privacy": {
-      "verbatim": "Jackson Square is a public park and may be used as a backdrop for photography whether professional, planned, formal or staged.",
+      "verbatim": "Jackson Square is a public park and may be used as a backdrop for photography, whether professional, planned, formal, or staged.",
       "sourceUrl": "https://nola.gov/next/parks-parkways/topics/event-rules-regulations/photography-in-jackson-square/"
     },
     "backup": "new-orleans-la-city-park",
@@ -241,7 +241,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
@@ -335,7 +335,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Photography is permitted without fee for all purposes except where normal park operations are disrupted or for resource protection.",
         "sourceUrl": "https://www.floridastateparks.org/plan-your-visit/faqs"
@@ -368,7 +368,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
@@ -401,7 +401,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
         "sourceUrl": "https://www.nps.gov/chch/planyourvisit/permitsandreservations.htm"

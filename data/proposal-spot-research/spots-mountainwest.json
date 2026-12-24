@@ -41,7 +41,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "A time-specific reservation is required for each visitor",
         "sourceUrl": "https://www.fs.usda.gov/r02/whiteriver/recreation/hanging-lake"
@@ -104,7 +104,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Rocky Mountain National Park",
@@ -139,7 +139,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Glacier National Park",
@@ -171,7 +171,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Entry into the monument is by reservation only, Thursdays through Mondays between 8:00 a.m. and 1:00 p.m.",
         "sourceUrl": "https://www.blm.gov/visit/kktr"
@@ -230,7 +230,7 @@
       "required": "unknown",
       "appliesToProposal": false,
       "fact": {
-        "verbatim": "Permits are not required for a wedding when: 1. Fewer than 75 people are in attendance with no paid service providers (planners, ministers, musicians, equipment vendors, etc.), and no sound equipment.",
+        "verbatim": "Permits are not required for a wedding when: Fewer than 75 people are in attendance with no paid service providers (planners, ministers, musicians, equipment vendors, etc.), and no sound equipment.",
         "sourceUrl": "https://www.fs.usda.gov/r03/coconino/permits"
       },
       "authority": "USDA Forest Service — Coconino National Forest, Red Rock Ranger District",
@@ -260,7 +260,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "PERMITS ARE REQUIRED FOR ALL VISITORS",
         "sourceUrl": "https://www.havasupaireservations.com/faq"
@@ -293,7 +293,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Saguaro National Park",

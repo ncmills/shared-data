@@ -109,7 +109,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Can I take photos for a special event on the Riverwalk? The Riverwalk is free and open to the public. Please be respectful, courteous and mindful of everyone who is also enjoying the Riverwalk. Vendor areas may have a separate policy please inquire with a vendor or contact us.",
         "sourceUrl": "https://www.chicago.gov/city/en/sites/chicagoriverwalk/home/faq.html"
@@ -177,7 +177,7 @@
       "required": false,
       "appliesToProposal": true,
       "fact": {
-        "verbatim": "All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering. In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals.",
+        "verbatim": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering.",
         "sourceUrl": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm"
       },
       "authority": "National Park Service — Sleeping Bear Dunes National Lakeshore (FEDERAL)",
@@ -233,7 +233,7 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": null,
-    "accessNote": "Reserving space here never buys you privacy — the county states plainly that reserved parks are \"not closed to the public.\" Reservations are also unforgiving: \"All reservations are taken on a first-come, first served basis and are Nonrefundable.\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals). Cave Point is a small park — \"Cave Point County Park consists of 18.6 acres, including 900 feet of shoreline\" — and the ledges are genuinely dangerous: \"Use caution, as rocks are slippery when wet or covered with ice.\" Door County's parks ordinance (Chapter 12) contains no photography-permit provision at all, which is why this row is amber rather than green — call Facilities and Parks before assuming a hired photographer is fine.",
+    "accessNote": "Reserving space here never buys you privacy — the county states plainly that reserved parks are \"not closed to the public.\" Reservations are also unforgiving: \"All reservations are taken on a first-come, first served basis and are Nonrefundable.\" (https://www.co.door.wi.gov/766/Door-County-Park-Rentals). Cave Point is a small park — \"Cave Point County Park consists of 18.6 acres, including 900 feet of shoreline\" — and the ledges are genuinely dangerous: \"Use caution, as rocks are slippery when wet or covered with ice.\" Door County's parks ordinance (Chapter 12) contains no photography-permit provision at all — call Facilities and Parks before assuming a hired photographer is fine.",
     "seasonalClosure": null
   },
   {
@@ -245,7 +245,7 @@
     "tier": "green",
     "permit": {
       "required": false,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Film and photography permits ARE NOT required for the following activities, unless the filming/photography meets any criteria on the list above: Coverage of news, by news media. Visitors taking photos or videos for their own personal use.",
         "sourceUrl": "https://www.dnr.state.mn.us/state_parks/rules.html"
@@ -296,7 +296,7 @@
     "leadTimeDays": 10,
     "fee": "Individual/Group Portrait Fees: $47 per 1.5 hours; $315 annual. Commercial Fees: $315 per day and location. Change Order Fee: \"You will need a new permit. $35 per change order\" (https://www.minneapolisparks.org/permits/photography__filming_permits/)",
     "blocker": null,
-    "accessNote": "MPRB nowhere mentions proposals or engagements — the closest category is the \"Individual/Group Portrait\" still-photo permit, which is why this row is amber. Lead time: \"Step 3: Your application will be reviewed by MPRB staff in the order in which it was received. Please plan on submitting your application at least 10 days prior to your requested date(s).\" And the permit is location-locked: \"You are limited to the physical park location your permit lists, unless otherwise stated in the notes a permit. For example, you may not take photos at Lake Nokomis if your permit lists only Minnehaha Park as your permitted location.\" No insurance for personal work: \"Still Photography: No, for personal use photography we do not require insurance\" (all https://www.minneapolisparks.org/permits/photography__filming_permits/)",
+    "accessNote": "MPRB nowhere mentions proposals or engagements — the closest category is the \"Individual/Group Portrait\" still-photo permit. Lead time: \"Step 3: Your application will be reviewed by MPRB staff in the order in which it was received. Please plan on submitting your application at least 10 days prior to your requested date(s).\" And the permit is location-locked: \"You are limited to the physical park location your permit lists, unless otherwise stated in the notes a permit. For example, you may not take photos at Lake Nokomis if your permit lists only Minnehaha Park as your permitted location.\" No insurance for personal work: \"Still Photography: No, for personal use photography we do not require insurance\" (all https://www.minneapolisparks.org/permits/photography__filming_permits/)",
     "seasonalClosure": null
   },
   {
@@ -352,7 +352,7 @@
       "authorityContact": "512-854-2581"
     },
     "crowdWindow": {
-      "verbatim": "Reservations Required to Enter Preserve Every Day March - October Every day November - February Weekends and Travis County Holidays Morning Reservation Period 9:00 am - 12:30 pm Afternoon Reservation Period 2:00 pm - 5:30 pm",
+      "verbatim": "Reservations Required to Enter Preserve Every Day Morning Reservation Period 9:00 am - 12:30 pm Afternoon Reservation Period 2:00 pm - 5:30 pm",
       "sourceUrl": "https://parks.traviscountytx.gov/parks/hamilton-pool-preserve"
     },
     "privacy": null,
@@ -377,7 +377,7 @@
     "tier": "green",
     "permit": {
       "required": true,
-      "appliesToProposal": true,
+      "appliesToProposal": false,
       "fact": {
         "verbatim": "Photo session permits are required for ANY posed/portrait or similar photo shoots at the following parks which experience high volumes of public use: Auditorium Shores Mayfield Park Mt. Bonnell at Cover Park Zilker Metropolitan Park Zilker Botanical Garden",
         "sourceUrl": "https://www.austintexas.gov/parks/special-events-policies-and-procedures"
