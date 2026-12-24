@@ -1086,19 +1086,8 @@
     "accessNote": "A park entrance pass is required for the Lakeshore. The quoted servicewide rule never uses the words proposal or engagement.",
     "seasonalClosure": null,
     "id": "traverse-city-mi-pyramid-point-overlook",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the park's own permits page says commercial photography requires a permit, against the servicewide rule that says none is needed; the two are not reconciled"
   },
   {
     "destinationId": "traverse-city-mi",
@@ -1368,19 +1357,8 @@
     "blocker": "FEDERAL LAND — this is National Park Service jurisdiction, not Michigan DNR and not a county park. Note the park's own Special Use Permits page still reads \"The National Park Service (NPS) requires a permit for activities not normally associated with a visit to Sleeping Bear Dunes National Lakeshore. This includes activities such as, commercial photography, memorials, first amendment activities, and powerless flight.\" (https://www.nps.gov/slbe/planyourvisit/permitsandreservations.htm) — that park page has not caught up with the NPS-wide rule quoted above. Call the park if a hired photographer is involved.",
     "accessNote": "The overlook is reached from Stop #9 on the one-way Pierce Stocking Scenic Drive: \"A paved path through a section of maple-beech forest leads to the approach to Lake Michigan Overlook. This paved trail becomes loose sand before reaching the top of the dune.\" (https://www.nps.gov/places/000/lake-michigan-overlook-pssd9.htm). A park entrance pass is required for the Lakeshore.",
     "seasonalClosure": "The driving approach closes for roughly half the year: \"The Pierce Stocking Scenic Drive is open to vehicles seasonally. Generally: late May until late October. During the winter and spring, the drive is open for hiking and walk-in recreation during the vehicle closure.\" (https://www.nps.gov/places/000/pierce-stocking-scenic-drive.htm) — off-season you can still reach the overlook, but on foot over a 7.4-mile loop road.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the park's own permits page says commercial photography requires a permit, against the servicewide rule that says none is needed; the two are not reconciled"
   },
   {
     "id": "door-county-wi-cave-point-county-park",
@@ -3069,19 +3047,8 @@
       "https://www.nps.gov/yose/learn/news/yosemite-national-park-will-not-require-vehicle-reservations-in-2026.htm"
     ],
     "accessNote": "No reservation needed in 2026: \"Yosemite National Park today announced it will no longer use a timed reservation system in 2026,\" concluding that \"a season-wide reservation requirement is not the most effective approach for 2026\" (https://www.nps.gov/yose/learn/news/yosemite-national-park-will-not-require-vehicle-reservations-in-2026.htm). Two Yosemite-specific rules to respect: \"Except for casual filming by visitors, special use permits for filming are required for all filming activities in wilderness areas, no matter the group size or equipment used\" — Tunnel View is roadside, not wilderness — and night photography and artificial lighting are prohibited without a permit.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      },
-      {
-        "claim": "permit:with-photographer",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals. ... All filming, still photography, and audio recording is treated the same under the new law. It does not matter whether it is commercial, non-commercial, for content creation, by a student, or conducted by media or for news gathering."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row says night photography and artificial lighting are prohibited without a permit; the park page says night still photography with artificial lighting is prohibited and states no permit route"
   },
   {
     "id": "cleveland-oh-brandywine-falls",
@@ -4074,10 +4041,10 @@
       "https://www.magnoliaplantation.com/photoshoots-and-proposals"
     ],
     "leadTimeDays": null,
-    "fee": "Proposal fee - $315; Historic Walking Tour proposal fee - $250; Photo shoot Package - $250",
+    "fee": "Proposal fee - $250; Historic Walking Tour proposal fee - $315; Photo shoot Package - $250",
     "blocker": "Private property. Access for a booked proposal is capped at 4 people total, including your photographer.",
     "unconfirmed": true,
-    "unconfirmedReason": "SPOTS4: the row's fee labels are swapped against the page: the page's plain proposal fee is $250, and $315 is the historic walking tour proposal"
+    "unconfirmedReason": "SPOTS4: the fee labels were swapped (corrected by SPOTS5); the page offers a paid proposal package but states no rule that a proposal must be booked"
   },
   {
     "id": "savannah-ga-jones-street-squares",
@@ -4255,14 +4222,8 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "FEDERAL LAND — National Park Service rules govern, not the City of St. Augustine. The no-permit exemption is conditional: eight or fewer people, hand-carried equipment only, no exclusive use of a site, no adverse impact, and no added administrative cost to NPS. The monument's own published permit conditions cover only educational and recreational tours and say nothing about ceremonies, proposals or personal photography.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row describes the monument's own permit conditions, and that page answered HTTP 500 twice, so the claim could not be read"
   },
   {
     "id": "key-west-fl-mallory-square",
@@ -4395,14 +4356,8 @@
     "leadTimeDays": null,
     "fee": null,
     "blocker": "FEDERAL LAND — National Park Service rules govern. A proposal is not a ceremony, but the line matters here: the park states \"A Special Use Permit (SUP) is required for all weddings, vow renewals, elopements, commitment ceremonies, historic structure use (religious services), or other similar ceremonies to be held in the park.\" Outdoor SUP locations are capped at 25 people, 1 hour and 6 vehicles, with a $50 application fee due no later than 30 days prior. If you plan anything ceremony-shaped on the spot, you are in permit territory.",
-    "verifiedOn": "2026-12-24",
-    "verifiedSources": [
-      {
-        "claim": "permit:solo",
-        "url": "https://www.nps.gov/aboutus/news/film-and-photo-permits.htm",
-        "sentence": "In most cases, permits and fees are not required for filming, still photography, or audio recording that involves eight or fewer individuals."
-      }
-    ]
+    "unconfirmed": true,
+    "unconfirmedReason": "SPOTS5: the row quotes a wedding-permit sentence, including historic structure use, that is not on the park's wedding page today"
   },
   {
     "id": "chattanooga-tn-point-park-lookout-mountain",

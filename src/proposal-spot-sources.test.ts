@@ -114,10 +114,10 @@ test("live data: every row is either dated with sources or unconfirmed with a re
   assert.equal(PROPOSAL_SPOTS_DATA.length, 156);
 });
 
-test("live data: the counts match the stored record (45 dated, 111 unconfirmed)", () => {
+test("live data: the counts match the stored record (40 dated, 116 unconfirmed)", () => {
   const dated = PROPOSAL_SPOTS_DATA.filter((s) => s.verifiedOn !== undefined);
-  assert.equal(dated.length, 45);
-  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 111);
+  assert.equal(dated.length, 40);
+  assert.equal(PROPOSAL_SPOTS_DATA.length - dated.length, 116);
   for (const s of dated) assert.equal(s.verifiedOn, SOURCE_FILE.checkedOn);
 });
 
@@ -221,4 +221,29 @@ test("live data: Washington parks cite the paid-staff sentence for a hired photo
     const c = byId(id).verifiedSources?.find((x) => x.claim === "permit:with-photographer");
     assert.match(c?.sentence ?? "", /no more than two paid staff require a permit/i, id);
   }
+});
+
+// SPOTS5, 2026-12-24: the other 35 dated rows were read in context. Five make a permit
+// claim their official page contradicts, does not state, or could not be opened for.
+test("live data: the five rows SPOTS5 could not support are unconfirmed with a reason", () => {
+  for (const id of [
+    "traverse-city-mi-pyramid-point-overlook",
+    "traverse-city-mi-sleeping-bear-lake-michigan-overlook",
+    "gatlinburg-tn-cades-cove-wildlife-overlook",
+    "san-francisco-ca-tunnel-view",
+    "st-augustine-fl-castillo-de-san-marcos",
+  ]) {
+    assert.equal(byId(id).unconfirmed, true, id);
+    assert.equal(byId(id).verifiedOn, undefined, id);
+    assert.match(byId(id).unconfirmedReason ?? "", /^SPOTS5: /, id);
+  }
+});
+
+test("live data: Magnolia's stored fees match the official page", () => {
+  const s = byId("charleston-sc-magnolia-plantation-long-white-bridge");
+  assert.equal(
+    s.fee,
+    "Proposal fee - $250; Historic Walking Tour proposal fee - $315; Photo shoot Package - $250",
+  );
+  assert.equal(s.unconfirmed, true);
 });
