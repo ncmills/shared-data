@@ -170,6 +170,13 @@ export interface ProposalSpot {
    */
   lat?: number;
   lng?: number;
+  /**
+   * YYYY-MM-DD. The day THIS row's quotes were last re-read on the source page
+   * (scripts/recheck-proposal-spots.py, then a hand re-read for any row that did
+   * not match). Optional: absent means "as of the batch date", never "today".
+   * Set only for a row that was actually re-read; never moved for one that was not.
+   */
+  verifiedOn?: string;
   /** Minimum advance notice in days, only where the authority publishes one. */
   leadTimeDays?: number;
   /** Published fee, verbatim from the authority. Never estimated. */
